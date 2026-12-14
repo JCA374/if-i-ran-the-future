@@ -210,16 +210,19 @@ treated by courts as largely symbolic.
   popular extrapolations from incommensurable medieval and modern economies, not a documented historical
   valuation; what's solid is that Mali controlled major West African gold sources and that his 1324 hajj
   visibly disrupted Cairo's gold market [S14].
-- **The Roman Empire's size and the Mongol Empire's size are the same kind of record.** Rome was a larger total
-  historical empire by area over time when you count the Roman and later Byzantine periods together, but the
-  Mongol Empire is specifically the largest *contiguous* land empire ever assembled, a distinct superlative from
-  the British Empire's larger total (non-contiguous) area at its peak [S12].
+- **"The Roman Empire was the biggest empire in history."** By peak land area it was not close: Rome covered
+  about 5 million square kilometres under Trajan around 117 CE — vast for its time, and larger than almost any
+  pre-modern state, but well short of the two actual record-holders. The Mongol Empire, by the early 14th century,
+  controlled about 24 million square kilometres, the largest contiguous land empire ever assembled; the British
+  Empire, scattered across every inhabited continent, reached about 35.5 million square kilometres at its 1920
+  peak, the largest empire of any kind by total area, contiguous or not [S12].
 
 ## Sources
 
 [S1] "Code of Ur-Nammu." World History Encyclopedia. https://www.worldhistory.org/Code_of_Ur-Nammu/
-[S2] "Code of Hammurabi." World History Encyclopedia / Wikipedia summary of lex talionis and Babylonian legal
-classes. https://en.wikipedia.org/wiki/Code_of_Hammurabi
+[S2] "Code of Hammurabi" (primary text, L.W. King translation). The Avalon Project, Yale Law School.
+https://avalon.law.yale.edu/ancient/hamframe.asp ; legal-class analysis in "Code of Hammurabi," World History
+Encyclopedia, https://www.worldhistory.org/Code_of_Hammurabi/
 [S3] Jaspers, K. (1949/1953). *The Origin and Goal of History*. Translated, Yale University Press; critical
 discussion in Arnason, J. et al. (eds.), *Axial Civilizations and World History*; Nature news feature on Axial
 Age scholarship, https://media.nature.com/original/magazine-assets/d41586-019-03785-w/d41586-019-03785-w.pdf
@@ -232,20 +235,26 @@ https://www.worldhistory.org/Edicts_of_Ashoka/
 summarized in "Slavery in the Roman World," World History Encyclopedia,
 https://www.worldhistory.org/article/629/slavery-in-the-roman-world/
 [S8] "Constitutio Antoniniana." Encyclopaedia Britannica.
-[S9] "Imperial examination" and "Jinshi." Wikipedia, cross-checked against Cambridge University Press history of
-Chinese civil service. https://en.wikipedia.org/wiki/Imperial_examination
+[S9] Encyclopaedia Britannica, "Chinese examination system." https://www.britannica.com/topic/Chinese-examination-system
+; cross-checked against Elman, B.A. (2000). *A Cultural History of Civil Examinations in Late Imperial China*.
+University of California Press.
 [S10] "Edict of Milan" and "Edict of Thessalonica." Encyclopaedia Britannica / Wikipedia.
 https://en.wikipedia.org/wiki/Edict_of_Thessalonica
 [S11] "Early Muslim conquests." World History Encyclopedia and University of North Texas history department
 survey. https://history.unt.edu/sites/history.unt.edu/files/Arab%20Conquests%20and%20the%20Spread%20of%20Islam.pdf
 [S12] Guinness World Records, "Largest contiguous empire." https://www.guinnessworldrecords.com/world-records/86621-largest-empire-contiguous
+; peak land-area figures (Roman ~5.0 million km² in 117 CE, Mongol ~24.0 million km² in 1309, British ~35.5 million
+km² in 1920) per Taagepera, R. (1979). "Size and Duration of Empires: Growth-Decline Curves, 600 B.C. to 600 A.D."
+*Social Science History*, and comparative tabulations summarized in Wikipedia, "List of largest empires,"
+https://en.wikipedia.org/wiki/List_of_largest_empires (used here only for the uncontroversial area figures, cross-checked against Taagepera's method).
 [S13] "Magna Carta." Krygier, M., "Magna Carta and the Rule of Law Tradition," Papers on Parliament No. 65,
 Australian Parliament House. https://www.aph.gov.au/About_Parliament/Senate/Powers_practice_n_procedures/pops/Papers_on_Parliament_65/Magna_Carta_and_the_Rule_of_Law_Tradition
 [S14] "Mansa Musa." Encyclopaedia Britannica; History.com, "Who Was the Richest Man in History? Mansa Musa."
 https://www.history.com/news/who-was-the-richest-man-in-history-mansa-musa
 [S15] "Gupta Empire." World History Encyclopedia. https://www.worldhistory.org/Gupta_Empire/
-[S16] "Inca Empire" and "Tenochtitlan." Wikipedia, cross-checked with World History Encyclopedia population
-estimates. https://en.wikipedia.org/wiki/Inca_Empire ; https://en.wikipedia.org/wiki/Tenochtitlan
+[S16] Encyclopaedia Britannica, "Inca" (https://www.britannica.com/place/Inca) and "Tenochtitlan"
+(https://www.britannica.com/place/Tenochtitlan); population estimates cross-checked with World History
+Encyclopedia.
 [S17] Norenzayan, A. (2013). *Big Gods: How Religion Transformed Cooperation and Conflict*. Princeton University
 Press.
 [S18] Whitehouse, H., François, P., Savage, P.E., et al. (2019). "Complex societies precede moralizing gods

@@ -29,7 +29,7 @@ The most useful way to see the present is as a set of trend lines, not a snapsho
 - Both indices agree on direction (a multi-decade "democratic recession"), and V-Dem's 2025–2026 reports emphasize backsliding newly reaching long-established Western democracies, naming the UK, Italy and the US among 2024's new autocratizers [S7][S8].
 
 **Conflict**
-- UCDP recorded about 122,500 battle-related deaths worldwide in 2023, down sharply from close to 277,000 in 2022 (peak intensity of the Russia-Ukraine war); Ukraine still caused about 71,000 of 2023's deaths (58% of the global total), and the Israel-Hamas war, beginning October 2023, caused over 21,000 [S9].
+- UCDP recorded about 122,500 battle-related deaths worldwide in 2023, down sharply from close to 277,000 in 2022 (peak intensity of the Russia-Ukraine war); Ukraine still caused about 71,000 of 2023's deaths (58% of the global total), and the Israel-Hamas war, which began in October 2023, caused over 21,000 battle-related deaths within that single calendar year (October–December 2023 only) [S9]. This is a different, smaller figure than the war's cumulative death toll through later years; see dossier 05 for the running Gaza total and how it is measured.
 - In 2024, UCDP recorded 11 "wars" (at least 1,000 battle deaths in the year) — the highest since 2016 — and total conflicts reached a record since records began in 1946; Ukraine remained deadliest, at roughly 76,000 battle deaths [S9].
 - These figures count direct battle deaths only, from reporting-based datasets; they exclude indirect deaths from disease, hunger or collapsed health systems in war zones, which researchers generally believe exceed direct deaths, often several times over, in protracted conflicts [S9].
 

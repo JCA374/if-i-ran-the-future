@@ -66,8 +66,9 @@ welfare state, human-rights law — built to stop it happening again.
   about half its current population, a paper in *Nature* (Erisman et al., 2008) credits the process with sustaining roughly 48% of the
   global population's food supply [S18].
 - The Montreal Protocol on Substances that Deplete the Ozone Layer was signed on 16 September 1987 and entered into force 1 January 1989;
-  it is the only UN treaty ever ratified by every member state, and by the 2020s scientific assessments confirmed the ozone layer is
-  recovering, with full recovery to 1980 levels projected around 2040 globally (later over the poles) [S19].
+  it is the only treaty ever to achieve universal ratification — 198 parties (197 states plus the European Union) — and by the 2020s
+  scientific assessments confirmed the ozone layer is recovering, with full recovery to 1980 levels projected around 2040 globally
+  (later over the poles) [S19].
 - New Zealand became the first self-governing country to give all adult women the vote on 19 September 1893; most other Western
   democracies followed only after World War I, and French women did not vote nationally until 1944, Swiss women not until 1971 [S20].
 - The USSR dissolved on 26 December 1991, ending the Cold War's bipolar order; the Berlin Wall had fallen on 9 November 1989 and Germany
@@ -149,8 +150,9 @@ following Arendt.
   estimates range from about 200 million to 1 billion depending on method [S17].
 - The Haber-Bosch process enables food production for roughly half of today's 8-billion-plus world population — a 2008 Nature study put
   the figure near 48% [S18].
-- The Montreal Protocol (1987) is the only UN treaty ratified by all 198 member states, and the ozone layer is on track for full recovery
-  by around 2040–2066 depending on region [S19].
+- The Montreal Protocol (1987) is the only treaty to achieve universal ratification: it has 198 parties — 197 states (a wider count than
+  the UN's 193 member states, since a few non-UN-member states and territories are also parties) plus the European Union — and the ozone
+  layer is on track for full recovery by around 2040–2066 depending on region [S19].
 
 ## Myths to avoid
 
@@ -176,11 +178,14 @@ following Arendt.
 
 ## Sources
 
-[S1] Encyclopedia 1914-1918-online; Clodfelter, M. (2017). *Warfare and Armed Conflicts: A Statistical Encyclopedia of Casualty and Other
-Figures, 1492–2015*. McFarland. See also Wikipedia, "World War I casualties" (summary of cited scholarship), https://en.wikipedia.org/wiki/World_War_I_casualties
+[S1] 1914-1918-online: International Encyclopedia of the First World War (Freie Universität Berlin), "Casualties."
+https://encyclopedia.1914-1918-online.net ; Clodfelter, M. (2017). *Warfare and Armed Conflicts: A Statistical
+Encyclopedia of Casualty and Other Figures, 1492–2015*. McFarland.
 
-[S2] Our World in Data and multiple historical compilations summarised at https://en.wikipedia.org/wiki/World_War_II_casualties ;
-estimates of 60–85 million are the commonly cited range across historical demography of WWII.
+[S2] Our World in Data, "War and Peace" and "Our World in Data on World War II" (Max Roser et al.),
+https://ourworldindata.org/war-and-peace-long-run ; estimates of 60–85 million are the commonly cited range across
+historical demography of WWII, cross-checked against Overy, R. (2021). *Blood and Ruins: The Great Imperial War,
+1931–1945*. Allen Lane/Penguin.
 
 [S3] United States Holocaust Memorial Museum, "Documenting Numbers of Victims of the Holocaust and Nazi Persecution,"
 https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution ; Yad Vashem,
@@ -219,8 +224,9 @@ https://www.britannica.com/topic/colonialism/Decolonization
 [S14] National Security Archive, George Washington University, "The Submarines of October,"
 https://nsarchive2.gwu.edu/NSAEBB/NSAEBB75/ ; Wikipedia summary with cited sources, "Vasily Arkhipov," https://en.wikipedia.org/wiki/Vasily_Arkhipov
 
-[S15] Wikipedia, "1983 Soviet nuclear false alarm incident" (citing primary reporting in Physics Today, APS News, and contemporaneous
-interviews with Petrov), https://en.wikipedia.org/wiki/1983_Soviet_nuclear_false_alarm_incident
+[S15] Nuclear Threat Initiative, "Stanislav Petrov" biography and incident summary, https://www.nti.org/education-center/profiles/stanislav-petrov/
+; contemporaneous and retrospective reporting in Physics Today and APS News on the 26 September 1983 Soviet early-warning
+false alarm.
 
 [S16] World Health Organization, "Smallpox," https://www.who.int/health-topics/smallpox ; CDC, "History of Smallpox," https://www.cdc.gov/smallpox/history/history.html
 

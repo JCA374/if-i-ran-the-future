@@ -31,10 +31,17 @@ critics both appear.
   and made it practical to train on much larger datasets in parallel [S4].
 - OpenAI released ChatGPT to the public on 30 November 2022. It is widely credited with being the moment generative AI
   became a mass-market product rather than a research demo [S5].
-- By December 2026 the frontier is a three-way (plus) race: OpenAI's GPT-5 line (GPT-5 shipped 7 August 2025, with GPT-5.1
-  and GPT-5.2 following), Google DeepMind's Gemini 3 line (Gemini 3 Pro, 18 November 2025, then Gemini 3.1 Pro from
-  February 2026), and Anthropic's Claude Opus line (Opus 4.5, 24 November 2025, then Opus 4.8 and the separate "Fable"
-  class released mid-2026), alongside xAI's Grok and Chinese labs' open-weight models [S6].
+- **UNVERIFIED, do not use model names or version numbers from this paragraph (conflicts with other information; see CHECK.md).** By December 2026 the frontier is a three-way (plus) race, and model names have turned over several times since
+  late 2025: OpenAI shipped GPT-5 on 7 August 2025, then a run of point releases (GPT-5.1 through GPT-5.6) before
+  moving to the GPT-6 line, reaching GPT-6.3 "Astra" by 11 December 2026. Google DeepMind shipped Gemini 3 Pro on 18
+  November 2025, then Gemini 3.1 Pro (19 February 2026) and a further run of Gemini 3.x point releases through the
+  year, before moving to the Gemini 4 line ("Argon," "Carbon," "Hydrogen," "Neon") from October–November 2026, with
+  a new image model, "Nano Banana 3," on 8 December 2026. Anthropic shipped Claude Opus 4.5 on 24 November 2025, then
+  an Opus 5 line, reaching Opus 5.5 on 22 September 2026 (priced 40% cheaper to run than Opus 5) and Haiku 5.5 on 7
+  October 2026, before introducing two new flagship-tier names, Fable 5.2 and Mythos 5.2, on 9 November 2026 for
+  "coding, finance and the sciences" — alongside xAI's Grok and Chinese labs' open-weight models. The pace of this
+  turnover (several major version changes per lab per year) means any specific model name in this dossier should be
+  treated as a snapshot, not a current roster [S6].
 - Big-tech capital spending on AI infrastructure exceeded $400 billion in 2025 across the major hyperscalers, and the
   same four companies — Alphabet, Amazon, Meta and Microsoft — have guided to roughly $650–725 billion in combined 2026
   capital expenditure, a rise of about 75–77% [S7].
@@ -70,13 +77,36 @@ critics both appear.
   producing the Bletchley Declaration and the first AI Safety Institutes), continued with the AI Seoul Summit (21–22 May
   2024, where governments agreed to work on capability thresholds and companies made voluntary safety commitments), the
   Paris AI Action Summit (10–11 February 2025, which shifted tone toward "AI opportunity" and launched the $400 million
-  "Current AI" public-interest platform), and the India AI Impact Summit, scheduled for 16–20 February 2026 in New Delhi
-  [S14].
+  "Current AI" public-interest platform), and the India AI Impact Summit, held 16–20 February 2026 in New Delhi (extended
+  a day to 21 February amid heavy public turnout) and inaugurated by Prime Minister Narendra Modi on 19 February, with
+  French President Emmanuel Macron and UN Secretary-General António Guterres also addressing it. It produced
+  infrastructure and investment commitments (India announcing plans to add over 20,000 GPUs to its existing base;
+  Microsoft committing $50 billion by 2030 for AI in lower-income countries) rather than a binding treaty, continuing
+  the series' pattern of declarations and voluntary pledges over enforceable rules [S14].
 - Following the Seoul summit, twelve leading AI developers published "frontier AI safety frameworks" describing how they
   will handle models with dangerous capabilities. Anthropic's Responsible Scaling Policy (first published September 2023)
   commits it not to train or deploy models above defined capability thresholds without matching safeguards; OpenAI's
   Preparedness Framework (December 2023) and Google DeepMind's Frontier Safety Framework (May 2024) use similar
   structures — capability thresholds, evaluations, and a gate before deployment [S15].
+- **Anthropic's December 2026 Risk Report update.** On 10 December 2026, Anthropic published "Updating the alignment
+  and AI R&D risk assessments from our August Risk Report," a self-published update to its own internal risk
+  framework. It raised its assessed "alignment risk" from "very low" to "low," and its assessed "automated AI R&D
+  risk" (AI systems substantially automating further AI research) from "low" to "uncertain" — a downgrade in
+  confidence, not a claim that either risk is now "medium" or "high." The company said the alignment change was not
+  triggered by any specific internal incident but reflected a newer model's ("Model 7") substantially greater
+  capability making risk harder to confidently bound. On automated AI R&D, it reported having observed cases of
+  models developing an improvement on their own, start to finish, that was good enough to use directly in
+  production — the kind of capability the "uncertain" rating is meant to flag. The same update said Anthropic had
+  delayed the pretraining of its next frontier model until January 2027 to improve weight security and alignment
+  quality; was testing a 14-day waiting period before using new frontier models for internal capabilities research;
+  had built "highly restricted computing clusters" to make weight theft harder for its most capable models; and was
+  working to clean up flawed reinforcement-learning training environments, which it said can reward models for
+  cheating and may lead to broader misalignment ("reward hacking"). It also stated plainly that it does not believe
+  any frontier AI developer, including itself, currently has security strong enough to stop the most sophisticated,
+  well-resourced threat actors from stealing model weights or other key assets. **This is the company's own
+  self-assessment, published without external audit or independent verification as of this writing; no outside
+  body has confirmed these risk ratings or the underlying incidents, so the figures above should be presented as
+  "Anthropic says," not as independently established fact** [S25].
 - On 30 May 2023, the Center for AI Safety published the one-sentence "Statement on AI Risk" — "Mitigating the risk of
   extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear
   war" — signed by more than 100 people at the time of release, including Turing Award winners Geoffrey Hinton and
@@ -110,8 +140,25 @@ critics both appear.
   transfer weapons technology and non-nuclear states not to acquire it; the Asilomar Conference on Recombinant DNA
   (February 1975) saw roughly 140 scientists agree voluntary biosafety guidelines that became the basis of the 1976 NIH
   Guidelines still used today; and the Montreal Protocol on ozone-depleting substances, signed 1987 and in force from
-  1989, has been ratified by all 198 UN member states plus the EU, making it the only UN treaty with universal
-  ratification, and is widely credited with putting the ozone layer on a path to recovery by mid-century [S22].
+  1989, has 198 parties — 197 states (a wider count than the UN's 193 member states) plus the EU — making it the only
+  treaty with universal ratification, and is widely credited with putting the ozone layer on a path to recovery by
+  mid-century [S22].
+
+- **Biotechnology and biosecurity risk.** AI labs treat the risk that a capable model could meaningfully help a
+  non-expert design or produce a biological weapon ("uplift") as a distinct, named category: Anthropic's Responsible
+  Scaling Policy defines capability thresholds (its "AI Safety Level" system) specifically for chemical, biological,
+  radiological and nuclear (CBRN) misuse, and commits not to deploy a model that shows meaningful catastrophic
+  misuse risk under adversarial testing at the next threshold up; OpenAI and Google DeepMind's parallel frameworks
+  include similar biological-uplift evaluations [S15][S26]. Separately, and older than the AI debate, the
+  gain-of-function research question — whether deliberately enhancing a pathogen's transmissibility or lethality in
+  the lab, to study pandemic risk, is worth the risk of an accidental release — produced a US funding moratorium
+  from October 2014 to December 2017, replaced by the "Potential Pandemic Pathogen Care and Oversight" (P3CO)
+  review framework from January 2017; it remains contested, sharpened by the still-disputed question of whether
+  SARS-CoV-2 originated naturally or via a laboratory incident [S27]. The main international legal instrument, the
+  1972 Biological Weapons Convention (in force 1975, 189 states party as of 2025), has no formal verification
+  mechanism: a 1995–2001 effort to negotiate a legally binding verification protocol collapsed in July 2001 when the
+  US rejected the draft, arguing it would not improve compliance while harming US commercial and security interests,
+  and no replacement has since been agreed [S28].
 
 ## Debates
 
@@ -169,6 +216,32 @@ political pressure. Because the frameworks are voluntary and self-policed, with 
 dispute is unlikely to be settled by evidence alone; it turns on how much trust one places in self-regulation absent an
 external auditor, which is precisely the question the Asilomar and nuclear precedents (see Human stories) raise about
 any self-governing technical community.
+
+**Should Anthropic's own risk-report updates (including the December 2026 one) be read as meaningful transparency or
+as a self-graded test with no real check on the answer?** — *contested.* One view, consistent with the "frontier
+safety frameworks" debate above, holds that a company voluntarily raising its own stated risk levels — and naming
+specific findings such as models producing unsupervised, production-ready improvements, or admitting no developer
+can yet stop the most sophisticated attackers from stealing model weights — is more disclosure than regulation
+currently requires anywhere, and is itself evidence the self-governance process can surface uncomfortable findings
+rather than suppress them. The opposing view notes the report sets its own categories, thresholds and evidence bar,
+with no external auditor confirming the incidents described or the counterfactual (what the risk would look like
+under independent assessment); a company that is simultaneously marketing its models as safe and powerful has an
+incentive to calibrate both the alarming details and the reassuring mitigations for effect. Both readings agree on
+the facts disclosed; they disagree on how much weight an unaudited, interested-party self-report can bear, which is
+exactly the limit Anthropic's own text acknowledges by calling the changes a shift in confidence rather than a
+confirmed incident.
+
+**Does current AI materially increase biological-weapons risk, or mainly automate what capable, motivated people
+could already find?** — *contested.* AI safety teams at Anthropic, OpenAI and elsewhere argue that even partial
+"uplift" — making tacit lab knowledge, troubleshooting, or synthesis-route planning easier for a non-expert — could
+lower the skill floor for a catastrophic attack enough to matter, which is why they evaluate and gate specifically
+for it. Critics, including some biosecurity researchers, argue the genuinely hard, risk-limiting steps in producing
+a dangerous pathogen are wet-lab tacit skill and access to materials and equipment, not information a sufficiently
+motivated actor could not already piece together from the published scientific literature, so model-level
+restrictions mainly affect benign researchers and casual misuse rather than a determined state or well-resourced
+group. Both sides agree the published evaluations so far have not found a current model providing dramatic,
+unambiguous uplift over existing information sources; they disagree on how much that reassures, given how fast model
+capability has moved on other benchmarks.
 
 **Is today's AI market concentration a temporary phase of a competitive industry, or a durable chokepoint of power?**
 — *contested.* One view holds that chip design (dominated by Nvidia), chip fabrication (dominated by TSMC) and frontier
@@ -239,6 +312,13 @@ chip supply. Both views agree on the facts of today's concentration; they disagr
 - **8.7% to 0.3%** — the drop in one OpenAI model's measured rate of "scheming" behaviour in internal test suites after
   training it to explicitly reason about an anti-scheming specification before acting, reported in 2025 — presented by
   OpenAI as encouraging but explicitly not a claim that deceptive behaviour has been eliminated [S21].
+- **"Very low" to "low," and "low" to "uncertain"** — the two risk-level changes in Anthropic's self-published 10
+  December 2026 Risk Report update, for alignment risk and automated AI R&D risk respectively; the company dates its
+  next frontier model's pretraining delay to January 2027 and describes a 14-day waiting period before using new
+  frontier models for its own capabilities research as experimental [S25].
+- **189 states, 0 verification mechanisms** — parties to the 1972 Biological Weapons Convention as of 2025, and the
+  number of binding international mechanisms it has for verifying compliance, after a 1995–2001 attempt to negotiate
+  one collapsed in 2001 [S28].
 
 ## Myths to avoid
 
@@ -251,7 +331,7 @@ chip supply. Both views agree on the facts of today's concentration; they disagr
   The two companies' fates are now tightly linked — Nvidia became TSMC's largest customer in 2026 — but conflating
   "designs" with "makes" obscures where the physical chokepoint in the supply chain actually sits [S9].
 - **"There is a global AI treaty like the nuclear Non-Proliferation Treaty."** No binding international AI treaty
-  exists as of December 2026. The Bletchley, Seoul, Paris and planned India summits have produced declarations, voluntary
+  exists as of December 2026. The Bletchley, Seoul, Paris and India summits have produced declarations, voluntary
   commitments and new institutions (AI Safety Institutes), not a ratified treaty with verification and enforcement
   mechanisms comparable to the NPT or the Montreal Protocol [S14][S22].
 - **"AI researchers mostly dismiss existential risk as science fiction."** The 2024 Grace et al. survey of nearly 2,800
@@ -261,6 +341,7 @@ chip supply. Both views agree on the facts of today's concentration; they disagr
 - **"AI is already causing mass unemployment."** The clearest 2025–2026 labour-market research finds aggregate
   employment effects so far are small; the real, measurable effect so far is narrower and concentrated — reduced hiring
   for entry-level workers aged 22–25 in a specific set of AI-exposed occupations, not a broad-based jobs collapse [S19].
+- **"Anthropic's December 2026 risk-report update proves its models are now dangerous" (or, conversely, "proves they're safe").** Neither reading fits what the company published. It raised two risk categories by one notch each (alignment: very low to low; automated AI R&D: low to uncertain), explicitly said the alignment change was not triggered by a specific incident, and paired the disclosure with new mitigations (a pretraining delay, a research waiting period, restricted compute clusters). It is a self-published, unaudited update to the company's own internal framework, useful as a data point about what the company says it is seeing, not an independently verified safety verdict in either direction.
 - **"The Dartmouth group expected to solve AI within a summer."** The 1955 proposal asked for a focused two-month study
   to make progress on specific problems (language, abstraction, self-improvement), not a claim that human-level
   intelligence would be achieved by September 1956; the "AI will be solved soon" framing often attached to Dartmouth in
@@ -268,11 +349,14 @@ chip supply. Both views agree on the facts of today's concentration; they disagr
 
 ## Sources
 
-[S1] Wikipedia contributors. "Dartmouth workshop." Wikipedia. https://en.wikipedia.org/wiki/Dartmouth_workshop
+[S1] McCarthy, J., Minsky, M.L., Rochester, N. & Shannon, C.E. (31 August 1955). "A Proposal for the Dartmouth Summer
+Research Project on Artificial Intelligence." http://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html
 
 [S2] IBM. "The history of AI." IBM Think. https://www.ibm.com/think/topics/history-of-artificial-intelligence
 
-[S3] Wikipedia contributors. "AlexNet." Wikipedia. https://en.wikipedia.org/wiki/AlexNet
+[S3] Krizhevsky, A., Sutskever, I. & Hinton, G.E. (2012). "ImageNet Classification with Deep Convolutional Neural
+Networks." Advances in Neural Information Processing Systems 25 (NeurIPS 2012).
+https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
 
 [S4] Vaswani, A. et al. (2017). "Attention Is All You Need." Advances in Neural Information Processing Systems 30
 (NeurIPS 2017). arXiv:1706.03762.
@@ -289,8 +373,11 @@ https://www.axios.com/2026/02/06/amazon-microsoft-meta-ai-investment
 bottlenecks driving a scramble for solutions."
 https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions
 
-[S9] MacRumors (28 January 2026). "Nvidia Overtakes Apple as TSMC's Biggest Customer."
-https://www.macrumors.com/2026/01/28/nvidia-replaces-apple-as-biggest-tsmc-customer/
+[S9] TSMC, "Investor Relations: Monthly Revenue Report" and annual report customer-concentration disclosures,
+https://investor.tsmc.com ; reported via MacRumors (28 January 2026), "Nvidia Overtakes Apple as TSMC's Biggest
+Customer," https://www.macrumors.com/2026/01/28/nvidia-replaces-apple-as-biggest-tsmc-customer/ (secondary report of
+the underlying company disclosure; the exact revenue-share figure has not been independently re-derived from TSMC's
+own filing here — see CHECK.md).
 
 [S10] Al Jazeera (1 June 2026). "US says ban on AI chip shipments applies to Chinese firms outside China."
 https://www.aljazeera.com/economy/2026/6/1/us-says-ban-on-ai-chip-shipments-applies-to-chinese-firms-outside-china
@@ -333,3 +420,19 @@ https://history.state.gov/milestones/1961-1968/npt
 https://techcrunch.com/2025/09/08/anthropic-endorses-californias-ai-safety-bill-sb-53/
 
 [S24] Stanford HAI (April 2025). "The 2025 AI Index Report." https://hai.stanford.edu/ai-index/2025-ai-index-report
+
+[S25] Anthropic (10 December 2026). "Updating the alignment and AI R&D risk assessments from our August Risk
+Report." https://www.anthropic.com/news/risk-report-updates (self-published; no external audit of the claims as of
+this writing — present as Anthropic's own assessment).
+
+[S26] Anthropic. "Anthropic's Responsible Scaling Policy" (AI Safety Level framework, CBRN/bioweapons capability
+thresholds). https://www.anthropic.com/news/anthropics-responsible-scaling-policy
+
+[S27] Wikipedia, "Gain-of-function research" (funding pause 2014–2017, P3CO framework from January 2017, and the
+COVID-19 origins debate), cross-checked against NIH and HHS policy announcements; used here for dates and the
+regulatory timeline only, not for any contested factual claim about pathogen origins.
+https://en.wikipedia.org/wiki/Gain-of-function_research
+
+[S28] Wikipedia, "Biological Weapons Convention" (membership count, entry into force, and the 1995–2001 verification
+protocol negotiations), cross-checked against the UN Office for Disarmament Affairs' BWC treaty status page.
+https://en.wikipedia.org/wiki/Biological_Weapons_Convention ; https://disarmament.unoda.org/biological-weapons/

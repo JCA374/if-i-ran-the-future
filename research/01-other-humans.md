@@ -72,14 +72,16 @@ other branches are gone and we are the only ones left.
   comes from at least two deeply divergent Denisovan-related source populations that themselves split more than 350,000 years ago, implying
   several distinct contact events [S14].
 - The Ust'-Ishim individual, a roughly 45,000-year-old modern human from Siberia, carries about 2% Neanderthal DNA in segments long enough
-  to date the admixture event behind it to within about 50,000–60,000 years before his death, among the earliest direct genetic snapshots
-  of the interbreeding period [S15].
+  for Fu et al. (2014) to date the admixture event behind it to roughly 50,000–60,000 years ago (before present) — that is, only about
+  5,000–15,000 years before Ust'-Ishim himself lived — among the earliest direct genetic snapshots of the interbreeding period [S15].
 - Oase 1, a roughly 40,000-year-old modern human from Peștera cu Oase, Romania, carried 6–9% Neanderthal ancestry — far above the modern
   average — because he had a Neanderthal ancestor as recently as four to six generations back in his family tree, direct proof of ongoing,
   not just ancient one-off, interbreeding [S16].
-- A major 2024 study (fitting Neanderthal DNA segment lengths across 58 ancient and 275 present-day genomes) dated the principal pulse of
-  Neanderthal–sapiens admixture to an average of about 47,000 years ago, with the mixing beginning around 50,500 years ago and continuing
-  for roughly 7,000 years, published simultaneously in Science and Nature in December 2024 [S17].
+- A major study by Leonardo Iasi and colleagues (fitting Neanderthal DNA segment lengths across dozens of ancient and hundreds of
+  present-day genomes) dated the principal pulse of Neanderthal–sapiens admixture to an average of about 47,000 years ago, with the mixing
+  beginning around 50,500 years ago and continuing for roughly 7,000 years, published in Science in December 2024; a companion study of
+  two newly sequenced ~45,000-year-old modern-human genomes, published at the same time in Nature by a separate Max Planck Institute for
+  Evolutionary Anthropology team, independently reached a similar ~47,000-year estimate [S17].
 - Genetic evidence shows Neanderthal populations were small and increasingly fragmented toward the end; a 2022 genome from Chagyrskaya Cave
   and a 2024 study of late northwestern European Neanderthals found at least two genetically distinct, geographically separated groups by
   the time of extinction, though the latter study also found one of these late groups was surprisingly diverse rather than badly inbred,
@@ -270,8 +272,10 @@ https://www.nature.com/articles/nature514413a (Ust'-Ishim)
 [S16] Fu, Q. et al. (2015). "An early modern human from Romania with a recent Neanderthal ancestor." Nature, 524, 216–219 (Oase 1).
 https://www.nature.com/articles/nature14558
 
-[S17] Arnaud, F. et al. / Iasi, L. et al. (2024). "Earliest modern human genomes constrain timing of Neanderthal admixture," published in
-Science and Nature, December 2024; summarized by UC Berkeley. https://news.berkeley.edu/2024/12/12/a-new-timeline-for-neanderthal-interbreeding-with-modern-humans/
+[S17] Iasi, L.N.M. et al. (2024). "Neandertal ancestry through time: Insights from genomes of ancient and present-day humans." Science,
+386(6727), published 13 December 2024 (first author Leonardo Iasi, Max Planck Institute for Evolutionary Anthropology). A companion
+Nature study, analysing two ~45,000-year-old genomes, reached a similar admixture-timing estimate and was published the same week;
+summarized by UC Berkeley. https://news.berkeley.edu/2024/12/12/a-new-timeline-for-neanderthal-interbreeding-with-modern-humans/
 
 [S18] Peyrégne, S. et al. (2024). "Insights into Neanderthal population history from a late Neanderthal genome," Cell Genomics; and
 follow-up reporting on genetic diversity in late northwestern European Neanderthals (2024), summarized by University of Copenhagen and

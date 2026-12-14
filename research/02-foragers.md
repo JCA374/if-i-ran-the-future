@@ -78,7 +78,10 @@ For nearly all of the roughly 300,000-year history of *Homo sapiens*, there was 
 [S9] Hawkes, K., O'Connell, J. F., & Blurton Jones, N. G. (1997, 1998). "Hadza women's time allocation, offspring provisioning, and the evolution of long postmenopausal life spans." *Current Anthropology*; follow-up work summarized at https://content.csbs.utah.edu/~hawkes/
 [S10] Anderson, A., Chilczuk, S., Nelson, K., Ruther, R., & Wall-Scheffler, C. (2023). "The myth of Man the Hunter: Women's contribution to the hunt across ethnographic contexts." *PLOS ONE*. https://pmc.ncbi.nlm.nih.gov/articles/PMC10306201
 [S11] Bowles, S. (2009). "Did warfare among ancestral hunter-gatherers affect the evolution of human social behaviors?" *Science*; critique summarized in Fry, D. & Söderberg, P. (2013), *Science*, and in discussion at https://theconversation.com/our-foraging-ancestors-werent-particularly-war-like-16407
-[S12] Trinkaus, E., Buzhilova, A. P., et al. (2014, 2017, 2018). Studies of the Sunghir (Sungir) burials. Summarized in *Archaeology* magazine, https://archaeology.org/news/2018/02/14/180214-russia-sunghir-burials/ and Wikipedia, https://en.wikipedia.org/wiki/Sungir
+[S12] Trinkaus, E., Buzhilova, A.P., Mednikova, M.B. & Dobrovolskaya, M.V. (2014). *The People of Sunghir: Burials,
+Bodies, and Behavior in the Earlier Upper Paleolithic*. Oxford University Press; Trinkaus, E. & Buzhilova, A.P.
+(2018). "Diversity and differential disposal of the dead at Sunghir." *Antiquity*, 92(361), 7–21.
+https://doi.org/10.15184/aqy.2017.223
 [S13] Bar-Yosef Mayer, D. E., Vandermeersch, B., & Bar-Yosef, O. (2009), and Sehasseh, E. M. et al. (2021), on Taforalt and Skhul shell beads; review in *Nature Human Behaviour* (2023) on shell bead exchange networks. https://www.nature.com/articles/s41562-023-01803-6
 [S14] Ames, K. M. & Maschner, H. D. G. (1999). *Peoples of the Northwest Coast: Their Archaeology and Prehistory*. Thames & Hudson; summary at https://web.pdx.edu/~amesk/images/pdfs/tempoandscale-2.pdf
 [S15] Haas, R., Watson, J., Buonasera, T., et al. (2020). "Female hunters of the early Americas." *Science Advances*. Summarized at UC Davis news, https://www.ucdavis.edu/news/early-big-game-hunters-americas-were-female-researchers-suggest
