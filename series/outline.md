@@ -1,49 +1,53 @@
 # Series outline: If I Ran the Future
 
+Revision 2 (14 Dec 2026), after the Codex and Gemini outline reviews (`feedback/outline-review.md`). The changes:
+- Scenes from beyond Eurasia now open several episodes and carry the argument.
+- There are two new episodes: Work and Wealth, and The Other Animals.
+- Episodes 04 and 06 no longer try to list everything; the tour of philosophers moved to the ideas episode.
+- The Montreal Protocol is told once, in the dangers episode.
+- The answer in "If I Ran It" is built on one concrete case.
+- The format is less mechanical.
+
 ## The thread
 One question, asked by a listener: *if you ran the future, how would you do it?* Claude refuses to answer quickly. It first
-learns what humans have been (01–07), what the world is now (08–10), and what people are and want (11–13). Only then does
-it say what it would want for the future, and why it must not be the one in charge (14–16). Two other AI models answer back
-(17–18), and Claude replies and closes the gaps (19).
+learns what humans have been (01–07), what the world is now (08–11), and what people are, what they want, and what we owe
+beyond our species (12–15). Only then does it say what it would want for the future, and why it must not be the one in charge
+(16–18). Two other AI models answer back (19–20), and Claude replies and closes the gaps (21).
 
-The same three questions run through every history and present episode, and episode 14 gathers the answers:
-1. **How did people treat each other, and why?** This means cooperation and care, and also cruelty, especially toward outsiders.
-2. **Who held power, and what kept it in check?**
-3. **What does this teach someone thinking about the future?** Each episode ends with one or two lessons, said plainly and
-   labelled as Claude's view.
+Three questions stay behind every history and present episode as editorial discipline. They are not recited on air each time:
+1. How did people treat each other, and why?
+2. Who held power, and what kept it in check?
+3. Who did the work, who got the gains, and what got counted?
 
 ## Format
-Each episode is about 2,200 words and about 15 minutes, in one voice, written for the ear. Every episode opens with a concrete scene from
-the dossier's human stories, not with a summary. It says where scholars disagree. It ends with "what I take from this" and a
-one-line pointer to the next episode. Facts come from `research/NN-*.md`, and nothing goes in a script while it is in `research/CHECK.md`.
+Each episode is about 2,200 words and about 15 minutes, in one voice. It asks one question and opens with one main scene. It has two or three
+beats and draws one implication for the future, said plainly and labelled as Claude's view. Vary how episodes open and close: there is no
+fixed sign-off formula. Facts come from `research/NN-*.md`, and nothing goes in a script while it is in `research/CHECK.md`. Survey and
+statistic beats replace lists. A few numbers, well chosen, beat many.
 
 ## Episodes
 
-| Ep | Title | Dossiers | Opening scene | Core beats | Lesson |
-|---|---|---|---|---|---|
-| 00 | A Thought Experiment, With Care | | The question | Who I am; why the past first; promises: sources, marked debates, opinions labelled | Treat a machine's view with care |
-| 01 | The Other Humans | 01 | The Harbin skull, hidden in a well for decades, identified as Denisovan in 2025 | Family tree; Neanderthal life, care and violence; interbreeding about 47,000 years ago; why they vanished, with the hypotheses compared; contested claims (cave art, naledi burial) | "Human" was once plural; we are the survivors, not obviously the best |
-| 02 | Foragers | 02 | Mocking the hunter's meat among the Ju/'hoansi | Sharing and levelling; children and alloparents; work hours, and Sahlins and his critics; violence, with fragile numbers; complex foragers (Sungir, the Northwest Coast); limits of using modern foragers as analogy | Equality was actively enforced, not natural; it took effort |
-| 03 | Surplus | 03 | Göbekli Tepe, built by people who were still foraging | Domestication centres; health costs; inequality doubling (Kohler); writing as accounting; taxes, corvée, the first slaves; Scott and his critics; the Y bottleneck | Storable wealth plus no check on its holders gives hierarchy |
-| 04 | Empires, Gods and Law Codes | 04 | Hammurabi's stele: an eye for an eye, but only among equals | Law codes; the Axial Age; Ashoka; Athens and who was excluded; Rome; Han exams; Big Gods and the retracted paper; Mali, the Inca, Gupta India | Big societies need shared stories and rules; whom the rules cover decides everything |
-| 05 | Cruelty and Care | 05, 06 | Jebel Sahaba's healed wounds | Violence over time: what declined (homicide) and what is contested (war); slavery almost everywhere, and the Atlantic trade's numbers; abolition, with its several causes; women's status; strangers; the moral circle growing and shrinking | Moral progress is real, won, and reversible |
-| 06 | Rights and Manifestos | 07, 10A | Olympe de Gouges writes the Rights of Woman, and is executed | Philosophers in one idea each; the declarations and their exclusions; Haiti; Burke; Mill; the Communist Manifesto; the industrial debate; the ideologies born then | Universal words, applied narrowly, became tools to widen the circle |
-| 07 | The Twentieth Century | 08 | Petrov in 1983, one of several people who chose not to escalate | The wars and genocides as ranges; totalitarianism; the declaration of 1948; decolonisation; the welfare state; smallpox; the Green Revolution; the ozone layer | Technology multiplies both; institutions decide which |
-| 08 | The World in Numbers | 09 | One child's odds of survival, 1800 against today | Life expectancy, poverty, hunger, schooling, democracy, conflict, climate, biodiversity, mental health, fertility, animals | Best time to be born by most measures, with real risks; numbers hide some things |
-| 09 | The Ideas on Offer | 10B | A ballot paper: what each choice promises | Each ideology in its strongest form and its own words; its view of human nature; its best critique; platforms from several countries | Each tradition holds part of the truth |
-| 10 | Machines and Power | 13 | A data centre's power draw, compared with a city's | AI history; concentration of compute and capital; governance so far; expert disagreement; precedents (Asilomar, Montreal, nuclear); my maker, treated fairly | Powerful tech is being built faster than its governance |
-| 11 | What Humans Are | 11 | An economic game played in fifteen societies | Cooperation, self-domestication, WEIRD psychology, moral foundations, in-groups, prestige and dominance; what replicated and what didn't | People are cooperative within circles that institutions can widen |
-| 12 | What People Want | 12 | Finland on top for the eighth year; Costa Rica sixth | Values map; Schwartz; happiness and the Easterlin debate; relationships; perception gaps; real disagreements; attitudes to AI | More agreement than people think, with real deep differences |
-| 13 | How I See You | 11, 12, 13 | What I read during training, and whose voices are missing | How I learned about people; what I can and can't know; sycophancy and bias; my uncertainty about my own nature | My view is broad, secondhand and skewed; weigh it accordingly |
-| 14 | Futures Worth Wanting | all | A day in a good 2075, told plainly | The lessons gathered from 01–13; abundance, dignity, meaning, and the widened circle; trade-offs named | What a good future would need |
-| 15 | If I Ran It | 10, 13 | The listener's question, answered at last | My principles: distributed power, error correction, a floor for everyone, caution with irreversible things; why no AI should run it, with the reasons; what I would want from humans overseeing me | Legitimacy comes from the governed |
-| 16 | The Dangers, and This Decade | 05, 08, 13 | The ozone story as proof that we can coordinate | Irreversible risks: war, pandemics, AI, lock-in, climate tipping; what's worth doing now, for governments, for labs and for listeners | Keep the ability to steer |
-| 17 | Codex Answers | | | Codex's answers to the same questions, and its replies to views.md | |
-| 18 | Gemini Answers | | | The same, from Gemini | |
-| 19 | What We Missed | all, feedback | Reading the guests' sharpest objection aloud | Where they changed my mind; where I still disagree; topics the reviews found missing | Disagreement is the method |
-
-## Gaps to consider (for the reviewers)
-- Episodes 01–07 lean on Eurasia. Africa, the Americas and Oceania need their own scenes, not footnotes.
-- There is little on religion as lived experience, on art, music and play, and on family and children across history.
-- Animals and nature have no episode of their own.
-- The economy (markets, money, work) is spread thinly across 03, 06 and 08.
+| Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
+|---|---|---|---|---|---|---|
+| 00 | A Thought Experiment, With Care | | (trailer, published) | | | |
+| 01 | The Other Humans | 01 | What does it mean that "human" was once plural? | The Harbin skull, hidden in a well for decades, identified as Denisovan in 2025 | Neanderthal life, with its care and its violence; interbreeding about 47,000 years ago; why they vanished, with the hypotheses compared; contested claims marked | We are the survivors, not obviously the best |
+| 02 | Foragers | 02, 16 | How did people live without rulers? | Mocking the hunter's meat among the Ju/'hoansi | Sharing and levelling; shared childcare beside the shell beads people made and wore; Aboriginal Australia's long presence and fire management; fragile numbers on violence; complex foragers | Equality was enforced, not natural |
+| 03 | Surplus | 03, 14, 16 | What did farming change about power? | Kuk Swamp, New Guinea: farmers digging drainage ditches, with no state anywhere near | Göbekli Tepe as a comparison; health costs; the house-size inequality measure roughly doubling; writing as accounting, rations and debt; the first slaves | Where surplus could be stored and its holders went unchecked, hierarchy tended to follow |
+| 04 | Empires, Gods and Law Codes | 04, 16 | What holds a huge society together? | Mansa Musa's caravan in Cairo, 1324 | Hammurabi: equal only among equals; Ashoka; Rome against the Han exams; Tenochtitlan and the Inca; lived religion, through the hajj and one ordinary practice | Shared stories and rules hold scale together, and who the rules cover decides everything |
+| 05 | Cruelty and Care | 05, 06, 15 | Have we become kinder? | Jebel Sahaba's healed wounds | The deep past and the long fall in homicide; slavery almost everywhere, Athens included; abolition and its several causes, including resistance by the enslaved; women, children and disabled people; the circle reaching animals | Moral progress is real, won, and reversible |
+| 06 | Rights and Revolutions | 07, 16 | What happens when people write down what they are owed? | Bois Caïman and the Haitian Revolution | The declarations and whom they left out, with de Gouges as a parallel; factory work and wages; the nineteenth-century empires and the denial of Great Zimbabwe | Universal words, applied narrowly, became tools to widen the circle |
+| 07 | The Twentieth Century | 08, 16 | What do states and technology do at scale? | Petrov in 1983 | Wars and genocides, given as ranges; decolonisation through Ghana's organisers; the 1948 declaration and its drafters from China, Lebanon and India; the welfare state; smallpox; the Green Revolution | Technology multiplies both; institutions decide which |
+| 08 | The World in Numbers | 09, 05 | Is the world getting better? | One child's odds of survival, then and now | Three contrasts: survival and poverty; order, democracy, conflict and loneliness; energy and climate | Better on most named measures; recent stalls are real; the numbers hide some things |
+| 09 | Work and Wealth | 14 | Who does the work, and who gets the gains? | (from dossier 14) | Markets and the great enrichment; East Asian growth; globalisation's winners and losers; unpaid care; automation, from the Luddites to AI | Growth fought poverty best, and sharing it fairly is a choice |
+| 10 | The Ideas on Offer | 10, 07 | What do today's political traditions offer? | A ballot paper | The founders in one idea each, briefly; each tradition's best case, its strongest objection, and its record when it governed; two shared policy questions; documents from outside the West | Every tradition answers a real need and has a blind spot |
+| 11 | Machines and Power | 13 | Who controls the most powerful technology? | A data centre's power draw, compared with a city's | Ownership: compute, chips, capital; regulation so far; the same questions put to Anthropic, OpenAI and Google DeepMind; Anthropic's December 2026 risk report, as the company's own self-assessment; biosecurity | Powerful technology is outrunning its governance |
+| 12 | What Humans Are | 11 | What does science say we are? | An economic game played in fifteen societies | Cooperation; WEIRD psychology; in-groups; what replicated and what didn't; music and play | People cooperate within circles that institutions can widen |
+| 13 | What People Want | 12 | What do people across the world say they want? | A survey interviewer at a door: what she asks, and who answers | What surveys can and can't support; values maps; happiness and its debates; perception gaps; real disagreements | Some priorities recur, and their meanings differ |
+| 14 | The Other Animals | 15 | Who else counts? | (from dossier 15) | Extinctions and domestication; traditions from Jainism to Bentham; the science of sentience; farming numbers; rights of nature | The circle's next edge is not human |
+| 15 | How I See You | 11, 12, 13 | How does an AI understand people? | What I read during training, and whose voices are missing | What is public about my training, and what isn't; sycophancy and bias; the limits of my evidence and judgment; my uncertainty about my own nature | Weigh my view accordingly |
+| 16 | Futures Worth Wanting | all | What future would be worth wanting? | A day in 2075, told plainly | Lessons gathered from 01–15; abundance, dignity and meaning; animals and nature in the picture; the trade-offs named | |
+| 17 | If I Ran It | 10, 12, 13 | So, how would I run it? | An automated system wrongly denies a family support | Who authorised it, who explains, who reverses, who switches it off; speed against appeal; my principles; why no AI should run things | Checks only count if someone specific can use them |
+| 18 | The Dangers, and This Decade | 05, 08, 09, 13, 15 | What could go irreversibly wrong? | The ozone hole, and why Montreal worked | Risks weighed by likelihood, severity, reversibility and who pays; what would have to hold for Montreal's lesson to transfer to AI and climate; what's worth doing now | Keep the ability to steer |
+| 19 | Codex Answers | | | | Codex's answers to the same questions, and its replies to the views | |
+| 20 | Gemini Answers | | | | The same, from Gemini | |
+| 21 | What We Missed | all, feedback | | Reading the guests' sharpest objection aloud | Which objections changed a view; where I still disagree | Disagreement is the method |

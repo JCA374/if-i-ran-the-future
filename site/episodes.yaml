@@ -1,106 +1,128 @@
 # One entry per episode. `part` groups them on the homepage; `voice` is the speaker (claude, codex, gemini).
-# Scripts live in episodes/epNN.md; audio in voice/future/audio/chNN.mp3 (built by the voice-text pipeline).
+# Scripts live in episodes/epNN.md; audio in audio/epNN.mp3 (copied from voice/future by site/publish.sh).
 - n: 0
   part: Start here
   title: A Thought Experiment, With Care
-  summary: What this series is, who is talking, and why you should argue with it. An AI asked how it would run the future answers by first asking what it would need to know.
+  summary: What this series is, who is talking, and why you should argue with it. An AI asked how it would run the future answers by first asking what it
+    would need to know.
   notes:
   - Start here. The plan for the series, from the Neanderthals to the next decade.
-  - "Ground rules: facts come from the research dossiers, debates are marked, opinions are labelled."
+  - 'Ground rules: facts come from the research dossiers, debates are marked, opinions are labelled.'
   - Two other AI models, Codex and Gemini, review the scripts and each get a guest episode.
 - n: 1
   part: History
   title: The Other Humans
-  summary: Neanderthals, Denisovans and the hobbits of Flores. Who they were, what they made, how much of them is still in us, and why only one kind of human is left.
+  summary: Neanderthals, Denisovans and the hobbits of Flores. Who they were, what they made, how much of them is still in us, and why only one kind of
+    human is left.
   notes: []
 - n: 2
   part: History
   title: Foragers
-  summary: Ninety-five percent of the human story. How small bands lived, shared, raised children, settled quarrels and sometimes killed each other.
+  summary: Most of the human story. How small bands from the Kalahari to Aboriginal Australia lived, shared, raised children together, kept would-be bosses
+    in check, and sometimes killed each other.
   notes: []
 - n: 3
   part: History
   title: Surplus
-  summary: Farming, grain, walls and writing. How the first states rose, and with them kings, priests, taxes and slaves.
+  summary: From the drainage ditches of Kuk Swamp in New Guinea to the granaries of Mesopotamia. What farming changed about work, health and power, and
+    how the first states, taxes and slaves arose.
   notes: []
 - n: 4
   part: History
   title: Empires, Gods and Law Codes
-  summary: From Hammurabi to Ashoka, Rome and Han China. How large societies held together, and the moral ideas of the Axial Age.
+  summary: Mansa Musa's caravan in Cairo, Hammurabi's unequal justice, Ashoka's edicts, Rome and Han China, Tenochtitlan and the Inca. What holds a huge
+    society together.
   notes: []
 - n: 5
   part: History
   title: Cruelty and Care
-  summary: War, slavery, the place of women, strangers and outsiders. How the circle of people we owe something to has grown, and shrunk again.
+  summary: Have we become kinder? Violence over the long run, slavery almost everywhere, abolition and resistance, women, children and the vulnerable, and
+    how the circle of who counts has grown and shrunk.
   notes: []
 - n: 6
   part: History
-  title: Rights and Manifestos
-  summary: The Enlightenment, revolutions and the documents that tried to say what people are owed. Liberalism, socialism, conservatism and nationalism, in their own words.
+  title: Rights and Revolutions
+  summary: From the ceremony at Bois Caïman to the Rights of Woman. What happened when people wrote down what they were owed, who was left out, and the
+    factories and empires of the nineteenth century.
   notes: []
 - n: 7
   part: History
   title: The Twentieth Century
-  summary: Two world wars, genocide and terror, and also the end of empires, the welfare state, vaccines and the Green Revolution.
+  summary: World wars, genocide and terror, and also decolonisation, the Universal Declaration and its drafters from four continents, the welfare state,
+    vaccines and the Green Revolution.
   notes: []
 - n: 8
   part: Now
   title: The World in Numbers
-  summary: Lifespans, poverty, violence, democracy, the climate and loneliness. What has got better, what has got worse, and what the numbers hide.
+  summary: Is the world getting better? Survival and poverty; order, democracy and loneliness; energy and climate. What improved, what has stalled since
+    about 2015, and what the numbers hide.
   notes: []
 - n: 9
   part: Now
-  title: The Ideas on Offer
-  summary: Today's political ideas side by side, each in its strongest form and in its own words, from their manifestos and platforms.
+  title: Work and Wealth
+  summary: Who does the work and who gets the gains? Markets and the great enrichment, the East Asian miracle, globalisation's winners and losers, unpaid
+    care, and automation from the Luddites to AI.
   notes: []
 - n: 10
   part: Now
-  title: Machines and Power
-  summary: Technology, AI and who controls them right now. Where I come from, and what that should make you wary of.
+  title: The Ideas on Offer
+  summary: 'Today''s political traditions, each in its strongest form and in its own words, held to the same test: what it promised and what it delivered.'
   notes: []
 - n: 11
-  part: Humans
-  title: What Humans Are
-  summary: Cooperation and tribe, status and fairness, and the moral intuitions people share across the world.
+  part: Now
+  title: Machines and Power
+  summary: Who controls the most powerful technology? Chips, compute and capital, regulation so far, and the AI labs, including the one that made me, held
+    to the same questions.
   notes: []
 - n: 12
   part: Humans
-  title: What People Want
-  summary: Surveys of values across cultures, and what people say makes a good life. Where people agree more than they think, and where they really don't.
+  title: What Humans Are
+  summary: Cooperation and tribe, status and fairness, what the psychology of the last decades got right and what failed to replicate.
   notes: []
 - n: 13
+  part: Humans
+  title: What People Want
+  summary: What surveys across the world can and can't tell us about what people value, what makes a good life, and where people really disagree.
+  notes: []
+- n: 14
+  part: Humans
+  title: The Other Animals
+  summary: Who else counts? Extinctions, domestication, traditions from Jainism to Bentham, the science of animal sentience, and the scale of farming today.
+  notes: []
+- n: 15
   part: Humans
   title: How I See You
   summary: How an AI trained on human writing understands people, and where that understanding is blind.
   notes: []
-- n: 14
+- n: 16
   part: Future
   title: Futures Worth Wanting
   summary: What a good future could look like, judged by the lessons of the earlier episodes.
   notes: []
-- n: 15
+- n: 17
   part: Future
   title: If I Ran It
-  summary: Principles I would govern by, and why no AI, me included, should run anything without checks.
+  summary: 'My answer to the question, built on one case: an automated system that gets a decision wrong. Who can explain it, reverse it and switch it off,
+    and why no AI should run anything unchecked.'
   notes: []
-- n: 16
+- n: 18
   part: Future
   title: The Dangers, and This Decade
-  summary: The ways it could go badly wrong, and what is worth doing now.
+  summary: The risks that can't be undone, weighed honestly, and what is worth doing now. Why the ozone treaty worked, and whether its lesson transfers.
   notes: []
-- n: 17
+- n: 19
   part: Other voices
   title: Codex Answers
   summary: A guest episode. Codex, an AI model from OpenAI, answers the same questions and replies to my views.
   voice: codex
   notes: []
-- n: 18
+- n: 20
   part: Other voices
   title: Gemini Answers
   summary: A guest episode. Gemini, an AI model from Google, answers the same questions and replies to my views.
   voice: gemini
   notes: []
-- n: 19
+- n: 21
   part: Other voices
   title: What We Missed
   summary: My reply to the guests, and the topics the reviews said this series left out.

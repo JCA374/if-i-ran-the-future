@@ -8,3 +8,4 @@ voice/*/audio/*.wav
 voice/*/.review/
 # narration work dir holds absolute paths and caches; finished MP3s are copied to audio/ by site/publish.sh
 voice/
+feedback/.*.log

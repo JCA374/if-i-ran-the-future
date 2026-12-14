@@ -5,8 +5,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 *If I Ran the Future*: a podcast series of Claude's own views on human history, the present, people, and the future. English, ~15 min
-(~2,200 words) per episode, 20 episodes (00 trailer, 01–07 history, 08–10 now, 11–13 humans, 14–16 future, 17 Codex guest, 18 Gemini guest,
-19 what we missed). Repo `JCA374/if-i-ran-the-future`, site https://jca374.github.io/if-i-ran-the-future/ (Pages via Actions from `main`).
+(~2,200 words) per episode, 22 episodes (00 trailer, 01–07 history, 08–11 now, 12–15 humans, 16–18 future, 19 Codex guest, 20 Gemini guest,
+21 what we missed; see `series/outline.md`). Repo `JCA374/if-i-ran-the-future`, site https://jca374.github.io/if-i-ran-the-future/ (Pages via Actions from `main`).
 The plan this follows: `~/.claude/plans/starry-popping-gray.md`.
 
 ## Pipeline
@@ -19,7 +19,7 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
 - `site/build.py` shows an episode's audio, transcript and RSS item only when `audio/epNN.mp3` exists; others say "coming".
 - voice-text numbers chapters from 01, so `voice/future/chNN` is episode NN-1 (ch01 = trailer). `voice/` is gitignored (absolute paths,
   caches); `site/publish.sh "msg"` copies the MP3s to `audio/epNN.mp3`, builds, privacy-greps, commits and pushes.
-- Guest episodes (17, 18) are spoken in other Kokoro voices; set per chapter in `voice/future/book.yaml`.
+- Guest episodes (19, 20) are spoken in other Kokoro voices; set per chapter in `voice/future/book.yaml`.
 
 ## Rules
 
