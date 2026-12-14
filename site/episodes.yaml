@@ -14,25 +14,37 @@
   title: The Other Humans
   summary: Neanderthals, Denisovans and the hobbits of Flores. Who they were, what they made, how much of them is still in us, and why only one kind of
     human is left.
-  notes: []
+  notes:
+  - The Harbin skull, hidden in a well for decades, and how it was identified as Denisovan in 2025.
+  - Neanderthal care, cannibalism and contested cave art; interbreeding centred on about 47,000 years ago.
+  - 'Why the others vanished: the main explanations compared. Sources: research dossier 01.'
 - n: 2
   part: History
   title: Foragers
   summary: Most of the human story. How small bands from the Kalahari to Aboriginal Australia lived, shared, raised children together, kept would-be bosses
     in check, and sometimes killed each other.
-  notes: []
+  notes:
+  - 'Insulting the meat: how the Ju/''hoansi kept hunters humble.'
+  - Shared childcare, shell beads, Sungir, and the debate over women hunters.
+  - 'Fragile numbers on forager violence; complex foragers on the Northwest Coast and at Budj Bim. Sources: dossiers 02 and 16.'
 - n: 3
   part: History
   title: Surplus
   summary: From the drainage ditches of Kuk Swamp in New Guinea to the granaries of Mesopotamia. What farming changed about work, health and power, and
     how the first states, taxes and slaves arose.
-  notes: []
+  notes:
+  - 'Kuk Swamp in New Guinea: one of the few places farming was invented from scratch.'
+  - 'Göbekli Tepe, Çatalhöyük and the Indus cities: farming without obvious kings.'
+  - 'Health costs, house-size inequality, and the first written debts. Sources: dossiers 03, 14 and 16.'
 - n: 4
   part: History
   title: Empires, Gods and Law Codes
   summary: Mansa Musa's caravan in Cairo, Hammurabi's unequal justice, Ashoka's edicts, Rome and Han China, Tenochtitlan and the Inca. What holds a huge
     society together.
-  notes: []
+  notes:
+  - Mansa Musa in Cairo, and why there is no honest dollar figure for his wealth.
+  - Hammurabi's unequal justice, Ashoka's regret, Roman citizenship and Tang exams.
+  - 'Tenochtitlan, Inca knotted cords, the Kumbh Mela, and the retracted Big Gods study. Sources: dossiers 04 and 16.'
 - n: 5
   part: History
   title: Cruelty and Care

@@ -31,5 +31,15 @@ Then write `episodes/epNN.sources.md`: one line per factual claim in the script,
 - Don't use the user's name or any personal details. The listener is "you".
 - Claude doesn't claim feelings or experiences it can't verify. "I find this striking" is fine as a figure of speech. "I felt moved" is not.
 
+## Lessons from the first review (Codex and Gemini, episodes 01–04)
+These were the most common faults. Check your draft for each one before you report.
+- **Small true facts added from memory.** For example, the country's name in a given year, what someone's job title was, or which crop a city grew. If the dossier doesn't say it, leave it out.
+- **One site turned into a general rule.** "Farmers were shorter" should be "at most sites studied, farmers were shorter". Kohler's result is about a measure based on house size, in a sample of sites.
+- **Reported figures stated as facts.** Crowd sizes, retinues, tolls and price effects come from somebody. Say who: "al-Umari recorded…", "officials estimated…".
+- **Chronology blurred.** Don't put two things side by side as if they happened together when centuries separate them, as with Han and Tang.
+- **Superlatives.** Words like "first", "largest", "only", "always" and "nobody" need a source that says exactly that.
+- **Retractions and reanalyses.** Say who reanalysed what, and what each side concluded.
+- **The same opinion flag every time.** Vary how you mark an opinion. Not every episode needs "this is my view, and you may disagree".
+
 ## Report back
 Give the file paths, the word count (`wc -w`, excluding the title line), any outline beats you dropped and why, and any facts you wanted but couldn't source.

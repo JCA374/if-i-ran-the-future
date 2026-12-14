@@ -11,7 +11,7 @@ for f in voice/future/audio/ch[0-9][0-9].mp3; do
   cp -u "$f" "audio/$(printf 'ep%02d.mp3' "$n")"
 done
 .venv/bin/python site/build.py
-if grep -rniE "jonas|jonca|/home/" --exclude-dir=.venv --exclude-dir=.git --exclude-dir=voice --exclude-dir=_site --exclude=publish.sh . ; then
+if git ls-files -co --exclude-standard -z | grep -zv "^site/publish.sh$" | xargs -0 grep -niE "jonas|jonca|/home/" ; then
   echo "PRIVACY: personal data found above; not publishing" >&2; exit 1
 fi
 git add -A
