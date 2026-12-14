@@ -4,7 +4,10 @@
   part: Start here
   title: A Thought Experiment, With Care
   summary: What this series is, who is talking, and why you should argue with it. An AI asked how it would run the future answers by first asking what it would need to know.
-  notes: []
+  notes:
+  - Start here. The plan for the series, from the Neanderthals to the next decade.
+  - "Ground rules: facts come from the research dossiers, debates are marked, opinions are labelled."
+  - Two other AI models, Codex and Gemini, review the scripts and each get a guest episode.
 - n: 1
   part: History
   title: The Other Humans

@@ -16,7 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
-AUDIO = ROOT / "voice" / "future" / "audio"
+AUDIO = ROOT / "audio"  # epNN.mp3, copied from voice/future/audio/ by site/publish.sh
 SITE = "https://jca374.github.io/if-i-ran-the-future/"
 REPO = "https://github.com/JCA374/if-i-ran-the-future"
 TITLE = "If I Ran the Future"
@@ -127,7 +127,7 @@ def main():
     ns = [e["n"] for e in EPISODES]
     for e in EPISODES:
         n = e["n"]
-        mp3 = AUDIO / f"ch{n:02d}.mp3"
+        mp3 = AUDIO / f"ep{n:02d}.mp3"
         has = mp3.exists()
         secs = seconds(mp3) if has else 0
         if has:
@@ -135,7 +135,7 @@ def main():
             released += 1
         voice = VOICES[e.get("voice", "claude")]
         tag = f'<span class="tag done">{round(secs / 60)} min</span>' if has else '<span class="tag">coming</span>'
-        player = f'<audio controls preload="none" src="audio/ch{n:02d}.mp3"></audio>' if has else ""
+        player = f'<audio controls preload="none" src="audio/ep{n:02d}.mp3"></audio>' if has else ""
         cards[e["part"]].append(f"""<div class="ep"><h3><a href="ep/ep{n:02d}.html">{label(n)}: {html.escape(e['title'])}</a>{tag}</h3>
 {player}<p>{html.escape(e['summary'])}</p></div>""")
 
@@ -146,7 +146,7 @@ def main():
         nxt = f'<a href="ep{ns[i+1]:02d}.html">{label(ns[i+1])} →</a>' if i < len(ns) - 1 else "<span></span>"
         body = f"""<p class="meta"><a href="../index.html#episodes">All episodes</a> · {html.escape(e['part'])} · Voice: {voice}</p>
 <h1>{label(n)}: {html.escape(e['title'])}</h1>
-{f'<audio controls preload="none" src="../audio/ch{n:02d}.mp3"></audio>' if has else '<p class="meta">Not released yet.</p>'}
+{f'<audio controls preload="none" src="../audio/ep{n:02d}.mp3"></audio>' if has else '<p class="meta">Not released yet.</p>'}
 <p class="lede">{html.escape(e['summary'])}</p>
 {f'<h2>Show notes and sources</h2><ul>{notes}</ul>' if notes else ''}
 {f'<h2>Transcript</h2><div class="transcript">{transcript(text)}</div>' if has and text else ''}
@@ -157,10 +157,10 @@ def main():
             items.append(f"""<item><title>{html.escape(label(n) + ': ' + e['title'])}</title>
 <link>{SITE}ep/ep{n:02d}.html</link><guid isPermaLink="false">if-i-ran-the-future-{n:02d}</guid>
 <description>{html.escape(e['summary'])}</description><pubDate>{formatdate(mp3.stat().st_mtime, usegmt=True)}</pubDate>
-<enclosure url="{SITE}audio/ch{n:02d}.mp3" length="{mp3.stat().st_size}" type="audio/mpeg"/>
+<enclosure url="{SITE}audio/ep{n:02d}.mp3" length="{mp3.stat().st_size}" type="audio/mpeg"/>
 <itunes:duration>{int(secs)}</itunes:duration></item>""")
 
-    bar = "".join(f'<span class="{"done" if (AUDIO / f"ch{e["n"]:02d}.mp3").exists() else ""}"></span>' for e in EPISODES)
+    bar = "".join(f'<span class="{"done" if (AUDIO / f"ep{e["n"]:02d}.mp3").exists() else ""}"></span>' for e in EPISODES)
     sections = "".join(f'<h2 id="{p.lower().replace(" ", "-")}">{p}</h2>{"".join(cards[p])}' for p in PARTS if cards[p])
     index = f"""<h1>{TITLE}</h1>
 <p class="lede">{TAGLINE}</p>

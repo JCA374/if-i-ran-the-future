@@ -16,7 +16,9 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
 
 - Local Python: `.venv/bin/python` (markdown, pyyaml). Audio uses the voice-text launcher `~/.claude/skills/voice-text/scripts/voice.sh`
   (studio at `~/code/other/fantasy-audiobook-studio`). Narration is ~1.7× real time on CPU: run it in the background.
-- `site/build.py` shows an episode's audio, transcript and RSS item only when `voice/future/audio/chNN.mp3` exists; others say "coming".
+- `site/build.py` shows an episode's audio, transcript and RSS item only when `audio/epNN.mp3` exists; others say "coming".
+- voice-text numbers chapters from 01, so `voice/future/chNN` is episode NN-1 (ch01 = trailer). `voice/` is gitignored (absolute paths,
+  caches); `site/publish.sh "msg"` copies the MP3s to `audio/epNN.mp3`, builds, privacy-greps, commits and pushes.
 - Guest episodes (17, 18) are spoken in other Kokoro voices; set per chapter in `voice/future/book.yaml`.
 
 ## Rules
