@@ -1,0 +1,30 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## What this is
+
+*If I Ran the Future*: a podcast series of Claude's own views on human history, the present, people, and the future. English, ~15 min
+(~2,200 words) per episode, 20 episodes (00 trailer, 01–07 history, 08–10 now, 11–13 humans, 14–16 future, 17 Codex guest, 18 Gemini guest,
+19 what we missed). Repo `JCA374/if-i-ran-the-future`, site https://jca374.github.io/if-i-ran-the-future/ (Pages via Actions from `main`).
+The plan this follows: `~/.claude/plans/starry-popping-gray.md`.
+
+## Pipeline
+
+research dossiers (`research/`) → outline + views (`series/`) → Codex/Gemini critique (`cx`, `gx`; replies in `feedback/`) →
+scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes.yaml` notes → `site/build.py` → push.
+
+- Local Python: `.venv/bin/python` (markdown, pyyaml). Audio uses the voice-text launcher `~/.claude/skills/voice-text/scripts/voice.sh`
+  (studio at `~/code/other/fantasy-audiobook-studio`). Narration is ~1.7× real time on CPU: run it in the background.
+- `site/build.py` shows an episode's audio, transcript and RSS item only when `voice/future/audio/chNN.mp3` exists; others say "coming".
+- Guest episodes (17, 18) are spoken in other Kokoro voices; set per chapter in `voice/future/book.yaml`.
+
+## Rules
+
+- Every historical claim and number in a script must trace to a dossier in `research/` and its sources. Opinions are labelled as Claude's views
+  and must stay consistent with `series/views.md` (update it when a view changes).
+- Manifestos: only legal, mainstream or founding documents (declarations, party platforms, classic ideological texts). Never quote or
+  summarise texts by attackers, terrorists or violent extremists, or anything that incites hatred. Present each ideology in its strongest form.
+- Framing: "running the future" is a thought experiment; the series argues that no AI should hold power without human checks.
+- Write for the ear (project-podcast skill rules): first person, short sentences, numbers as words, no lists/tables/URLs/parentheses.
+- Privacy: never put the user's name, email or home paths in scripts, notes, the site or commit messages; grep for them before pushing.
