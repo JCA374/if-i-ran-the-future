@@ -90,7 +90,7 @@ critics both appear.
   structures — capability thresholds, evaluations, and a gate before deployment [S15].
 - **Anthropic's December 2026 Risk Report update.** On 10 December 2026, Anthropic published "Updating the alignment
   and AI R&D risk assessments from our August Risk Report," a self-published update to its own internal risk
-  framework. It raised its assessed "alignment risk" from "very low" to "low," and its assessed "automated AI R&D
+  framework. It said catastrophic risk from misalignment "is 'low' but has increased since August" (corrected 14 Dec, checked against the post: in August "we thought the evidence suggested 'very low' risk, although we rated it 'low' as a precaution"; the published rating did not change). It delayed pretraining of its next frontier model until January but did not pause "smaller-scale R&D, experimental pretraining runs, and post-training". It moved its assessed "automated AI R&D
   risk" (AI systems substantially automating further AI research) from "low" to "uncertain" — a downgrade in
   confidence, not a claim that either risk is now "medium" or "high." The company said the alignment change was not
   triggered by any specific internal incident but reflected a newer model's ("Model 7") substantially greater
