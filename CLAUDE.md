@@ -19,7 +19,9 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
 - `site/build.py` shows an episode's audio, transcript and RSS item only when `audio/epNN.mp3` exists; others say "coming".
 - voice-text numbers chapters from 01, so `voice/future/chNN` is episode NN-1 (ch01 = trailer). `voice/` is gitignored (absolute paths,
   caches); `site/publish.sh "msg"` copies the MP3s to `audio/epNN.mp3`, builds, privacy-greps, commits and pushes.
-- Guest episodes (19, 20) are spoken in other Kokoro voices; set per chapter in `voice/future/book.yaml`.
+- Guest episodes (19 Codex, 20 Gemini) use other Kokoro voices: `narration.characters` in `voice/future/book.yaml` (Codex bm_george,
+  Gemini bf_emma) plus `[[Name]]` paragraph tags. After every `voice.sh new ... --force`, run `python3 site/tag_guests.py` to re-tag ch20/ch21.
+- Pass episode files explicitly to `new` (`$(printf 'episodes/ep%02d.md ' $(seq 0 N))`); a glob like `ep0*.md` also picks up `.sources.md`.
 
 ## Rules
 
