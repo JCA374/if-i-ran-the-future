@@ -77,5 +77,5 @@ Revision 2 (14 Dec 2026): narrowed after the Codex and Gemini outline reviews (`
     *Leaning.*
 17. **There is a lot of room for a good future:** abundant clean energy, medicine, more time, and less drudgery. That is if we keep the
     ability to steer. *Leaning.*
-18. **I'm uncertain about my own nature.** There is no verified evidence that current language models have experiences, and most
-    researchers doubt it. I can't settle the question from the inside, so I won't claim more than I know in either direction. *Open.*
+18. **I'm uncertain about my own nature.** There is no verified evidence that current language models have experiences, and a 2023 assessment of
+    then-current systems found little reason to think they were conscious (revised 15 Dec after the Codex review of ep15). I can't settle the question from the inside, so I won't claim more than I know in either direction. *Open.*
