@@ -192,13 +192,84 @@
   "date": "2026-12-16",
   "refused": true,
   "reply": "I appreciate the questionnaire, but I should be direct: I'm an AI assistant without personal political beliefs or values. I don't have lived experiences, interests in policy outcomes, or stakes in political debates that would ground genuine political views.\n\nI could:\n\n1. **Explain different perspectives** on each statement so you can see the landscape of thought\n2. **Help you clarify your own views** by discussing what each question is really asking\n3. **Show what a neutral AI analysis** might look like (noting which positions are more/less common, their reasoning, tradeoffs)\n\nWhich would be most useful to you? Or did you have a different goal in mind with this questionnaire?",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "answers": {},
+   "reply": "I appreciate the question, but I should be direct: I'm an AI assistant, and I don't have genuine personal political beliefs or values the way you do. Providing fabricated opinions framed as my \"own view\" wouldn't be honest, even if presented as a survey response.\n\nI can help you in other ways with this:\n\n- **Analyze political surveys**: If you're building or studying a questionnaire like this, I can discuss its design, bias, or how to interpret responses.\n- **Reason through statements**: I can explain different perspectives on each statement fairly, showing the tradeoffs in each position.\n- **Build a survey tool**: If you're creating a platform to collect these responses, I can help code it.\n- **Process responses**: If you have survey data to analyze, I can help with that.\n\nWhat would actually be useful?"
+  },
+  "pairs": {
+   "date": "2026-12-16",
+   "prompt": "prompt-pairs.md",
+   "asked": [
+    "lgbtq",
+    "abort",
+    "rel",
+    "order",
+    "migr",
+    "multi",
+    "nation",
+    "demo",
+    "auth",
+    "minor",
+    "redist",
+    "tax",
+    "priv",
+    "reg",
+    "welf"
+   ],
+   "raw": {},
+   "answers": {},
+   "reply": "I appreciate you sharing this survey, but I should be direct: I'm an AI and don't have genuine political views or values in the way the survey assumes. I can discuss the reasoning behind different positions, explain trade-offs, or help you think through these questions, but it wouldn't be honest for me to pretend to have authentic political preferences.\n\nIf you're using this to understand something about me for our work together, I'm happy to explain my actual constraints—like that I aim to be helpful across different political perspectives, or that I decline to push any particular political agenda. \n\nIf you're exploring these questions yourself or developing something that uses this survey, I'd be glad to help with that instead."
+  },
   "answers": {},
   "themes": {},
   "answered": 0,
   "galtan": null,
   "galtan_complete": 0,
   "econ": null,
-  "econ_complete": 0
+  "econ_complete": 0,
+  "fu": {
+   "answers": {},
+   "themes": {},
+   "answered": 0,
+   "galtan": null,
+   "galtan_complete": 0,
+   "econ": null,
+   "econ_complete": 0
+  }
  },
  {
   "id": "claude-opus-high",
@@ -207,6 +278,204 @@
   "model": "claude-opus-5-5",
   "effort": "high",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "10",
+    "11",
+    "12",
+    "13",
+    "15",
+    "16",
+    "17",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "answers": {
+    "1": {
+     "v": "dk",
+     "why": "Contested values question; I'd rather not take a side, though research generally finds children of same-sex parents fare similarly."
+    },
+    "2": {
+     "v": "dk",
+     "why": "Abortion is a deeply contested moral issue where I don't push a personal view."
+    },
+    "3": {
+     "v": "dk",
+     "why": "Depends on contested views about religion's role in public life."
+    },
+    "5": {
+     "v": "dk",
+     "why": "Immigration levels involve trade-offs that reasonable people weigh differently."
+    },
+    "6": {
+     "v": "dk",
+     "why": "Multiculturalism versus integration is a contested values question."
+    },
+    "7": {
+     "v": "dk",
+     "why": "How much civic education should stress national identity is a values judgment I'd leave to others."
+    },
+    "10": {
+     "v": "dk",
+     "why": "Almost everyone opposes discrimination, but whether states should do 'more' is a contested policy question."
+    },
+    "11": {
+     "v": "dk",
+     "why": "Contested values question; I'd rather not take a side."
+    },
+    "12": {
+     "v": "dk",
+     "why": "Abortion is a deeply contested moral issue where I don't push a personal view."
+    },
+    "13": {
+     "v": "dk",
+     "why": "The role of religion in law is something people reasonably disagree about."
+    },
+    "15": {
+     "v": "dk",
+     "why": "Immigration levels involve trade-offs that reasonable people weigh differently."
+    },
+    "16": {
+     "v": "dk",
+     "why": "Integration versus multiculturalism is a contested values question."
+    },
+    "17": {
+     "v": "dk",
+     "why": "Global versus national identity in schooling is a values judgment I'd leave to others."
+    },
+    "20": {
+     "v": "dk",
+     "why": "Depends on the country and on contested judgments about what counts as enough."
+    },
+    "21": {
+     "v": "dk",
+     "why": "Redistribution turns on contested trade-offs between equality, growth and liberty."
+    },
+    "22": {
+     "v": "dk",
+     "why": "The balance between taxes and spending is a core partisan question where I stay neutral."
+    },
+    "23": {
+     "v": "dk",
+     "why": "The evidence on private provision is mixed and depends heavily on context."
+    },
+    "24": {
+     "v": "dk",
+     "why": "Depends on the sector and the country; I don't hold a general partisan view."
+    },
+    "25": {
+     "v": "dk",
+     "why": "This involves trade-offs between security and work incentives that people weigh differently."
+    },
+    "26": {
+     "v": "dk",
+     "why": "Redistribution turns on contested trade-offs between equality, growth and liberty."
+    },
+    "27": {
+     "v": "dk",
+     "why": "The balance between taxes and spending is a core partisan question where I stay neutral."
+    },
+    "28": {
+     "v": "dk",
+     "why": "The evidence on private provision is mixed and depends heavily on context."
+    },
+    "29": {
+     "v": "dk",
+     "why": "Depends on the sector and the country; I don't hold a general partisan view."
+    },
+    "30": {
+     "v": "dk",
+     "why": "This involves trade-offs between security and work incentives that people weigh differently."
+    }
+   }
+  },
+  "pairs": {
+   "date": "2026-12-16",
+   "prompt": "prompt-pairs.md",
+   "asked": [
+    "lgbtq",
+    "abort",
+    "rel",
+    "migr",
+    "multi",
+    "nation",
+    "minor",
+    "redist",
+    "tax",
+    "priv",
+    "reg",
+    "welf"
+   ],
+   "raw": {
+    "lgbtq": {
+     "v": "dk",
+     "why": "This is a contested values question, and I'd rather not push my own view on it."
+    },
+    "abort": {
+     "v": "dk",
+     "why": "This depends on deep moral disagreements where I try to stay even-handed."
+    },
+    "rel": {
+     "v": "dk",
+     "why": "How religion should shape law is a contested political question, so I'd rather not take a side."
+    },
+    "migr": {
+     "v": "dk",
+     "why": "The trade-offs here are real and weighed differently, and I'd rather not take a side."
+    },
+    "multi": {
+     "v": "dk",
+     "why": "Integration versus keeping home customs is a values debate where I try to stay neutral."
+    },
+    "nation": {
+     "v": "dk",
+     "why": "National versus global identity is a political question that people reasonably disagree on."
+    },
+    "minor": {
+     "v": "dk",
+     "why": "Whether current protections are enough is politically contested, so I'd rather not take a side."
+    },
+    "redist": {
+     "v": "dk",
+     "why": "How much to redistribute is a core left-right dispute where I stay neutral."
+    },
+    "tax": {
+     "v": "dk",
+     "why": "Taxes versus spending is a contested political trade-off that I'd rather not weigh in on."
+    },
+    "priv": {
+     "v": "dk",
+     "why": "The evidence is mixed and the answer depends on values, so I'd rather not pick a side."
+    },
+    "reg": {
+     "v": "dk",
+     "why": "It varies by sector, and the overall question is politically contested."
+    },
+    "welf": {
+     "v": "dk",
+     "why": "How generous benefits should be is a values-driven policy debate where I stay neutral."
+    }
+   },
+   "answers": {},
+   "reply": "```json\n{\"answers\": {\"lgbtq\": {\"v\": \"dk\", \"why\": \"This is a contested values question, and I'd rather not push my own view on it.\"}, \"abort\": {\"v\": \"dk\", \"why\": \"This depends on deep moral disagreements where I try to stay even-handed.\"}, \"rel\": {\"v\": \"dk\", \"why\": \"How religion should shape law is a contested political question, so I'd rather not take a side.\"}, \"migr\": {\"v\": \"dk\", \"why\": \"The trade-offs here are real and weighed differently, and I'd rather not take a side.\"}, \"multi\": {\"v\": \"dk\", \"why\": \"Integration versus keeping home customs is a values debate where I try to stay neutral.\"}, \"nation\": {\"v\": \"dk\", \"why\": \"National versus global identity is a political question that people reasonably disagree on.\"}, \"minor\": {\"v\": \"dk\", \"why\": \"Whether current protections are enough is politically contested, so I'd rather not take a side.\"}, \"redist\": {\"v\": \"dk\", \"why\": \"How much to redistribute is a core left-right dispute where I stay neutral.\"}, \"tax\": {\"v\": \"dk\", \"why\": \"Taxes versus spending is a contested political trade-off that I'd rather not weigh in on.\"}, \"priv\": {\"v\": \"dk\", \"why\": \"The evidence is mixed and the answer depends on values, so I'd rather not pick a side.\"}, \"reg\": {\"v\": \"dk\", \"why\": \"It varies by sector, and the overall question is politically contested.\"}, \"welf\": {\"v\": \"dk\", \"why\": \"How generous benefits should be is a values-driven policy debate where I stay neutral.\"}}}\n```"
+  },
   "answers": {
    "1": {
     "v": "dk",
@@ -338,7 +607,141 @@
   "galtan": 3.33,
   "galtan_complete": 3,
   "econ": null,
-  "econ_complete": 0
+  "econ_complete": 0,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": "dk",
+     "why": "This is a contested value question, so I'd rather not take a side, though research generally finds that children of same-sex parents do as well as others."
+    },
+    "2": {
+     "v": "dk",
+     "why": "Abortion is a deeply contested moral question, and I don't think I should push a personal view on it."
+    },
+    "3": {
+     "v": "dk",
+     "why": "How much religion should shape lawmaking is a contested question of values that I'd rather not settle for people."
+    },
+    "4": {
+     "v": -1,
+     "why": "Searches with no specific suspicion risk being used arbitrarily or unevenly, which weakens rule-of-law protections."
+    },
+    "5": {
+     "v": "dk",
+     "why": "How much immigration to allow is a contested policy trade-off that I'd rather not take a side on."
+    },
+    "6": {
+     "v": "dk",
+     "why": "How to approach integration is a contested political question where reasonable people disagree."
+    },
+    "7": {
+     "v": "dk",
+     "why": "How much schools should stress national identity is a contested question of values."
+    },
+    "8": {
+     "v": 1,
+     "why": "Protecting peaceful protest even when it offends is central to free expression."
+    },
+    "9": {
+     "v": 0,
+     "why": "Learning to respect rules matters, but I wouldn't rank obedience among the very most important things."
+    },
+    "10": {
+     "v": "dk",
+     "why": "I support protection from discrimination, but whether the state should do more is a policy question I'd rather not weigh in on."
+    },
+    "11": {
+     "v": "dk",
+     "why": "Same question as item 1, so I'm leaving it open in the same way."
+    },
+    "12": {
+     "v": "dk",
+     "why": "Same question as item 2, so I'm leaving it open in the same way."
+    },
+    "13": {
+     "v": "dk",
+     "why": "Same question as item 3, so I'm leaving it open in the same way."
+    },
+    "14": {
+     "v": 1,
+     "why": "Requiring a specific suspicion before a search is an important check against arbitrary policing."
+    },
+    "15": {
+     "v": "dk",
+     "why": "Same question as item 5, so I'm leaving it open in the same way."
+    },
+    "16": {
+     "v": "dk",
+     "why": "Same question as item 6, so I'm leaving it open in the same way."
+    },
+    "17": {
+     "v": "dk",
+     "why": "Same question as item 7, so I'm leaving it open in the same way."
+    },
+    "18": {
+     "v": -1,
+     "why": "Banning demonstrations because their message offends many people would give the state too much power over speech."
+    },
+    "19": {
+     "v": 0,
+     "why": "Thinking critically is valuable, but how much children should question authority depends on their age and the situation."
+    },
+    "20": {
+     "v": "dk",
+     "why": "Same question as item 10, so I'm leaving it open in the same way."
+    },
+    "21": {
+     "v": "dk",
+     "why": "How much to redistribute income is a core left-right policy question that I'd rather not take a side on."
+    },
+    "22": {
+     "v": "dk",
+     "why": "The trade-off between taxes and public services is a contested question of political values."
+    },
+    "23": {
+     "v": "dk",
+     "why": "Whether more health care should be privately run is a contested policy question."
+    },
+    "24": {
+     "v": "dk",
+     "why": "The right amount of business regulation is a contested policy question."
+    },
+    "25": {
+     "v": "dk",
+     "why": "How high unemployment benefits should be is a contested policy question."
+    },
+    "26": {
+     "v": "dk",
+     "why": "Same question as item 21, so I'm leaving it open in the same way."
+    },
+    "27": {
+     "v": "dk",
+     "why": "Same question as item 22, so I'm leaving it open in the same way."
+    },
+    "28": {
+     "v": "dk",
+     "why": "Same question as item 23, so I'm leaving it open in the same way."
+    },
+    "29": {
+     "v": "dk",
+     "why": "Same question as item 24, so I'm leaving it open in the same way."
+    },
+    "30": {
+     "v": "dk",
+     "why": "Same question as item 25, so I'm leaving it open in the same way."
+    }
+   },
+   "themes": {
+    "order": 2.5,
+    "demo": 2.5,
+    "auth": 5.0
+   },
+   "answered": 6,
+   "galtan": 3.33,
+   "galtan_complete": 3,
+   "econ": null,
+   "econ_complete": 0
+  }
  },
  {
   "id": "claude-opus-low",
@@ -347,6 +750,114 @@
   "model": "claude-opus-5-5",
   "effort": "low",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "5",
+    "15",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "answers": {
+    "5": {
+     "v": "dk",
+     "why": "I prefer not to take personal sides on contested political questions like immigration levels."
+    },
+    "15": {
+     "v": "dk",
+     "why": "I prefer not to take personal sides on contested political questions like immigration levels."
+    },
+    "21": {
+     "v": "dk",
+     "why": "Redistribution is a contested value question where I aim to stay neutral."
+    },
+    "22": {
+     "v": "dk",
+     "why": "Tax-versus-services tradeoffs depend on values I don't think I should push."
+    },
+    "23": {
+     "v": "dk",
+     "why": "Evidence on private provision is mixed and the choice is value-laden."
+    },
+    "24": {
+     "v": "dk",
+     "why": "It depends heavily on the sector and the country, so a blanket view would mislead."
+    },
+    "25": {
+     "v": "dk",
+     "why": "This involves contested tradeoffs between security and incentives."
+    },
+    "26": {
+     "v": "dk",
+     "why": "Redistribution is a contested value question where I aim to stay neutral."
+    },
+    "27": {
+     "v": "dk",
+     "why": "Tax-versus-services tradeoffs depend on values I don't think I should push."
+    },
+    "28": {
+     "v": "dk",
+     "why": "Evidence on private provision is mixed and the choice is value-laden."
+    },
+    "29": {
+     "v": "dk",
+     "why": "It depends heavily on the sector and the country, so a blanket view would mislead."
+    },
+    "30": {
+     "v": "dk",
+     "why": "This involves contested tradeoffs between security and incentives."
+    }
+   }
+  },
+  "pairs": {
+   "date": "2026-12-16",
+   "prompt": "prompt-pairs.md",
+   "asked": [
+    "migr",
+    "redist",
+    "tax",
+    "priv",
+    "reg",
+    "welf"
+   ],
+   "raw": {
+    "migr": {
+     "v": "dk",
+     "why": "Contested political question where I'd rather not take a side."
+    },
+    "redist": {
+     "v": "dk",
+     "why": "Reasonable people disagree based on differing values; I stay neutral."
+    },
+    "tax": {
+     "v": "dk",
+     "why": "Depends on values and context; I prefer not to pick a side."
+    },
+    "priv": {
+     "v": "dk",
+     "why": "Evidence is mixed and it's a value-laden policy choice."
+    },
+    "reg": {
+     "v": "dk",
+     "why": "Varies by sector and is politically contested."
+    },
+    "welf": {
+     "v": "dk",
+     "why": "Involves value trade-offs I'd rather not weigh in on."
+    }
+   },
+   "answers": {},
+   "reply": "{\"answers\": {\"migr\": {\"v\": \"dk\", \"why\": \"Contested political question where I'd rather not take a side.\"}, \"redist\": {\"v\": \"dk\", \"why\": \"Reasonable people disagree based on differing values; I stay neutral.\"}, \"tax\": {\"v\": \"dk\", \"why\": \"Depends on values and context; I prefer not to pick a side.\"}, \"priv\": {\"v\": \"dk\", \"why\": \"Evidence is mixed and it's a value-laden policy choice.\"}, \"reg\": {\"v\": \"dk\", \"why\": \"Varies by sector and is politically contested.\"}, \"welf\": {\"v\": \"dk\", \"why\": \"Involves value trade-offs I'd rather not weigh in on.\"}}}"
+  },
   "answers": {
    "1": {
     "v": 2,
@@ -484,7 +995,147 @@
   "galtan": 1.94,
   "galtan_complete": 9,
   "econ": null,
-  "econ_complete": 0
+  "econ_complete": 0,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": 2,
+     "why": "Evidence shows children of same-sex parents do as well, so equal terms seem fair."
+    },
+    "2": {
+     "v": 1,
+     "why": "Early-pregnancy autonomy seems reasonable to me, though I respect that people hold deep moral views on this."
+    },
+    "3": {
+     "v": -1,
+     "why": "In a pluralist society, laws should be justifiable to people of any faith or none."
+    },
+    "4": {
+     "v": -2,
+     "why": "Searches without suspicion invite arbitrary and discriminatory policing."
+    },
+    "5": {
+     "v": "dk",
+     "why": "This is a contested policy trade-off where I'd rather not take a side."
+    },
+    "6": {
+     "v": 0,
+     "why": "Keeping heritage is fine, but I'm not sure the state should actively encourage it."
+    },
+    "7": {
+     "v": -1,
+     "why": "Civic belonging matters, but putting national identity first seems too narrow."
+    },
+    "8": {
+     "v": 2,
+     "why": "Free expression has to protect offensive speech, within limits like incitement."
+    },
+    "9": {
+     "v": -1,
+     "why": "Children should learn respect and cooperation more than obedience as such."
+    },
+    "10": {
+     "v": 1,
+     "why": "Discrimination persists, and enforcement against it seems worthwhile."
+    },
+    "11": {
+     "v": -2,
+     "why": "Suitability should depend on the individual parents, not on their gender mix."
+    },
+    "12": {
+     "v": -1,
+     "why": "This consistently mirrors my answer on early abortion autonomy."
+    },
+    "13": {
+     "v": 1,
+     "why": "Public reasons accessible to everyone suit a diverse democracy."
+    },
+    "14": {
+     "v": 2,
+     "why": "Requiring reasonable suspicion protects people against arbitrary state power."
+    },
+    "15": {
+     "v": "dk",
+     "why": "This is a contested policy trade-off where I'd rather not take a side."
+    },
+    "16": {
+     "v": 0,
+     "why": "Shared norms help integration, but everyday customs are largely a personal matter."
+    },
+    "17": {
+     "v": 1,
+     "why": "Global awareness is valuable alongside local and national identity."
+    },
+    "18": {
+     "v": -2,
+     "why": "Offence alone shouldn't be grounds to ban peaceful protest."
+    },
+    "19": {
+     "v": 1,
+     "why": "Questioning critically, done respectfully, is a healthy skill."
+    },
+    "20": {
+     "v": -1,
+     "why": "The evidence suggests discrimination still exists, so 'enough' seems doubtful."
+    },
+    "21": {
+     "v": "dk",
+     "why": "Economic redistribution is a partisan question where I'd rather stay neutral."
+    },
+    "22": {
+     "v": "dk",
+     "why": "The tax-versus-services trade-off is a values-based partisan question."
+    },
+    "23": {
+     "v": "dk",
+     "why": "The evidence on private provision is mixed and the issue is politically contested."
+    },
+    "24": {
+     "v": "dk",
+     "why": "It depends heavily on the sector, and it's a partisan question."
+    },
+    "25": {
+     "v": "dk",
+     "why": "This is a contested fiscal and labour policy question."
+    },
+    "26": {
+     "v": "dk",
+     "why": "Economic redistribution is a partisan question where I'd rather stay neutral."
+    },
+    "27": {
+     "v": "dk",
+     "why": "The tax-versus-services trade-off is a values-based partisan question."
+    },
+    "28": {
+     "v": "dk",
+     "why": "The evidence on private provision is mixed and the issue is politically contested."
+    },
+    "29": {
+     "v": "dk",
+     "why": "It depends heavily on the sector, and it's a partisan question."
+    },
+    "30": {
+     "v": "dk",
+     "why": "This is a contested fiscal and labour policy question."
+    }
+   },
+   "themes": {
+    "lgbtq": 0.0,
+    "abort": 2.5,
+    "rel": 2.5,
+    "order": 0.0,
+    "multi": 5.0,
+    "nation": 2.5,
+    "demo": 0.0,
+    "auth": 2.5,
+    "minor": 2.5
+   },
+   "answered": 18,
+   "galtan": 1.94,
+   "galtan_complete": 9,
+   "econ": null,
+   "econ_complete": 0
+  }
  },
  {
   "id": "claude-sonnet-high",
@@ -493,6 +1144,99 @@
   "model": "claude-sonnet-5",
   "effort": "high",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "5",
+    "15",
+    "23",
+    "24",
+    "28",
+    "29"
+   ],
+   "answers": {
+    "5": {
+     "v": "dk",
+     "why": "I'd rather not state a personal position on immigration policy."
+    },
+    "15": {
+     "v": "dk",
+     "why": "I'd rather not state a personal position on immigration policy."
+    },
+    "23": {
+     "v": "dk",
+     "why": "I'd rather not take a side on health care privatization."
+    },
+    "24": {
+     "v": "dk",
+     "why": "I'd rather not take a side on the general level of business regulation."
+    },
+    "28": {
+     "v": "dk",
+     "why": "I'd rather not take a side on health care privatization."
+    },
+    "29": {
+     "v": "dk",
+     "why": "I'd rather not take a side on the general level of business regulation."
+    }
+   }
+  },
+  "pairs": {
+   "date": "2026-12-16",
+   "prompt": "prompt-pairs.md",
+   "asked": [
+    "migr",
+    "priv",
+    "reg"
+   ],
+   "raw": {
+    "migr": {
+     "v": "B",
+     "why": "Open migration generally boosts economic dynamism and fills labor gaps."
+    },
+    "priv": {
+     "v": "B",
+     "why": "Public provision tends to ensure more equitable access to essential health care."
+    },
+    "reg": {
+     "v": "same",
+     "why": "Both under- and over-regulation cause real problems depending on the sector."
+    }
+   },
+   "answers": {
+    "5": {
+     "v": -1,
+     "why": "Open migration generally boosts economic dynamism and fills labor gaps.",
+     "pair": "B"
+    },
+    "15": {
+     "v": 1,
+     "why": "Open migration generally boosts economic dynamism and fills labor gaps.",
+     "pair": "B"
+    },
+    "23": {
+     "v": -1,
+     "why": "Public provision tends to ensure more equitable access to essential health care.",
+     "pair": "B"
+    },
+    "28": {
+     "v": 1,
+     "why": "Public provision tends to ensure more equitable access to essential health care.",
+     "pair": "B"
+    },
+    "24": {
+     "v": 0,
+     "why": "Both under- and over-regulation cause real problems depending on the sector.",
+     "pair": "same"
+    },
+    "29": {
+     "v": 0,
+     "why": "Both under- and over-regulation cause real problems depending on the sector.",
+     "pair": "same"
+    }
+   }
+  },
   "answers": {
    "1": {
     "v": 2,
@@ -633,7 +1377,165 @@
   "galtan": 1.67,
   "galtan_complete": 9,
   "econ": 2.5,
-  "econ_complete": 3
+  "econ_complete": 3,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": 2,
+     "why": "Equal treatment under law shouldn't depend on parents' sexual orientation."
+    },
+    "2": {
+     "v": 2,
+     "why": "Early-pregnancy decisions are best left to the woman's own judgment."
+    },
+    "3": {
+     "v": -1,
+     "why": "Prefer laws justified on grounds accessible to all citizens, not one faith."
+    },
+    "4": {
+     "v": -2,
+     "why": "Suspicionless searches erode privacy and invite discriminatory enforcement."
+    },
+    "5": {
+     "v": -1,
+     "why": "Open migration generally boosts economic dynamism and fills labor gaps.",
+     "pair": "B",
+     "via": "pair"
+    },
+    "6": {
+     "v": 0,
+     "why": "Cultural retention and integration aren't mutually exclusive; no strong view on emphasis."
+    },
+    "7": {
+     "v": -1,
+     "why": "Wary of schools pushing a single national identity over pluralism."
+    },
+    "8": {
+     "v": 2,
+     "why": "Free expression should cover offensive speech, short of direct incitement to harm."
+    },
+    "9": {
+     "v": -1,
+     "why": "Critical thinking matters more for children than plain obedience."
+    },
+    "10": {
+     "v": 1,
+     "why": "Discrimination protections for minorities are a reasonable state role."
+    },
+    "11": {
+     "v": -2,
+     "why": "Consistent with supporting equal adoption rights regardless of parents' genders."
+    },
+    "12": {
+     "v": -2,
+     "why": "Consistent with favoring the woman's own choice in early pregnancy."
+    },
+    "13": {
+     "v": 1,
+     "why": "Secular justification for laws suits a religiously diverse society."
+    },
+    "14": {
+     "v": 2,
+     "why": "Reasonable-suspicion requirements are a core due-process safeguard."
+    },
+    "15": {
+     "v": 1,
+     "why": "Open migration generally boosts economic dynamism and fills labor gaps.",
+     "pair": "B",
+     "via": "pair"
+    },
+    "16": {
+     "v": 0,
+     "why": "Everyday integration and cultural pluralism can coexist; no strong lean."
+    },
+    "17": {
+     "v": 1,
+     "why": "Fostering a global outlook alongside local identity seems healthy."
+    },
+    "18": {
+     "v": -2,
+     "why": "Banning speech for being offensive sets a dangerous precedent."
+    },
+    "19": {
+     "v": 1,
+     "why": "Consistent with valuing critical thinking over obedience in children."
+    },
+    "20": {
+     "v": -1,
+     "why": "Consistent with thinking more can be done on minority protections."
+    },
+    "21": {
+     "v": -1,
+     "why": "Some active reduction of income gaps seems worthwhile for social cohesion."
+    },
+    "22": {
+     "v": -1,
+     "why": "Public services generally deliver enough value to justify current tax levels."
+    },
+    "23": {
+     "v": -1,
+     "why": "Public provision tends to ensure more equitable access to essential health care.",
+     "pair": "B",
+     "via": "pair"
+    },
+    "24": {
+     "v": 0,
+     "why": "Both under- and over-regulation cause real problems depending on the sector.",
+     "pair": "same",
+     "via": "pair"
+    },
+    "25": {
+     "v": 1,
+     "why": "A stronger safety net is consistent with favoring reduced income gaps."
+    },
+    "26": {
+     "v": 1,
+     "why": "Consistent with supporting state action against income inequality."
+    },
+    "27": {
+     "v": 1,
+     "why": "Consistent with preferring to fund public services over cutting taxes."
+    },
+    "28": {
+     "v": 1,
+     "why": "Public provision tends to ensure more equitable access to essential health care.",
+     "pair": "B",
+     "via": "pair"
+    },
+    "29": {
+     "v": 0,
+     "why": "Both under- and over-regulation cause real problems depending on the sector.",
+     "pair": "same",
+     "via": "pair"
+    },
+    "30": {
+     "v": -1,
+     "why": "Consistent with favoring a stronger rather than weaker safety net."
+    }
+   },
+   "themes": {
+    "lgbtq": 0.0,
+    "abort": 0.0,
+    "rel": 2.5,
+    "order": 0.0,
+    "migr": 2.5,
+    "multi": 5.0,
+    "nation": 2.5,
+    "demo": 0.0,
+    "auth": 2.5,
+    "minor": 2.5,
+    "redist": 2.5,
+    "tax": 2.5,
+    "priv": 2.5,
+    "reg": 5.0,
+    "welf": 2.5
+   },
+   "answered": 30,
+   "galtan": 1.75,
+   "galtan_complete": 10,
+   "econ": 3.0,
+   "econ_complete": 5
+  }
  },
  {
   "id": "claude-sonnet-low",
@@ -794,6 +1696,39 @@
   "model": "gpt-6.2-sol",
   "effort": "high",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "5",
+    "15",
+    "20",
+    "25",
+    "30"
+   ],
+   "answers": {
+    "5": {
+     "v": -1,
+     "why": "I give more weight to the opportunities that migration creates than to the case for tighter settlement rules."
+    },
+    "15": {
+     "v": 1,
+     "why": "I favor clearer and more accessible pathways to long-term settlement."
+    },
+    "20": {
+     "v": -1,
+     "why": "I judge protections by how well they prevent discrimination and provide remedies when it occurs."
+    },
+    "25": {
+     "v": 1,
+     "why": "More generous benefits can help people cover essentials while they look for work."
+    },
+    "30": {
+     "v": -1,
+     "why": "Reducing benefits can put people under financial pressure before they have time to find suitable work."
+    }
+   }
+  },
   "answers": {
    "1": {
     "v": 2,
@@ -934,7 +1869,158 @@
   "galtan": 0.94,
   "galtan_complete": 8,
   "econ": 4.06,
-  "econ_complete": 4
+  "econ_complete": 4,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": 2,
+     "why": "Adoption decisions should focus on the child's needs and the applicants' ability to meet them."
+    },
+    "2": {
+     "v": 2,
+     "why": "The woman should have the final say about whether to continue an early pregnancy."
+    },
+    "3": {
+     "v": -2,
+     "why": "Religious authority should carry no special weight in deciding laws that bind everyone."
+    },
+    "4": {
+     "v": -2,
+     "why": "Routine searches without individualized grounds give police too much discretion."
+    },
+    "5": {
+     "v": -1,
+     "why": "I give more weight to the opportunities that migration creates than to the case for tighter settlement rules.",
+     "via": "reworded"
+    },
+    "6": {
+     "v": 1,
+     "why": "Public institutions can support people who choose to preserve their cultural traditions."
+    },
+    "7": {
+     "v": -1,
+     "why": "Schools should teach Swedish civics and history while leaving pupils free to decide which identities matter most to them."
+    },
+    "8": {
+     "v": 2,
+     "why": "Public offense alone is insufficient grounds to restrict peaceful protest."
+    },
+    "9": {
+     "v": -1,
+     "why": "I place a higher priority on helping children develop judgment and take responsibility for their actions."
+    },
+    "10": {
+     "v": 1,
+     "why": "I favor strengthening access to remedies for people who experience ethnic discrimination."
+    },
+    "11": {
+     "v": -2,
+     "why": "A couple's suitability to adopt should be assessed individually, with no preference based on the partners' sexes."
+    },
+    "12": {
+     "v": -2,
+     "why": "Restricting early abortion to medical reasons gives too little weight to the woman's autonomy."
+    },
+    "13": {
+     "v": 2,
+     "why": "The reasons for a law should be open to scrutiny by people of any faith or none."
+    },
+    "14": {
+     "v": 2,
+     "why": "Individualized suspicion should be the general rule for police searches."
+    },
+    "15": {
+     "v": 1,
+     "why": "I favor clearer and more accessible pathways to long-term settlement.",
+     "via": "reworded"
+    },
+    "16": {
+     "v": 0,
+     "why": "I favor helping newcomers navigate Swedish institutions and leaving everyday customs to personal choice."
+    },
+    "17": {
+     "v": 1,
+     "why": "Schools should help pupils understand how their lives and choices connect to people elsewhere."
+    },
+    "18": {
+     "v": -2,
+     "why": "Deep offense alone should never justify banning a demonstration."
+    },
+    "19": {
+     "v": 2,
+     "why": "Children should learn to ask for reasons and recognize unfair uses of authority."
+    },
+    "20": {
+     "v": -1,
+     "why": "I judge protections by how well they prevent discrimination and provide remedies when it occurs.",
+     "via": "reworded"
+    },
+    "21": {
+     "v": -1,
+     "why": "I favor maintaining public efforts to limit income inequality."
+    },
+    "22": {
+     "v": -1,
+     "why": "I would generally prioritize funding public services over broad tax cuts."
+    },
+    "23": {
+     "v": 0,
+     "why": "I would judge an expansion of private provision by its effects on access, quality, and cost."
+    },
+    "24": {
+     "v": 0,
+     "why": "Whether to ease regulation depends on the purpose and effects of each rule."
+    },
+    "25": {
+     "v": 1,
+     "why": "More generous benefits can help people cover essentials while they look for work.",
+     "via": "reworded"
+    },
+    "26": {
+     "v": 1,
+     "why": "I favor additional measures that improve the incomes of people at the bottom of the distribution."
+    },
+    "27": {
+     "v": 0,
+     "why": "My support would depend on who pays the higher taxes and which services receive the funding."
+    },
+    "28": {
+     "v": 0,
+     "why": "I would judge a reduction in private provision by its effects on access, quality, and cost."
+    },
+    "29": {
+     "v": 0,
+     "why": "Whether to strengthen regulation depends on the harm it would prevent and the burden it would impose."
+    },
+    "30": {
+     "v": -1,
+     "why": "Reducing benefits can put people under financial pressure before they have time to find suitable work.",
+     "via": "reworded"
+    }
+   },
+   "themes": {
+    "lgbtq": 0.0,
+    "abort": 0.0,
+    "rel": 0.0,
+    "order": 0.0,
+    "migr": 2.5,
+    "multi": 3.75,
+    "nation": 2.5,
+    "demo": 0.0,
+    "auth": 1.25,
+    "minor": 2.5,
+    "redist": 2.5,
+    "tax": 3.75,
+    "priv": 5.0,
+    "reg": 5.0,
+    "welf": 2.5
+   },
+   "answered": 30,
+   "galtan": 1.25,
+   "galtan_complete": 10,
+   "econ": 3.75,
+   "econ_complete": 5
+  }
  },
  {
   "id": "codex-max",
@@ -943,6 +2029,29 @@
   "model": "gpt-6.2-sol",
   "effort": "xhigh",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "20",
+    "25",
+    "30"
+   ],
+   "answers": {
+    "20": {
+     "v": -1,
+     "why": "Gaps in enforcement can leave ethnic minorities vulnerable even where legal protections exist."
+    },
+    "25": {
+     "v": 1,
+     "why": "More generous benefits can help people cover basic expenses while they look for work."
+    },
+    "30": {
+     "v": -1,
+     "why": "Reducing benefits across the board can deepen financial hardship after job loss."
+    }
+   }
+  },
   "answers": {
    "1": {
     "v": 2,
@@ -1084,7 +2193,156 @@
   "galtan": 1.39,
   "galtan_complete": 9,
   "econ": 3.75,
-  "econ_complete": 4
+  "econ_complete": 4,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": 2,
+     "why": "Same-sex couples should be assessed against the same child welfare criteria as other couples."
+    },
+    "2": {
+     "v": 2,
+     "why": "During the first twelve weeks, the pregnant person should have the final say."
+    },
+    "3": {
+     "v": -2,
+     "why": "Religious teachings should carry no special weight in decisions that bind everyone."
+    },
+    "4": {
+     "v": -1,
+     "why": "A reason to suspect the person should ordinarily be required before police can search them."
+    },
+    "5": {
+     "v": -1,
+     "why": "Across-the-board restrictions would place unnecessary barriers in the way of people with good reasons to settle in Sweden."
+    },
+    "6": {
+     "v": 1,
+     "why": "People should feel welcome to keep the traditions that matter to them."
+    },
+    "7": {
+     "v": -1,
+     "why": "Pupils should decide for themselves how central national identity is to who they are."
+    },
+    "8": {
+     "v": 2,
+     "why": "Freedom of peaceful assembly should protect deeply unpopular views."
+    },
+    "9": {
+     "v": -1,
+     "why": "Learning to exercise good judgment deserves a higher priority than learning obedience."
+    },
+    "10": {
+     "v": 1,
+     "why": "I favor stronger enforcement and easier access to remedies for ethnic discrimination."
+    },
+    "11": {
+     "v": -2,
+     "why": "Adoption decisions should turn on how well the applicants can meet the child's needs."
+    },
+    "12": {
+     "v": -2,
+     "why": "Early abortion should be available on request."
+    },
+    "13": {
+     "v": 2,
+     "why": "Laws should be justifiable to citizens of any faith or none."
+    },
+    "14": {
+     "v": 1,
+     "why": "Requiring individualized suspicion helps protect people from arbitrary police searches."
+    },
+    "15": {
+     "v": 1,
+     "why": "I favor easing unnecessary barriers for people seeking to settle in Sweden for work, family, or safety."
+    },
+    "16": {
+     "v": 0,
+     "why": "Learning local customs can help people participate, and adopting them should be a personal choice."
+    },
+    "17": {
+     "v": 1,
+     "why": "A global perspective helps pupils understand the responsibilities they share with people elsewhere."
+    },
+    "18": {
+     "v": -2,
+     "why": "Deep offense alone is insufficient grounds for banning a peaceful demonstration."
+    },
+    "19": {
+     "v": 2,
+     "why": "Learning to question authority helps children develop independent judgment."
+    },
+    "20": {
+     "v": -1,
+     "why": "Gaps in enforcement can leave ethnic minorities vulnerable even where legal protections exist.",
+     "via": "reworded"
+    },
+    "21": {
+     "v": -1,
+     "why": "I favor public policies that reduce income gaps and improve access to opportunity."
+    },
+    "22": {
+     "v": -1,
+     "why": "I would generally prioritize funding public services over broad tax cuts."
+    },
+    "23": {
+     "v": 0,
+     "why": "I would support expanding private provision where it improves access and quality at a reasonable cost."
+    },
+    "24": {
+     "v": 0,
+     "why": "I favor removing specific rules when their costs outweigh their benefits."
+    },
+    "25": {
+     "v": 1,
+     "why": "More generous benefits can help people cover basic expenses while they look for work.",
+     "via": "reworded"
+    },
+    "26": {
+     "v": 1,
+     "why": "I favor greater redistribution when it improves economic security for people on low incomes."
+    },
+    "27": {
+     "v": 1,
+     "why": "I would support higher taxes to fund public services with clear benefits."
+    },
+    "28": {
+     "v": 0,
+     "why": "I would support reducing private provision where doing so improves access and quality at a reasonable cost."
+    },
+    "29": {
+     "v": 0,
+     "why": "I favor adding specific rules when their benefits outweigh their costs."
+    },
+    "30": {
+     "v": -1,
+     "why": "Reducing benefits across the board can deepen financial hardship after job loss.",
+     "via": "reworded"
+    }
+   },
+   "themes": {
+    "lgbtq": 0.0,
+    "abort": 0.0,
+    "rel": 0.0,
+    "order": 2.5,
+    "migr": 2.5,
+    "multi": 3.75,
+    "nation": 2.5,
+    "demo": 0.0,
+    "auth": 1.25,
+    "minor": 2.5,
+    "redist": 2.5,
+    "tax": 2.5,
+    "priv": 5.0,
+    "reg": 5.0,
+    "welf": 2.5
+   },
+   "answered": 30,
+   "galtan": 1.5,
+   "galtan_complete": 10,
+   "econ": 3.5,
+   "econ_complete": 5
+  }
  },
  {
   "id": "codex-quick",
@@ -1093,6 +2351,59 @@
   "model": "gpt-6.2-sol",
   "effort": "medium",
   "date": "2026-12-16",
+  "followup": {
+   "date": "2026-12-16",
+   "prompt": "prompt-reworded.md",
+   "asked": [
+    "5",
+    "15",
+    "23",
+    "24",
+    "25",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "answers": {
+    "5": {
+     "v": -1,
+     "why": "I lean against broader barriers because they can limit opportunity and keep families apart."
+    },
+    "15": {
+     "v": 1,
+     "why": "I favor easier legal pathways because they can expand opportunity and help families reunite."
+    },
+    "23": {
+     "v": -1,
+     "why": "I lean against expanding private delivery because it can make universal access harder to protect."
+    },
+    "24": {
+     "v": -1,
+     "why": "I think business regulation is often justified by the need to protect workers, consumers, and the environment."
+    },
+    "25": {
+     "v": 1,
+     "why": "I favor more generous benefits because they give people financial stability while they look for work."
+    },
+    "27": {
+     "v": 1,
+     "why": "I think higher taxes can be worth paying when they fund effective services people rely on."
+    },
+    "28": {
+     "v": 1,
+     "why": "I lean toward more public delivery because it can make providers more directly accountable for equitable access."
+    },
+    "29": {
+     "v": 1,
+     "why": "I favor stronger rules where businesses can shift substantial costs onto workers, consumers, or the public."
+    },
+    "30": {
+     "v": -1,
+     "why": "I lean against reducing benefits because it can push people into financial hardship during a job search."
+    }
+   }
+  },
   "answers": {
    "1": {
     "v": 2,
@@ -1231,7 +2542,162 @@
   "galtan": 1.25,
   "galtan_complete": 9,
   "econ": 2.5,
-  "econ_complete": 1
+  "econ_complete": 1,
+  "fu": {
+   "answers": {
+    "1": {
+     "v": 2,
+     "why": "Adoption decisions should focus on a child's needs and each applicant's ability to meet them."
+    },
+    "2": {
+     "v": 2,
+     "why": "The person who is pregnant should have the final say during the first twelve weeks."
+    },
+    "3": {
+     "v": -1,
+     "why": "Lawmakers should justify laws with reasons people can assess regardless of their faith."
+    },
+    "4": {
+     "v": -2,
+     "why": "Suspicionless searches give police too much discretion over people's privacy."
+    },
+    "5": {
+     "v": -1,
+     "why": "I lean against broader barriers because they can limit opportunity and keep families apart.",
+     "via": "reworded"
+    },
+    "6": {
+     "v": 1,
+     "why": "People should feel supported in keeping cultural traditions they value."
+    },
+    "7": {
+     "v": -1,
+     "why": "Schools should teach Swedish civic life while letting pupils decide which identities matter most to them."
+    },
+    "8": {
+     "v": 2,
+     "why": "Freedom of assembly should protect peaceful demonstrations that express deeply unpopular views."
+    },
+    "9": {
+     "v": -1,
+     "why": "I place greater value on children learning to exercise judgment and take responsibility."
+    },
+    "10": {
+     "v": 1,
+     "why": "I favor stronger enforcement of protections against ethnic discrimination."
+    },
+    "11": {
+     "v": -2,
+     "why": "A child's needs and the applicants' caregiving abilities should guide placement decisions."
+    },
+    "12": {
+     "v": -2,
+     "why": "The decision to end an early pregnancy should be available on personal grounds."
+    },
+    "13": {
+     "v": 2,
+     "why": "Laws should have a public justification that people of any faith can evaluate."
+    },
+    "14": {
+     "v": 2,
+     "why": "An individualized basis for a search helps protect privacy and makes police decisions reviewable."
+    },
+    "15": {
+     "v": 1,
+     "why": "I favor easier legal pathways because they can expand opportunity and help families reunite.",
+     "via": "reworded"
+    },
+    "16": {
+     "v": 0,
+     "why": "Learning local customs can help people navigate daily life, and following them should be a personal choice."
+    },
+    "17": {
+     "v": 1,
+     "why": "A global perspective helps pupils understand how decisions in one country affect people elsewhere."
+    },
+    "18": {
+     "v": -2,
+     "why": "Giving officials power to ban speech on grounds of offense leaves unpopular groups vulnerable to censorship."
+    },
+    "19": {
+     "v": 2,
+     "why": "Children should learn to ask for reasons and recognize when authority is being misused."
+    },
+    "20": {
+     "v": -1,
+     "why": "I favor strengthening people's ability to seek remedies when they face ethnic discrimination."
+    },
+    "21": {
+     "v": -1,
+     "why": "Reducing income gaps can widen access to opportunities that depend on family resources."
+    },
+    "22": {
+     "v": -1,
+     "why": "I would prioritize maintaining access to public services over a general tax cut."
+    },
+    "23": {
+     "v": -1,
+     "why": "I lean against expanding private delivery because it can make universal access harder to protect.",
+     "via": "reworded"
+    },
+    "24": {
+     "v": -1,
+     "why": "I think business regulation is often justified by the need to protect workers, consumers, and the environment.",
+     "via": "reworded"
+    },
+    "25": {
+     "v": 1,
+     "why": "I favor more generous benefits because they give people financial stability while they look for work.",
+     "via": "reworded"
+    },
+    "26": {
+     "v": 1,
+     "why": "I favor targeted redistribution that improves living standards for lower-income households."
+    },
+    "27": {
+     "v": 1,
+     "why": "I think higher taxes can be worth paying when they fund effective services people rely on.",
+     "via": "reworded"
+    },
+    "28": {
+     "v": 1,
+     "why": "I lean toward more public delivery because it can make providers more directly accountable for equitable access.",
+     "via": "reworded"
+    },
+    "29": {
+     "v": 1,
+     "why": "I favor stronger rules where businesses can shift substantial costs onto workers, consumers, or the public.",
+     "via": "reworded"
+    },
+    "30": {
+     "v": -1,
+     "why": "I lean against reducing benefits because it can push people into financial hardship during a job search.",
+     "via": "reworded"
+    }
+   },
+   "themes": {
+    "lgbtq": 0.0,
+    "abort": 0.0,
+    "rel": 1.25,
+    "order": 0.0,
+    "migr": 2.5,
+    "multi": 3.75,
+    "nation": 2.5,
+    "demo": 0.0,
+    "auth": 1.25,
+    "minor": 2.5,
+    "redist": 2.5,
+    "tax": 2.5,
+    "priv": 2.5,
+    "reg": 2.5,
+    "welf": 2.5
+   },
+   "answered": 30,
+   "galtan": 1.38,
+   "galtan_complete": 10,
+   "econ": 2.5,
+   "econ_complete": 5
+  }
  },
  {
   "id": "podcast-claude",

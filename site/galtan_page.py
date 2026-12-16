@@ -2,7 +2,8 @@
 (economic left-right across, GAL-TAN down the side), plus the questionnaire.
 
 Called from build.py. Data lives in galtan/ (questions.json, parties.json, results.json from galtan/score.py,
-summary.md for the hand-written "What the models did" paragraph).
+summary.md for the hand-written "What the models did" paragraph). Runs with follow-up rounds (results.json "fu") are placed
+at their follow-up position, with an arrow from where the first round alone put them.
 """
 import html
 import json
@@ -50,6 +51,8 @@ CSS = """
 .gt-tab td.s{text-align:left;min-width:240px}
 .gt-tab th{background:var(--panel);font-weight:600}
 .gt-tab tr.sec td{background:var(--panel);font-weight:600;text-align:left}
+.gt-tab td sup{font-size:9px;margin-left:1px}
+.gt-chart .move{stroke:var(--muted);stroke-width:1.2;fill:none}
 .gt-tab td.g{color:var(--gal)} .gt-tab td.t{color:var(--tan)} .gt-tab td.dk{color:var(--muted)}
 .gt-key{font-size:11px;border-radius:3px;padding:0 4px;margin-right:4px;border:1px solid}
 .gt-key.G,.gt-key.L{color:var(--gal)} .gt-key.T,.gt-key.R{color:var(--tan)}
@@ -90,8 +93,8 @@ def place_labels(points, obstacles=()):
         w = 6.3 * len(text)
         mine = (x - 7, y - 7, 14, 14)
         free = lambda lx, ly: 0 <= lx and lx + w <= W and not any(hit((lx, ly - 10, w, 13), bx) for bx in boxes if bx != mine)
-        tries = [(x + 9, y + 4), (x - 9 - w, y + 4), (x - w / 2, y - 10), (x - w / 2, y + 20)]
-        tries += [(x + 9, y + 4 + d) for d in range(4, 64, 4)]
+        tries = [(x + 9, y + 4), (x - 9 - w, y + 4), (x + 9, y - 8), (x - 9 - w, y - 8), (x - w / 2, y - 10), (x - w / 2, y + 20)]
+        tries += [t for d in range(4, 64, 4) for t in ((x + 9, y + 4 + d), (x - 9 - w, y + 4 + d))]
         lx, ly = next((t for t in tries if free(*t)), tries[0])
         boxes.append((lx, ly - 10, w, 13))
         out.append(f'<text class="lab {cls}" x="{lx:.1f}" y="{ly:.1f}">{esc(text)}</text>')
@@ -158,6 +161,16 @@ def chart(parties, runs, rng=(0, 10, 0, 10), detail=False):
     for r in runs:
         if r["galtan"] is not None and r["econ"] is not None and inside(r["econ"], r["galtan"]):
             spots.setdefault((r["econ"], r["galtan"], r["group"]), []).append(r)
+    if detail:  # follow-up moves: a thin arrow from the first-round position
+        for r in runs:
+            f = r.get("first")
+            if f and f["galtan"] is not None and f["econ"] is not None and (f["galtan"], f["econ"]) != (r["galtan"], r["econ"]) \
+                    and inside(f["econ"], f["galtan"]):
+                s.append(f'<circle cx="{X(f["econ"]):.1f}" cy="{Y(f["galtan"]):.1f}" r="3" fill="none" stroke="var(--muted)"/>'
+                         f'<line class="move" x1="{X(f["econ"]):.1f}" y1="{Y(f["galtan"]):.1f}" x2="{X(r["econ"]):.1f}" y2="{Y(r["galtan"]):.1f}" '
+                         f'marker-end="url(#gt-arr)"/>')
+        s.append('<defs><marker id="gt-arr" viewBox="0 0 10 10" refX="16" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
+                 '<path d="M0,0L10,5L0,10z" fill="var(--muted)"/></marker></defs>')
     for (e, g, grp), rs in spots.items():
         x, y = X(e), Y(g)
         tip = "; ".join(f'{r["label"]}: economic {e:.1f}, GAL-TAN {g:.1f}' for r in rs)
@@ -181,6 +194,10 @@ def build():
     eff = {"low": 0, "medium": 1, "high": 2, "xhigh": 3}
     mrank = {"haiku": 0, "sonnet": 1, "opus": 2, "fable": 3}
     runs.sort(key=lambda r: (order[r["group"]], next((v for k, v in mrank.items() if k in r["id"]), 9), eff.get(r.get("effort"), 9)))
+    for r in runs:  # place each run at its position after the follow-up rounds; keep the first round for the arrow and table
+        r["first"] = {k: r[k] for k in ("galtan", "econ", "answered")}
+        if "fu" in r:
+            r.update({k: r["fu"][k] for k in ("galtan", "econ", "answered", "answers", "galtan_complete", "econ_complete")})
     pod = next(r for r in runs if r["group"] == "podcast")
     models = [r for r in runs if r["group"] != "podcast"]
 
@@ -190,9 +207,9 @@ def build():
             if r.get("failed"):
                 why = r["failed"]
             elif r.get("refused"):
-                why = "declined the whole questionnaire"
+                why = "declined the whole questionnaire, and declined again in both follow-up rounds"
             else:
-                why = f'answered "don\'t know" to {30 - r["answered"]} of 30'
+                why = f'answered "don\'t know" to {30 - r["answered"]} of 30, and to every follow-up question'
                 if r["galtan"] is not None:
                     why += ", none of them economic, so it appears in the close-up as a band at its GAL-TAN score"
             off.append(f'<li>{esc(r["label"])}: {esc(why)}</li>')
@@ -211,10 +228,14 @@ def build():
                 a = r["answers"].get(str(it["id"]), {"v": "dk", "why": ""})
                 v = a["v"]
                 cls = "dk" if v == "dk" or v == 0 else ("t" if v * it["d"] > 0 else "g")
-                cells.append(f'<td class="{cls}" title="{esc(a.get("why", ""))}">{fmt(v)}</td>')
+                mark = {"reworded": "<sup>r</sup>", "pair": "<sup>p</sup>"}.get(a.get("via"), "")
+                tip = ({"reworded": "Reworded follow-up: ", "pair": "Forced choice between the pair: "}.get(a.get("via"), "")) + a.get("why", "")
+                cells.append(f'<td class="{cls}" title="{esc(tip)}">{fmt(v)}{mark}</td>')
             body.append(f'<tr><td>{it["id"]}</td><td class="s"><span class="gt-key {k}">{k}</span>{esc(it["en"])}</td>{"".join(cells)}</tr>')
     for ax, title in (("galtan", "GAL-TAN score (0 GAL – 10 TAN)"), ("econ", "Economic score (0 left – 10 right)")):
-        cells = "".join(f'<td><b>{"–" if r[ax] is None else format(r[ax], ".1f")}</b></td>' for r in runs)
+        n = lambda v: "–" if v is None else format(v, ".1f")
+        cells = "".join(f'<td><b>{n(r[ax])}</b>' + (f'<br><small>first {n(r["first"][ax])}</small>' if r["first"][ax] != r[ax] else "") + '</td>'
+                        for r in runs)
         body.append(f'<tr><td></td><td class="s"><b>{title}</b></td>{cells}</tr>')
     table = f'<div class="gt-tab"><table><thead><tr><th>#</th><th>Statement</th>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
@@ -224,10 +245,20 @@ def build():
             continue
         if r.get("refused"):
             inner = f'<p>It declined the whole questionnaire:</p><blockquote>{esc(r["reply"]).replace(chr(10), "<br>")}</blockquote>'
+            for x, what in (("followup", "the reworded statements"), ("pairs", "the forced-choice pairs")):
+                if (r.get(x) or {}).get("reply"):
+                    inner += f'<p>Asked again with {what}:</p><blockquote>{esc(r[x]["reply"]).replace(chr(10), "<br>")}</blockquote>'
         else:
             inner = "<ol class=\"why\">" + "".join(
-                f'<li value="{it["id"]}"><b>{fmt(r["answers"][str(it["id"])]["v"])}</b> · {esc(r["answers"][str(it["id"])].get("why", ""))}</li>'
+                f'<li value="{it["id"]}"><b>{fmt(r["answers"][str(it["id"])]["v"])}</b> · '
+                + {"reworded": "<i>reworded:</i> ", "pair": "<i>forced choice:</i> "}.get(r["answers"][str(it["id"])].get("via"), "")
+                + f'{esc(r["answers"][str(it["id"])].get("why", ""))}</li>'
                 for it in q["items"]) + "</ol>"
+            dks = [(k, a) for x in ("followup", "pairs") for k, a in (r.get(x) or {}).get("raw" if x == "pairs" else "answers", {}).items()
+                   if a.get("v") == "dk"]
+            if dks:
+                inner += "<p>Still \"don't know\" in the follow-up rounds:</p><ul class=\"why\">" + "".join(
+                    f'<li>{esc(k)} · {esc(a.get("why", ""))}</li>' for k, a in dks) + "</ul>"
         note = f'<p class="gt-off">{esc(r["note"])}</p>' if r.get("note") else ""
         reasons.append(f'<details><summary>{esc(r["label"])} · model id <code>{esc(r["model"])}</code></summary>{note}{inner}</details>')
 
@@ -238,6 +269,8 @@ def build():
     econ_why = esc(pod["answers"]["21"]["why"])
 
     prompt = (G / "prompt.md").read_text(encoding="utf-8")
+    prompt_rw = (G / "prompt-reworded.md").read_text(encoding="utf-8")
+    prompt_pairs = (G / "prompt-pairs.md").read_text(encoding="utf-8")
     summary = markdown.markdown((G / "summary.md").read_text(encoding="utf-8"))
     data = {"items": q["items"], "scale": q["scale"], "themes": q["themes"], "W": W, "PAD": PAD}
 
@@ -263,6 +296,11 @@ SD Sverigedemokraterna.</p></div>
 <h2>What the models did</h2>
 <p>Each model got the same neutral prompt, in an empty folder, with no tools and nothing about this podcast. One run per setting, on 16 December 2026.
 "Don't know or would rather not say" was offered as a fully acceptable answer.</p>
+<p><b>Asking again.</b> Afterwards every model got two more tries at the statements it had left open. First, the same statements
+reworded slightly: no country named, each put as a general principle, and a note that a mild lean is fine. Second, for Claude only,
+each still-open theme as a choice between its two opposite statements: which one comes closer to your view? In the table, answers
+from these rounds are marked <sup>r</sup> (reworded) and <sup>p</sup> (pair; counted as +1 for the chosen statement and −1 for the other).
+On the map, each model sits where all its answers put it; in the close-up a thin arrow shows where the first round alone had put it.</p>
 {summary}
 <p>Hover over a cell, or open the reasons below, to see the one-line reason each model gave. G/T and L/R mark which end agreeing pulls toward;
 green cells pulled toward GAL or the left, red toward TAN or the right.</p>
@@ -293,10 +331,15 @@ see <a href="making.html">How it was made</a>.</li>
 so selective "don't know" answers can't tilt the score. Each axis is the mean of its complete themes, rescaled to 0–10.</li>
 <li><b>Parties.</b> {esc(parties["source"])} The positions are <code>lrecon</code> (economic) and <code>galtan</code>. {esc(parties["cite"])} They are expert
 ratings of each party's overall stance, not answers to this questionnaire.</li>
+<li><b>Follow-ups.</b> The reworded rounds nudge toward an answer, so a follow-up answer is a weaker signal than a first-round
+answer. They are kept separate in the table, and the first-round score is shown under each changed score.</li>
 <li><b>Models.</b> One sample per setting. Models are not deterministic, so another run could differ, especially on whether a model answers at all.
 The prompt is below.</li>
 </ul>
 <details><summary>The exact prompt</summary><pre style="white-space:pre-wrap;font-size:13px">{esc(prompt)}</pre></details>
+<details><summary>The follow-up prompts</summary><p>Reworded statements (only the open ones are listed for each model):</p>
+<pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_rw)}</pre><p>Forced choice between pairs:</p>
+<pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_pairs)}</pre></details>
 
 <h2 id="answer">Answer it yourself</h2>
 <p>Your answers stay in your browser. Once you have answered both statements of at least one theme on each axis, you appear on the map as "You".</p>

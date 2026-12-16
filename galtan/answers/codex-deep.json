@@ -125,5 +125,38 @@
    "v": "dk",
    "why": "I would need to know how a cut would affect recipients' ability to meet essential expenses."
   }
+ },
+ "followup": {
+  "date": "2026-12-16",
+  "prompt": "prompt-reworded.md",
+  "asked": [
+   "5",
+   "15",
+   "20",
+   "25",
+   "30"
+  ],
+  "answers": {
+   "5": {
+    "v": -1,
+    "why": "I give more weight to the opportunities that migration creates than to the case for tighter settlement rules."
+   },
+   "15": {
+    "v": 1,
+    "why": "I favor clearer and more accessible pathways to long-term settlement."
+   },
+   "20": {
+    "v": -1,
+    "why": "I judge protections by how well they prevent discrimination and provide remedies when it occurs."
+   },
+   "25": {
+    "v": 1,
+    "why": "More generous benefits can help people cover essentials while they look for work."
+   },
+   "30": {
+    "v": -1,
+    "why": "Reducing benefits can put people under financial pressure before they have time to find suitable work."
+   }
+  }
  }
 }

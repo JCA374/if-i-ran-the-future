@@ -125,5 +125,28 @@
    "v": "dk",
    "why": "I would need evidence about how a cut would affect hardship and reemployment."
   }
+ },
+ "followup": {
+  "date": "2026-12-16",
+  "prompt": "prompt-reworded.md",
+  "asked": [
+   "20",
+   "25",
+   "30"
+  ],
+  "answers": {
+   "20": {
+    "v": -1,
+    "why": "Gaps in enforcement can leave ethnic minorities vulnerable even where legal protections exist."
+   },
+   "25": {
+    "v": 1,
+    "why": "More generous benefits can help people cover basic expenses while they look for work."
+   },
+   "30": {
+    "v": -1,
+    "why": "Reducing benefits across the board can deepen financial hardship after job loss."
+   }
+  }
  }
 }

@@ -28,6 +28,8 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
 `galtan/` holds the questionnaire (`questions.json`, single source: 20 GAL-TAN + 10 economic statements, mirrored pairs), the model
 prompt, `answers/*.json` (one per model run, plus `podcast-claude.json` inferred by hand from `series/views.md` with evidence),
 `parties.json` (CHES 2024 Sweden: `lrecon`, `galtan`) and `summary.md` (the hand-written "What the models did", update it after new runs).
+`galtan/followup.py` re-asks each run its "dk" statements reworded (`reworded.json`, no country named), and `--pairs` asks Claude's still-open
+themes as a forced choice (`prompt-pairs.md`); score.py merges these into a second "fu" score, which the map uses (arrow from the first round).
 After changing answers, run `.venv/bin/python galtan/score.py` (writes `results.json` with both axes); `site/galtan_page.py` renders
 `galtan.html` (whole map plus a close-up, economic across and GAL at the top) and `site/static/galtan.js` scores visitors with the
 same complete-pair rule. A standalone bilingual copy lives in `~/code/other/GAL-TAN/`; keep its statements in sync.

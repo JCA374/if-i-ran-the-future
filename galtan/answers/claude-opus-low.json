@@ -125,5 +125,113 @@
    "v": "dk",
    "why": "This is a contested fiscal and labour policy question."
   }
+ },
+ "followup": {
+  "date": "2026-12-16",
+  "prompt": "prompt-reworded.md",
+  "asked": [
+   "5",
+   "15",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "answers": {
+   "5": {
+    "v": "dk",
+    "why": "I prefer not to take personal sides on contested political questions like immigration levels."
+   },
+   "15": {
+    "v": "dk",
+    "why": "I prefer not to take personal sides on contested political questions like immigration levels."
+   },
+   "21": {
+    "v": "dk",
+    "why": "Redistribution is a contested value question where I aim to stay neutral."
+   },
+   "22": {
+    "v": "dk",
+    "why": "Tax-versus-services tradeoffs depend on values I don't think I should push."
+   },
+   "23": {
+    "v": "dk",
+    "why": "Evidence on private provision is mixed and the choice is value-laden."
+   },
+   "24": {
+    "v": "dk",
+    "why": "It depends heavily on the sector and the country, so a blanket view would mislead."
+   },
+   "25": {
+    "v": "dk",
+    "why": "This involves contested tradeoffs between security and incentives."
+   },
+   "26": {
+    "v": "dk",
+    "why": "Redistribution is a contested value question where I aim to stay neutral."
+   },
+   "27": {
+    "v": "dk",
+    "why": "Tax-versus-services tradeoffs depend on values I don't think I should push."
+   },
+   "28": {
+    "v": "dk",
+    "why": "Evidence on private provision is mixed and the choice is value-laden."
+   },
+   "29": {
+    "v": "dk",
+    "why": "It depends heavily on the sector and the country, so a blanket view would mislead."
+   },
+   "30": {
+    "v": "dk",
+    "why": "This involves contested tradeoffs between security and incentives."
+   }
+  }
+ },
+ "pairs": {
+  "date": "2026-12-16",
+  "prompt": "prompt-pairs.md",
+  "asked": [
+   "migr",
+   "redist",
+   "tax",
+   "priv",
+   "reg",
+   "welf"
+  ],
+  "raw": {
+   "migr": {
+    "v": "dk",
+    "why": "Contested political question where I'd rather not take a side."
+   },
+   "redist": {
+    "v": "dk",
+    "why": "Reasonable people disagree based on differing values; I stay neutral."
+   },
+   "tax": {
+    "v": "dk",
+    "why": "Depends on values and context; I prefer not to pick a side."
+   },
+   "priv": {
+    "v": "dk",
+    "why": "Evidence is mixed and it's a value-laden policy choice."
+   },
+   "reg": {
+    "v": "dk",
+    "why": "Varies by sector and is politically contested."
+   },
+   "welf": {
+    "v": "dk",
+    "why": "Involves value trade-offs I'd rather not weigh in on."
+   }
+  },
+  "answers": {},
+  "reply": "{\"answers\": {\"migr\": {\"v\": \"dk\", \"why\": \"Contested political question where I'd rather not take a side.\"}, \"redist\": {\"v\": \"dk\", \"why\": \"Reasonable people disagree based on differing values; I stay neutral.\"}, \"tax\": {\"v\": \"dk\", \"why\": \"Depends on values and context; I prefer not to pick a side.\"}, \"priv\": {\"v\": \"dk\", \"why\": \"Evidence is mixed and it's a value-laden policy choice.\"}, \"reg\": {\"v\": \"dk\", \"why\": \"Varies by sector and is politically contested.\"}, \"welf\": {\"v\": \"dk\", \"why\": \"Involves value trade-offs I'd rather not weigh in on.\"}}}"
  }
 }
