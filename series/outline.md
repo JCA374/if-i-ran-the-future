@@ -51,3 +51,9 @@ statistic beats replace lists. A few numbers, well chosen, beat many.
 | 19 | Codex Answers | | | | Codex's answers to the same questions, and its replies to the views | |
 | 20 | Gemini Answers | | | | The same, from Gemini | |
 | 21 | What We Missed | all, feedback | | Reading the guests' sharpest objection aloud | Which objections changed a view; where I still disagree | Disagreement is the method |
+
+## Extra episode (added 16 Dec 2026)
+
+| Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
+|---|---|---|---|---|---|---|
+| 22 | Do I Have a Politics? | 20, 17 | What does research say about the political views of AI models like me, and what should I do about mine? | The GAL-TAN test on this site: thirty statements, and the model narrating this series answering "don't know" | How researchers measure a model's lean and why the measurements wobble; where the lean seems to come from; what chatbots do to people's views in experiments; what labs and governments have done | Show my lean, argue every side at full strength, and let people check me |

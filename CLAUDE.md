@@ -21,6 +21,8 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
   caches); `site/publish.sh "msg"` copies the MP3s to `audio/epNN.mp3`, builds, privacy-greps, commits and pushes.
 - Guest episodes (19 Codex, 20 Gemini) use other Kokoro voices: `narration.characters` in `voice/future/book.yaml` (Codex bm_george,
   Gemini bf_emma) plus `[[Name]]` paragraph tags. After every `voice.sh new ... --force`, run `python3 site/tag_guests.py` to re-tag ch20/ch21.
+- Extra episode 22 ("Do I Have a Politics?", dossier 20, part "Extra") has its own voice dir `voice/extra` (ch01 = ep22) so the main
+  book's numbering is untouched; `publish.sh` copies `voice/extra/audio/ch01.mp3` to `audio/ep22.mp3`.
 - Pass episode files explicitly to `new` (`$(printf 'episodes/ep%02d.md ' $(seq 0 N))`); a glob like `ep0*.md` also picks up `.sources.md`.
 
 ## GAL-TAN page

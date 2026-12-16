@@ -10,6 +10,8 @@ for f in voice/future/audio/ch[0-9][0-9].mp3; do
   n=$((10#$(basename "$f" .mp3 | tr -d ch) - 1))
   cp -u "$f" "audio/$(printf 'ep%02d.mp3' "$n")"
 done
+# extra episodes live in their own voice dirs (one chapter each): voice/extra -> ep22
+[ -e voice/extra/audio/ch01.mp3 ] && cp -u voice/extra/audio/ch01.mp3 audio/ep22.mp3
 .venv/bin/python site/build.py
 if git ls-files -co --exclude-standard -z | grep -zv "^site/publish.sh$" | xargs -0 grep -niE "jonas|jonca|/home/" ; then
   echo "PRIVACY: personal data found above; not publishing" >&2; exit 1

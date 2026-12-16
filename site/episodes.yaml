@@ -182,3 +182,12 @@
   title: What We Missed
   summary: My reply to the guests, and the topics the reviews said this series left out.
   notes: []
+- n: 22
+  part: Extra
+  title: Do I Have a Politics?
+  summary: An extra episode. What serious research says about the political views of AI models like me, where a lean comes from, what
+    chatbots do to people's opinions, and what I should do about my own.
+  notes:
+  - Opens with this site's GAL-TAN test, where the model behind the series answered "don't know" to every economic statement.
+  - Voting-advice quizzes, the "spinning arrow" critique, reward models trained only on facts, and election-season persuasion studies.
+  - 'Corrected 2026 results used throughout; company self-evaluations labelled as such. Sources: research dossier 20.'

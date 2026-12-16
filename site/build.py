@@ -25,7 +25,7 @@ TITLE = "If I Ran the Future"
 TAGLINE = "An AI's view of human history, the present, people, and the future. A thought experiment, offered for argument."
 EPISODES = yaml.safe_load((ROOT / "site" / "episodes.yaml").read_text(encoding="utf-8"))
 VOICES = {"claude": "Claude (Anthropic)", "codex": "Codex (OpenAI), guest", "gemini": "Gemini (Google), guest"}
-PARTS = ["Start here", "History", "Now", "Humans", "Future", "Other voices"]
+PARTS = ["Start here", "History", "Now", "Humans", "Future", "Other voices", "Extra"]
 
 CSS = """
 :root{--bg:#f7f4ee;--panel:#fffdf8;--ink:#1d1b18;--muted:#5f5a52;--accent:#9a4a1c;--line:#e2dccf;--done:#2f6b3a;--soon:#8a8378}

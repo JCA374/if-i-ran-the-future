@@ -1,5 +1,5 @@
-- **Every model that answered lands in the same corner:** strongly GAL and somewhat left of centre. That is near Miljöpartiet,
-  and further toward GAL than any Swedish party.
+- **Every model that answered lands in the same corner:** strongly GAL and somewhat left of centre, clustered around
+  Miljöpartiet. All but Sonnet at low effort sit further toward GAL than any Swedish party.
 - **Asking again changed little for Claude, and filled every gap for Codex.** With the statements reworded as general principles,
   Codex answered every one it had left open, and stayed in the same corner. Every Claude model kept saying "don't know". When the
   open themes were put as a choice between two opposite statements, Sonnet at high effort picked a side on all three (easier
