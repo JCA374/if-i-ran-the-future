@@ -25,10 +25,12 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
 
 ## GAL-TAN page
 
-`galtan/` holds the questionnaire (`questions.json`, single source), the model prompt, `answers/*.json` (one per model run, plus
-`podcast-claude.json` inferred by hand from `series/views.md` with evidence), and `parties.json` (CHES 2024, Sweden). After changing
-answers, run `.venv/bin/python galtan/score.py` (writes `results.json`); `site/galtan_page.py` renders `galtan.html` and
-`site/static/galtan.js` scores visitors with the same complete-pair rule. A standalone bilingual copy lives in `~/code/other/GAL-TAN/`.
+`galtan/` holds the questionnaire (`questions.json`, single source: 20 GAL-TAN + 10 economic statements, mirrored pairs), the model
+prompt, `answers/*.json` (one per model run, plus `podcast-claude.json` inferred by hand from `series/views.md` with evidence),
+`parties.json` (CHES 2024 Sweden: `lrecon`, `galtan`) and `summary.md` (the hand-written "What the models did", update it after new runs).
+After changing answers, run `.venv/bin/python galtan/score.py` (writes `results.json` with both axes); `site/galtan_page.py` renders
+`galtan.html` (whole map plus a close-up, economic across and GAL at the top) and `site/static/galtan.js` scores visitors with the
+same complete-pair rule. A standalone bilingual copy lives in `~/code/other/GAL-TAN/`; keep its statements in sync.
 
 ## Rules
 

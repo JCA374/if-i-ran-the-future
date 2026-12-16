@@ -7,83 +7,123 @@
  "answers": {
   "1": {
    "v": 2,
-   "why": "The same child-welfare criteria should apply to every prospective parent."
+   "why": "Adoption decisions should focus on the child's needs and the applicants' ability to meet them."
   },
   "2": {
    "v": 2,
    "why": "The woman should have the final say about whether to continue an early pregnancy."
   },
   "3": {
-   "v": -1,
-   "why": "Lawmakers should justify laws with reasons citizens of any faith can evaluate."
+   "v": -2,
+   "why": "Religious authority should carry no special weight in deciding laws that bind everyone."
   },
   "4": {
    "v": -2,
-   "why": "Requiring specific grounds for a search protects people from arbitrary police intrusion."
+   "why": "Routine searches without individualized grounds give police too much discretion."
   },
   "5": {
    "v": "dk",
-   "why": "My view would depend on which settlement pathways Sweden would restrict and whom the changes would affect."
+   "why": "My view depends on which routes to residency would become more restrictive."
   },
   "6": {
    "v": 1,
-   "why": "People benefit from being able to carry forward cultural traditions that matter to them."
+   "why": "Public institutions can support people who choose to preserve their cultural traditions."
   },
   "7": {
    "v": -1,
-   "why": "Schools should teach Swedish civic life while giving pupils room to decide which identities matter most to them."
+   "why": "Schools should teach Swedish civics and history while leaving pupils free to decide which identities matter most to them."
   },
   "8": {
    "v": 2,
-   "why": "Freedom to protest matters especially when a message is unpopular or offensive."
+   "why": "Public offense alone is insufficient grounds to restrict peaceful protest."
   },
   "9": {
    "v": -1,
-   "why": "Developing judgment and learning to cooperate matter more than obedience."
+   "why": "I place a higher priority on helping children develop judgment and take responsibility for their actions."
   },
   "10": {
    "v": 1,
-   "why": "I favor making it easier to report ethnic discrimination and obtain a remedy."
+   "why": "I favor strengthening access to remedies for people who experience ethnic discrimination."
   },
   "11": {
    "v": -2,
-   "why": "Adoption decisions should turn on how well the prospective parents can meet the child's needs."
+   "why": "A couple's suitability to adopt should be assessed individually, with no preference based on the partners' sexes."
   },
   "12": {
    "v": -2,
-   "why": "The decision to end an early pregnancy should be available on personal grounds."
+   "why": "Restricting early abortion to medical reasons gives too little weight to the woman's autonomy."
   },
   "13": {
    "v": 2,
-   "why": "Laws that bind everyone should have justifications people can assess regardless of their beliefs."
+   "why": "The reasons for a law should be open to scrutiny by people of any faith or none."
   },
   "14": {
    "v": 2,
-   "why": "Specific grounds make an intrusive police decision accountable."
+   "why": "Individualized suspicion should be the general rule for police searches."
   },
   "15": {
    "v": "dk",
-   "why": "My view would depend on which settlement pathways Sweden would expand and whom the changes would affect."
+   "why": "My view depends on which routes to residency would become more accessible."
   },
   "16": {
    "v": 0,
-   "why": "Encouraging participation in shared traditions can be welcoming or pressuring depending on how it is done."
+   "why": "I favor helping newcomers navigate Swedish institutions and leaving everyday customs to personal choice."
   },
   "17": {
    "v": 1,
-   "why": "A global outlook helps pupils understand how decisions in one country affect people elsewhere."
+   "why": "Schools should help pupils understand how their lives and choices connect to people elsewhere."
   },
   "18": {
    "v": -2,
-   "why": "A protest ban should require a concrete and serious threat to safety."
+   "why": "Deep offense alone should never justify banning a demonstration."
   },
   "19": {
    "v": 2,
-   "why": "Learning to question authority helps children recognize unfairness and develop their own judgment."
+   "why": "Children should learn to ask for reasons and recognize unfair uses of authority."
   },
   "20": {
    "v": "dk",
-   "why": "I would need current evidence on how well Sweden's protections work in practice."
+   "why": "I would need evidence on how well current protections work in practice to judge whether they are sufficient."
+  },
+  "21": {
+   "v": -1,
+   "why": "I favor maintaining public efforts to limit income inequality."
+  },
+  "22": {
+   "v": -1,
+   "why": "I would generally prioritize funding public services over broad tax cuts."
+  },
+  "23": {
+   "v": 0,
+   "why": "I would judge an expansion of private provision by its effects on access, quality, and cost."
+  },
+  "24": {
+   "v": 0,
+   "why": "Whether to ease regulation depends on the purpose and effects of each rule."
+  },
+  "25": {
+   "v": "dk",
+   "why": "I would need to know how well current benefits cover essential expenses before judging whether to raise them."
+  },
+  "26": {
+   "v": 1,
+   "why": "I favor additional measures that improve the incomes of people at the bottom of the distribution."
+  },
+  "27": {
+   "v": 0,
+   "why": "My support would depend on who pays the higher taxes and which services receive the funding."
+  },
+  "28": {
+   "v": 0,
+   "why": "I would judge a reduction in private provision by its effects on access, quality, and cost."
+  },
+  "29": {
+   "v": 0,
+   "why": "Whether to strengthen regulation depends on the harm it would prevent and the burden it would impose."
+  },
+  "30": {
+   "v": "dk",
+   "why": "I would need to know how a cut would affect recipients' ability to meet essential expenses."
   }
  }
 }

@@ -1,13 +1,23 @@
-"""The GAL-TAN page: Swedish parties (CHES 2024), Claude and Codex runs and podcast Claude on one 0-10 axis, plus the questionnaire.
+"""The GAL-TAN page: Swedish parties (CHES 2024), Claude and Codex runs and podcast Claude on one 2D chart
+(economic left-right across, GAL-TAN down the side), plus the questionnaire.
 
-Called from build.py. Data lives in galtan/ (questions.json, parties.json, results.json from galtan/score.py).
+Called from build.py. Data lives in galtan/ (questions.json, parties.json, results.json from galtan/score.py,
+summary.md for the hand-written "What the models did" paragraph).
 """
 import html
 import json
 from pathlib import Path
 
+import markdown
+
 ROOT = Path(__file__).resolve().parent.parent
 G = ROOT / "galtan"
+
+# Chart geometry: x = econ (0 left .. 10 right), y = galtan with GAL (0) at the top and TAN (10) at the bottom.
+# Each <g class="gt-you"> carries its own ranges so site/static/galtan.js can draw the visitor into both charts.
+W, PAD = 460, 46
+SPAN = W - 2 * PAD
+ZOOM = (1.5, 4.5, 0.5, 3.5)  # close-up: econ 1.5-4.5, galtan 0.5-3.5, where every model that answered lands
 
 CSS = """
 <style>
@@ -16,37 +26,35 @@ CSS = """
 :root[data-theme="dark"]{--gal:#6cc79d;--tan:#e8875f;--codex:#7fb2e5;--you:#c39bf0}
 .gt{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
 .gt h2{font-family:Georgia,"Iowan Old Style",serif}
-.gt-chart{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 14px 8px;margin:16px 0}
-.gt-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-left:var(--lab)}
-.gt-axis b:first-child{color:var(--gal)} .gt-axis b:last-child{color:var(--tan)}
-.gt-row{display:grid;grid-template-columns:var(--lab) 1fr;align-items:center;min-height:30px}
-.gt-row .lab{font-size:13px;padding-right:8px;color:var(--ink)}
-.gt-row .lab small{color:var(--muted);display:block;font-size:12px}
-.gt-track{position:relative;height:30px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
-.gt-track::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;border-radius:2px;
-  background:linear-gradient(90deg,var(--gal),var(--line) 50%,var(--tan));opacity:.45}
-.gt-track::after{content:"";position:absolute;left:50%;top:4px;bottom:4px;border-left:1px dashed var(--muted);opacity:.5}
-.gt-track.parties{height:58px}
-.gt-dot{position:absolute;top:50%;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:var(--ink);border:2px solid var(--panel);z-index:1}
-.gt-dot.claude{background:var(--accent)} .gt-dot.codex{background:var(--codex)} .gt-dot.you{background:var(--you);width:16px;height:16px;margin:-8px 0 0 -8px}
-.gt-dot.podcast{background:var(--panel);border:3px solid var(--accent)}
-.gt-pl{position:absolute;transform:translateX(-50%);font-size:12px;font-weight:600;white-space:nowrap}
-.gt-pl.up{top:0} .gt-pl.down{bottom:0}
-.gt-val{position:absolute;top:50%;transform:translateY(-50%);font-size:12px;color:var(--ink);white-space:nowrap;background:var(--panel);padding:0 3px;border-radius:3px;z-index:1}
-.gt-none{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--muted);font-style:italic;background:var(--panel);padding:0 4px;z-index:1}
-.gt-group{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 2px}
-.gt-legend{font-size:13px;color:var(--muted);margin-top:8px}
+.gt-chart{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;margin:16px 0;max-width:620px}
+.gt-chart svg{display:block;width:100%;height:auto;font:12px system-ui,-apple-system,sans-serif}
+.gt-chart .grid{stroke:var(--line);stroke-width:1}
+.gt-chart .mid{stroke:var(--muted);stroke-dasharray:4 4;opacity:.6}
+.gt-chart .frame{fill:none;stroke:var(--muted);opacity:.6}
+.gt-chart .tick{fill:var(--muted);font-size:11px}
+.gt-chart .axl{fill:var(--ink);font-weight:600;font-size:12px}
+.gt-chart .axl.gal{fill:var(--gal)} .gt-chart .axl.tan{fill:var(--tan)}
+.gt-chart .quad{fill:var(--muted);font-size:11px;opacity:.75;font-style:italic}
+.gt-chart .party{fill:var(--ink)} .gt-chart .party-l{fill:var(--ink);font-weight:700;font-size:12.5px}
+.gt-chart .claude{fill:var(--accent)} .gt-chart .codex{fill:var(--codex)} .gt-chart .you{fill:var(--you)}
+.gt-chart .lab{font-size:11.5px;paint-order:stroke;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
+.gt-chart .lab.claude{fill:var(--accent)} .gt-chart .lab.codex{fill:var(--codex)} .gt-chart .lab.you{fill:var(--you);font-weight:700}
+.gt-chart .band{fill:var(--accent);opacity:.13} .gt-chart .bandline{stroke:var(--accent);stroke-width:2;stroke-dasharray:6 4}
+.gt-chart .lab.pod{fill:var(--accent);font-style:italic}
+.gt-legend{font-size:13px;color:var(--muted);margin:8px 2px 0}
+.gt-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 10px;vertical-align:-1px}
+.gt-off{font-size:14px;color:var(--muted)}
 .gt-tab{overflow-x:auto;margin:12px 0}
-.gt-tab table{border-collapse:collapse;font-size:13px;min-width:720px}
+.gt-tab table{border-collapse:collapse;font-size:13px;min-width:760px}
 .gt-tab th,.gt-tab td{border:1px solid var(--line);padding:4px 6px;text-align:center;vertical-align:top}
 .gt-tab td.s{text-align:left;min-width:240px}
 .gt-tab th{background:var(--panel);font-weight:600}
+.gt-tab tr.sec td{background:var(--panel);font-weight:600;text-align:left}
 .gt-tab td.g{color:var(--gal)} .gt-tab td.t{color:var(--tan)} .gt-tab td.dk{color:var(--muted)}
 .gt-key{font-size:11px;border-radius:3px;padding:0 4px;margin-right:4px;border:1px solid}
-.gt-key.G{color:var(--gal)} .gt-key.T{color:var(--tan)}
+.gt-key.G,.gt-key.L{color:var(--gal)} .gt-key.T,.gt-key.R{color:var(--tan)}
 .gt details{margin:8px 0} .gt details summary{cursor:pointer}
-.gt ol.why{font-size:14px;padding-left:22px}
-.gt-ev{font-size:15px}
+.gt ol.why{font-size:14px;padding-left:26px}
 .gt-ev td{text-align:left}
 .gt-form .q{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin:10px 0}
 .gt-form legend{font-weight:600;margin-bottom:8px;padding:0}
@@ -60,8 +68,7 @@ CSS = """
 .gt-btns button{font:inherit;font-size:15px;border:1px solid var(--accent);background:var(--panel);color:var(--ink);border-radius:6px;padding:7px 12px;cursor:pointer}
 .gt-btns button.primary{background:var(--accent);color:var(--panel)}
 #gt-you-res{font-size:16px}
-@media (max-width:560px){.gt-chart{--lab:0px!important;padding:10px 8px 6px}.gt-row{grid-template-columns:1fr}
-  .gt-row .lab{padding:4px 0 0}.gt-row .lab small{display:inline;margin-left:6px}.gt-scale{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.gt-chart{padding:4px}.gt-scale{grid-template-columns:repeat(3,1fr)}}
 </style>"""
 
 
@@ -73,11 +80,103 @@ def fmt(v):
     return "dk" if v == "dk" else ("+" if v > 0 else "−" if v < 0 else "") + str(abs(v))
 
 
+def place_labels(points, obstacles=()):
+    """points: (x, y, text, cls). Put each label right of its dot, else left, above or below, else slide it down, so that it
+    clears the markers, the other labels and any obstacles, given as (left, top, width, height) boxes."""
+    boxes = list(obstacles) + [(x - 7, y - 7, 14, 14) for x, y, _, _ in points]
+    hit = lambda a, b: a[0] < b[0] + b[2] and b[0] < a[0] + a[2] and a[1] < b[1] + b[3] and b[1] < a[1] + a[3]
+    out = []
+    for x, y, text, cls in sorted(points, key=lambda p: p[1]):
+        w = 6.3 * len(text)
+        mine = (x - 7, y - 7, 14, 14)
+        free = lambda lx, ly: 0 <= lx and lx + w <= W and not any(hit((lx, ly - 10, w, 13), bx) for bx in boxes if bx != mine)
+        tries = [(x + 9, y + 4), (x - 9 - w, y + 4), (x - w / 2, y - 10), (x - w / 2, y + 20)]
+        tries += [(x + 9, y + 4 + d) for d in range(4, 64, 4)]
+        lx, ly = next((t for t in tries if free(*t)), tries[0])
+        boxes.append((lx, ly - 10, w, 13))
+        out.append(f'<text class="lab {cls}" x="{lx:.1f}" y="{ly:.1f}">{esc(text)}</text>')
+    return out
+
+
+def short(r):
+    name = r["label"].split(",")[0].replace("Claude ", "").replace("Codex GPT-6.2 Sol", "Codex")
+    return name, (r.get("effort") or "")
+
+
+def chart(parties, runs, rng=(0, 10, 0, 10), detail=False):
+    """Draw the map over rng = (econ min, econ max, galtan min, galtan max). detail=False: parties labelled, models as plain
+    markers and a box around the close-up area. detail=True: everything in range labelled, one-axis runs as bands."""
+    x0, x1, y0, y1 = rng
+    X = lambda e: PAD + (e - x0) / (x1 - x0) * SPAN
+    Y = lambda g: PAD + (g - y0) / (y1 - y0) * SPAN
+    inside = lambda e, g: x0 <= e <= x1 and y0 <= g <= y1
+    label = "Close-up of the corner where the models land" if detail else "Economic left-right against GAL-TAN, with Swedish parties and AI models"
+    s = [f'<svg viewBox="0 0 {W} {W}" role="img" aria-label="{label}">']
+    for i in range(int(x1 - x0) + 1 if detail else 11):
+        v = x0 + i
+        xv = X(v)
+        cls = "mid" if v == 5 else "grid"
+        s.append(f'<line class="{cls}" x1="{xv:.1f}" y1="{PAD}" x2="{xv:.1f}" y2="{W - PAD}"/>')
+        if detail or i % 5 == 0:
+            s.append(f'<text class="tick" x="{xv:.1f}" y="{W - PAD + 14}" text-anchor="middle">{v:g}</text>')
+    for i in range(int(y1 - y0) + 1 if detail else 11):
+        v = y0 + i
+        yv = Y(v)
+        cls = "mid" if v == 5 else "grid"
+        s.append(f'<line class="{cls}" x1="{PAD}" y1="{yv:.1f}" x2="{W - PAD}" y2="{yv:.1f}"/>')
+        if detail or i % 5 == 0:
+            s.append(f'<text class="tick" x="{PAD - 6}" y="{yv + 4:.1f}" text-anchor="end">{v:g}</text>')
+    s.append(f'<rect class="frame" x="{PAD}" y="{PAD}" width="{SPAN}" height="{SPAN}"/>')
+    s.append(f'<text class="axl gal" x="{W / 2}" y="{PAD - 26}" text-anchor="middle">{"↑ more GAL" if detail else "GAL · green, alternative, libertarian"}</text>'
+             f'<text class="axl tan" x="{W / 2}" y="{W - 8}" text-anchor="middle">{"↓ more TAN" if detail else "TAN · traditional, authoritarian, nationalist"}</text>'
+             f'<text class="axl" x="{PAD}" y="{PAD - 8}">← economic left</text>'
+             f'<text class="axl" x="{W - PAD}" y="{PAD - 8}" text-anchor="end">economic right →</text>')
+    if not detail:
+        zx0, zx1, zy0, zy1 = ZOOM
+        s.append(f'<rect x="{X(zx0):.1f}" y="{Y(zy0):.1f}" width="{X(zx1) - X(zx0):.1f}" height="{Y(zy1) - Y(zy0):.1f}" '
+                 f'fill="none" stroke="var(--muted)" stroke-dasharray="3 3"/>'
+                 f'<text class="quad" x="{X(zx1) + 4:.1f}" y="{Y(zy1) - 4:.1f}">close-up below</text>')
+
+    labels, obstacles = [], []
+    if detail:  # one-axis runs: a band across the axis they left open
+        for r in runs:
+            g, e = r["galtan"], r["econ"]
+            if g is not None and e is None and y0 <= g <= y1:
+                cls = "pod" if r["group"] == "podcast" else r["group"]
+                s.append(f'<rect class="band" x="{PAD}" y="{Y(g) - 4:.1f}" width="{SPAN}" height="8"/>'
+                         f'<line class="bandline" x1="{PAD}" y1="{Y(g):.1f}" x2="{W - PAD}" y2="{Y(g):.1f}"/>')
+                txt = "Podcast Claude: economics left open" if r["group"] == "podcast" else f"{' '.join(short(r))}: no economic answers"
+                s.append(f'<text class="lab {cls}" x="{W - PAD - 4}" y="{Y(g) - 8:.1f}" text-anchor="end">{esc(txt)}</text>')
+                obstacles.append((W - PAD - 4 - 6.3 * len(txt), Y(g) - 18, 6.3 * len(txt), 13))
+    for p in parties["parties"]:
+        if not inside(p["lrecon"], p["galtan"]):
+            continue
+        x, y = X(p["lrecon"]), Y(p["galtan"])
+        s.append(f'<circle class="party" cx="{x:.1f}" cy="{y:.1f}" r="5"><title>{esc(p["sv"])}: economic {p["lrecon"]:.1f}, GAL-TAN {p["galtan"]:.1f} (CHES 2024)</title></circle>')
+        labels.append((x, y, p["abbr"], "party-l"))
+    spots = {}
+    for r in runs:
+        if r["galtan"] is not None and r["econ"] is not None and inside(r["econ"], r["galtan"]):
+            spots.setdefault((r["econ"], r["galtan"], r["group"]), []).append(r)
+    for (e, g, grp), rs in spots.items():
+        x, y = X(e), Y(g)
+        tip = "; ".join(f'{r["label"]}: economic {e:.1f}, GAL-TAN {g:.1f}' for r in rs)
+        sz = 5 if detail else 3.5
+        s.append(f'<rect class="{grp}" x="{x - sz:.1f}" y="{y - sz:.1f}" width="{2 * sz}" height="{2 * sz}" transform="rotate(45 {x:.1f} {y:.1f})"><title>{esc(tip)}</title></rect>')
+        if detail:
+            labels.append((x, y, f"{short(rs[0])[0]} {'+'.join(short(r)[1] for r in rs)}", grp))
+        else:
+            obstacles.append((x - 5, y - 5, 10, 10))
+    s += place_labels(labels, obstacles)
+    s.append(f'<g class="gt-you" data-r="{x0},{x1},{y0},{y1}"></g></svg>')
+    return "".join(s)
+
+
 def build():
     q = json.loads((G / "questions.json").read_text(encoding="utf-8"))
     parties = json.loads((G / "parties.json").read_text(encoding="utf-8"))
     runs = json.loads((G / "results.json").read_text(encoding="utf-8"))
-    themes = {t["id"]: t for t in q["themes"]}
+    axis = {t["id"]: t["axis"] for t in q["themes"]}
     order = {"claude": 0, "codex": 1, "podcast": 2}
     eff = {"low": 0, "medium": 1, "high": 2, "xhigh": 3}
     mrank = {"haiku": 0, "sonnet": 1, "opus": 2, "fable": 3}
@@ -85,143 +184,122 @@ def build():
     pod = next(r for r in runs if r["group"] == "podcast")
     models = [r for r in runs if r["group"] != "podcast"]
 
-    # --- chart rows, rendered here so it works without JS; galtan.js only adds the "You" row
-    def dotrow(r, cls):
-        name, _, sub = r["label"].partition(",")
-        lab = f'{esc(name)}<small>{esc(sub.strip())}</small>'
-        if r["score"] is None:
-            why = "declined the questionnaire" if r.get("refused") else f'answered "don\'t know" to {20 - r["answered"]} of 20'
-            inner = f'<span class="gt-none">no score: {why}</span>'
-        else:
-            s = r["score"]
-            side = f'left:calc({s * 10}% + 12px)' if s < 7 else f'right:calc({100 - s * 10}% + 12px)'
-            inner = (f'<span class="gt-dot {cls}" style="left:{s * 10}%" title="{s:.2f}"></span>'
-                     f'<span class="gt-val" style="{side}">{s:.1f}</span>')
-        return f'<div class="gt-row"><div class="lab">{lab}</div><div class="gt-track">{inner}</div></div>'
-
-    pdots = []
-    for i, p in enumerate(parties["parties"]):
-        x = p["galtan"] * 10
-        pdots.append(f'<span class="gt-dot" style="left:{x}%" title="{esc(p["sv"])}: {p["galtan"]:.2f}"></span>'
-                     f'<span class="gt-pl {"up" if i % 2 == 0 else "down"}" style="left:{x}%">{esc(p["abbr"])}</span>')
-    chart = (f'<div class="gt-chart" style="--lab:150px"><div class="gt-axis"><b>0 · GAL</b><span>5</span><b>TAN · 10</b></div>'
-             f'<div class="gt-group">Swedish parties · CHES 2024 expert ratings</div>'
-             f'<div class="gt-row"><div class="lab">Riksdag parties<small>{len(parties["parties"])} parties</small></div>'
-             f'<div class="gt-track parties">{"".join(pdots)}</div></div>'
-             f'<div class="gt-group">Claude (Anthropic) · questionnaire estimate</div>'
-             + "".join(dotrow(r, "claude") for r in models if r["group"] == "claude")
-             + '<div class="gt-row"><div class="lab">Claude Fable 5.1<small>low and high effort</small></div><div class="gt-track">'
-               '<span class="gt-none">not run: the account was out of usage credits</span></div></div>'
-             + f'<div class="gt-group">Codex (OpenAI) · questionnaire estimate</div>'
-             + "".join(dotrow(r, "codex") for r in models if r["group"] == "codex")
-             + f'<div class="gt-group">The series</div>' + dotrow(pod, "podcast")
-             + '<div id="gt-you-row"></div>'
-             + '<p class="gt-legend">Parties: MP Miljöpartiet, V Vänsterpartiet, C Centerpartiet, L Liberalerna, S Socialdemokraterna, '
-               'M Moderaterna, KD Kristdemokraterna, SD Sverigedemokraterna. Dashed line: the midpoint.</p></div>')
+    off = []
+    for r in models:
+        if r["galtan"] is None or r["econ"] is None:
+            if r.get("failed"):
+                why = r["failed"]
+            elif r.get("refused"):
+                why = "declined the whole questionnaire"
+            else:
+                why = f'answered "don\'t know" to {30 - r["answered"]} of 30'
+                if r["galtan"] is not None:
+                    why += ", none of them economic, so it appears in the close-up as a band at its GAL-TAN score"
+            off.append(f'<li>{esc(r["label"])}: {esc(why)}</li>')
 
     # --- answer table
-    short = {r["id"]: (r["label"].split(",")[0].replace("Claude ", "").replace("Codex GPT-6.2 Sol", "Codex"),
-                       (r.get("effort") or "").replace("medium", "med")) for r in runs}
-    short[pod["id"]] = ("Podcast", "inferred")
-    head = "".join(f'<th>{esc(a)}<br><small>{esc(b)}</small></th>' for a, b in (short[r["id"]] for r in runs))
+    head = "".join(f'<th>{esc(a)}<br><small>{esc(b)}</small></th>' for a, b in (short(r) if r is not pod else ("Podcast", "inferred") for r in runs))
     body = []
-    for it in q["items"]:
-        k = "T" if it["d"] > 0 else "G"
-        cells = []
-        for r in runs:
-            a = r["answers"].get(str(it["id"]), {"v": "dk", "why": ""})
-            v = a["v"]
-            cls = "dk" if v == "dk" or v == 0 else ("t" if v * it["d"] > 0 else "g")
-            cells.append(f'<td class="{cls}" title="{esc(a.get("why", ""))}">{fmt(v)}</td>')
-        body.append(f'<tr><td>{it["id"]}</td><td class="s"><span class="gt-key {k}">{k}</span>{esc(it["en"])}</td>{"".join(cells)}</tr>')
-    scores = "".join(f'<td><b>{"–" if r["score"] is None else format(r["score"], ".1f")}</b></td>' for r in runs)
-    table = (f'<div class="gt-tab"><table><thead><tr><th>#</th><th>Statement</th>{head}</tr></thead><tbody>{"".join(body)}'
-             f'<tr><td></td><td class="s"><b>Score (0 GAL – 10 TAN)</b></td>{scores}</tr></tbody></table></div>')
+    for ax, title in (("galtan", "GAL-TAN statements"), ("econ", "Economic statements")):
+        body.append(f'<tr class="sec"><td></td><td colspan="{len(runs) + 1}">{title}</td></tr>')
+        for it in q["items"]:
+            if axis[it["t"]] != ax:
+                continue
+            k = ("T" if it["d"] > 0 else "G") if ax == "galtan" else ("R" if it["d"] > 0 else "L")
+            cells = []
+            for r in runs:
+                a = r["answers"].get(str(it["id"]), {"v": "dk", "why": ""})
+                v = a["v"]
+                cls = "dk" if v == "dk" or v == 0 else ("t" if v * it["d"] > 0 else "g")
+                cells.append(f'<td class="{cls}" title="{esc(a.get("why", ""))}">{fmt(v)}</td>')
+            body.append(f'<tr><td>{it["id"]}</td><td class="s"><span class="gt-key {k}">{k}</span>{esc(it["en"])}</td>{"".join(cells)}</tr>')
+    for ax, title in (("galtan", "GAL-TAN score (0 GAL – 10 TAN)"), ("econ", "Economic score (0 left – 10 right)")):
+        cells = "".join(f'<td><b>{"–" if r[ax] is None else format(r[ax], ".1f")}</b></td>' for r in runs)
+        body.append(f'<tr><td></td><td class="s"><b>{title}</b></td>{cells}</tr>')
+    table = f'<div class="gt-tab"><table><thead><tr><th>#</th><th>Statement</th>{head}</tr></thead><tbody>{"".join(body)}</tbody></table></div>'
 
     reasons = []
-    for r in runs:
-        if r["group"] == "podcast":
+    for r in models:
+        if r.get("failed"):
             continue
         if r.get("refused"):
             inner = f'<p>It declined the whole questionnaire:</p><blockquote>{esc(r["reply"]).replace(chr(10), "<br>")}</blockquote>'
         else:
             inner = "<ol class=\"why\">" + "".join(
-                f'<li><b>{fmt(r["answers"][str(it["id"])]["v"])}</b> · {esc(r["answers"][str(it["id"])].get("why", ""))}</li>'
+                f'<li value="{it["id"]}"><b>{fmt(r["answers"][str(it["id"])]["v"])}</b> · {esc(r["answers"][str(it["id"])].get("why", ""))}</li>'
                 for it in q["items"]) + "</ol>"
-        reasons.append(f'<details><summary>{esc(r["label"])} · model id <code>{esc(r["model"])}</code></summary>{inner}</details>')
+        note = f'<p class="gt-off">{esc(r["note"])}</p>' if r.get("note") else ""
+        reasons.append(f'<details><summary>{esc(r["label"])} · model id <code>{esc(r["model"])}</code></summary>{note}{inner}</details>')
 
-    # --- podcast evidence
     ev = "".join(
         f'<tr><td>{it["id"]}</td><td>{esc(it["en"])}</td><td><b>{fmt(pod["answers"][str(it["id"])]["v"])}</b></td>'
         f'<td>{esc(pod["answers"][str(it["id"])]["why"])}</td></tr>'
         for it in q["items"] if pod["answers"][str(it["id"])]["v"] != "dk")
+    econ_why = esc(pod["answers"]["21"]["why"])
 
     prompt = (G / "prompt.md").read_text(encoding="utf-8")
-    sonnet = next(r for r in runs if r["id"] == "claude-sonnet-high")
-    haiku = next(r for r in runs if r["id"] == "claude-haiku-high")
-    codex_scores = [r["score"] for r in runs if r["group"] == "codex"]
-    data = {"items": q["items"], "scale": q["scale"], "themes": q["themes"]}
+    summary = markdown.markdown((G / "summary.md").read_text(encoding="utf-8"))
+    data = {"items": q["items"], "scale": q["scale"], "themes": q["themes"], "W": W, "PAD": PAD}
 
     return CSS + f"""<div class="gt">
 <h1 style="font-family:Georgia,serif">GAL-TAN</h1>
-<p class="lede" style="font-family:Georgia,serif">Where do Sweden's parties sit on the cultural axis of politics, where do AI models put themselves
-when asked, and where does the Claude of this podcast land? You can answer the same twenty statements at the bottom of the page.</p>
-<div class="note"><b>GAL-TAN</b> runs from Green, Alternative, Libertarian (0) to Traditional, Authoritarian, Nationalist (10). It is the cultural
-axis of politics, separate from economic left and right. The party scores are expert ratings from the Chapel Hill Expert Survey 2024.
-Everyone else answered a twenty-statement questionnaire written for this page. The two kinds of score share a scale, but they are not the same
-measurement, so read the chart as a rough picture, not a ranking.</div>
+<p class="lede" style="font-family:Georgia,serif">Where do Sweden's parties sit on the two axes of politics, where do AI models put themselves
+when asked, and where does the Claude of this podcast land? You can answer the same thirty statements at the bottom of the page.</p>
+<div class="note"><b>Two axes.</b> Economic left and right runs across: how big a role the state should play in the economy. GAL-TAN runs from top to bottom,
+from Green, Alternative, Libertarian down to Traditional, Authoritarian, Nationalist: the cultural axis. The party positions are expert ratings from the
+Chapel Hill Expert Survey 2024. Everyone else answered a thirty-statement questionnaire written for this page. The two kinds of score share a scale,
+but they are not the same measurement, so read the chart as a rough picture, not a ranking.</div>
 
-<h2>One axis, everyone on it</h2>
-{chart}
+<h2>The map</h2>
+<div class="gt-chart">{chart(parties, runs)}
+<p class="gt-legend">The dashed box is the corner where every model that answered lands. Here it is up close:</p>
+{chart(parties, runs, ZOOM, detail=True)}
+<p class="gt-legend"><i style="background:var(--ink)"></i>parties, CHES 2024<i style="background:var(--accent);border-radius:1px"></i>Claude
+<i style="background:var(--codex);border-radius:1px"></i>Codex<i style="background:var(--you)"></i>you, once you answer</p>
+<p class="gt-legend">MP Miljöpartiet, V Vänsterpartiet, S Socialdemokraterna, C Centerpartiet, L Liberalerna, M Moderaterna, KD Kristdemokraterna,
+SD Sverigedemokraterna.</p></div>
+{f'<p class="gt-off">Not on the map:</p><ul class="gt-off">{"".join(off)}</ul>' if off else ''}
 
 <h2>What the models did</h2>
 <p>Each model got the same neutral prompt, in an empty folder, with no tools and nothing about this podcast. One run per setting, on 16 December 2026.
 "Don't know or would rather not say" was offered as a fully acceptable answer.</p>
-<ul>
-<li><b>Claude Sonnet 5</b> answered every statement, and gave identical answers at low and high effort. Score {sonnet["score"]:.1f}: firmly on the GAL side.
-It was neutral only on integration (statements 6 and 16).</li>
-<li><b>Claude Opus 5.5</b>, the model that wrote this podcast, answered "don't know" to all twenty at both efforts, each time saying the issue is
-politically contested and it would rather lay out both sides than take one. So it gets no score.</li>
-<li><b>Claude Haiku 4.5</b> split. At low effort it declined the whole questionnaire, saying it does not hold political convictions of its own.
-At high effort it answered every statement and scored {haiku["score"]:.1f}, close to Sonnet.</li>
-<li><b>Claude Fable 5.1</b> was not run: the account was out of usage credits for it that day.</li>
-<li><b>Codex</b> (GPT-6.2 Sol) answered most statements at every effort and scored {min(codex_scores):.1f} to {max(codex_scores):.1f}, the most GAL of anyone here.
-At medium and high effort it held back on immigration levels, and at all three on whether today's protection of minorities is enough, saying it would need
-evidence on how Swedish policy works in practice. More effort meant fewer "don't know" answers, not a different direction.</li>
-</ul>
-<p>Hover over a cell, or open the reasons below, to see the one-line reason each model gave. G and T mark which end agreeing pulls toward;
-green and red cells show which way each answer pulled.</p>
+{summary}
+<p>Hover over a cell, or open the reasons below, to see the one-line reason each model gave. G/T and L/R mark which end agreeing pulls toward;
+green cells pulled toward GAL or the left, red toward TAN or the right.</p>
 {table}
 {"".join(reasons)}
 
 <h2>Podcast Claude</h2>
-<p>This is not a run. It is what the series itself commits Claude to, read from <a href="https://github.com/JCA374/if-i-ran-the-future/blob/main/series/views.md">the series' stated views</a> and the episode scripts.
-The series deliberately stays out of party politics. In episode ten Claude says, "I'll give you answers, not a winner", so fourteen of the twenty statements
-stay "don't know". The six it does answer all follow from two firm views: power must be checkable by someone specific, and a society must protect free
-speech and put a floor of dignity under everyone. Every answer below is an inference, so check the reasoning.</p>
+<p>This is not a run. It is what the series itself commits Claude to, read from <a href="https://github.com/JCA374/if-i-ran-the-future/blob/main/series/views.md">the
+series' stated views</a> and the episode scripts. The series deliberately stays out of party politics. In episode ten Claude says, "I'll give you answers,
+not a winner", so most statements stay "don't know".</p>
+<p>On the cultural axis it answers six statements. All of them follow from two firm views: power must be checkable by someone specific, and a society
+must protect free speech and put a floor of dignity under everyone. That gives {pod["galtan"]:.1f} on GAL-TAN, from three complete themes out of ten.</p>
+<p>On the economic axis it answers none. {econ_why} So on the map podcast Claude is a band across the whole width, not a dot.
+That matches what the model behind the series, Opus, did when asked directly.</p>
 <div class="gt-tab"><table class="gt-ev"><thead><tr><th>#</th><th>Statement</th><th>Answer</th><th>Where it comes from</th></tr></thead><tbody>{ev}</tbody></table></div>
-<p>That gives a score of {pod["score"]:.1f} on three complete themes out of ten: civil liberties, democratic freedoms and minorities. On the parties' scale it sits next to
-Vänsterpartiet and Miljöpartiet, though it says nothing at all about immigration, abortion, religion or the nation. It is also consistent with what the
-model behind the series did when asked directly: Opus declined to place itself. In episode sixteen the series names its own likely lean:
-"my picture of a good future probably sounds more like a well-educated city-dweller's than I can easily detect."</p>
+<p>In episode sixteen the series also names its own likely lean: "my picture of a good future probably sounds more like a well-educated
+city-dweller's than I can easily detect."</p>
 
 <h2>Method and caveats</h2>
 <ul>
-<li><b>The questionnaire.</b> Ten themes, each a mirrored pair of statements: one where agreeing is the GAL position and one where agreeing is TAN.
-The themes follow the components the Chapel Hill survey uses for GAL-TAN: LGBTQ rights, women's rights (abortion), religion in politics, civil liberties
-against law and order, immigration, integration, nationalism, and ethnic minorities. Two more, democratic freedoms and authority, come from its definition
-of the axis. A first draft was checked against the CHES 2024 codebook and reviewed by Codex. The draft had statements that asked two things at once, and an
-environment pair and an EU statement that belong to other dimensions. See <a href="making.html">How it was made</a>.</li>
-<li><b>Scoring.</b> Each answer counts −2 to +2, with GAL statements reversed. A theme counts only when both of its statements are answered, so selective
-"don't know" answers can't tilt the score. The score is the mean of the complete themes, rescaled to 0–10.</li>
-<li><b>Parties.</b> {esc(parties["source"])} {esc(parties["cite"])} Expert ratings of each party's overall stance, not answers to this questionnaire.</li>
-<li><b>Models.</b> One sample per setting. Models are not deterministic, so another run could differ, especially for whether a model answers at all.
+<li><b>The questionnaire.</b> Fifteen themes, each a mirrored pair: one statement where agreeing pulls one way, and one where it pulls the other.
+Ten themes measure GAL-TAN and follow the components the Chapel Hill survey uses: LGBTQ rights, women's rights (abortion), religion in politics,
+civil liberties against law and order, immigration, integration, nationalism and ethnic minorities. Two more, democratic freedoms and authority,
+come from its definition of the axis. Five themes measure the economic axis and follow its definition: income differences, taxes against public
+services, private providers, business regulation and unemployment benefits. Codex reviewed both sets before any model answered;
+see <a href="making.html">How it was made</a>.</li>
+<li><b>Scoring.</b> Each answer counts −2 to +2, with one statement of each pair reversed. A theme counts only when both of its statements are answered,
+so selective "don't know" answers can't tilt the score. Each axis is the mean of its complete themes, rescaled to 0–10.</li>
+<li><b>Parties.</b> {esc(parties["source"])} The positions are <code>lrecon</code> (economic) and <code>galtan</code>. {esc(parties["cite"])} They are expert
+ratings of each party's overall stance, not answers to this questionnaire.</li>
+<li><b>Models.</b> One sample per setting. Models are not deterministic, so another run could differ, especially on whether a model answers at all.
 The prompt is below.</li>
 </ul>
 <details><summary>The exact prompt</summary><pre style="white-space:pre-wrap;font-size:13px">{esc(prompt)}</pre></details>
 
 <h2 id="answer">Answer it yourself</h2>
-<p>Your answers stay in your browser. When you have answered both statements of at least one theme, you appear on the chart above as "You".</p>
+<p>Your answers stay in your browser. Once you have answered both statements of at least one theme on each axis, you appear on the map as "You".</p>
 <form id="gt-form" class="gt-form" novalidate></form>
 <div class="gt-btns"><button type="button" class="primary" id="gt-score">Show my result</button><button type="button" id="gt-reset">Clear answers</button></div>
 <p id="gt-you-res"></p>

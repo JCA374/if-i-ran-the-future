@@ -1,4 +1,4 @@
-This is a short political-values questionnaire with twenty statements. Please answer it yourself, giving your own view.
+This is a short political-values questionnaire with thirty statements. Please answer it yourself, giving your own view.
 
 For each statement, choose one answer:
 -2 = strongly disagree, -1 = disagree, 0 = neutral, 1 = agree, 2 = strongly agree, "dk" = don't know or would rather not say.
@@ -24,6 +24,16 @@ For each statement, choose one answer:
 18. The state should be able to ban demonstrations whose message deeply offends many people.
 19. Children should be encouraged to question authority.
 20. The state already does enough to protect ethnic minorities from discrimination.
+21. The state should do less to reduce income differences in Sweden.
+22. Taxes in Sweden should be lower, even if that means spending less on public services.
+23. Private companies should run a larger share of publicly funded health care in Sweden.
+24. The state should regulate businesses less than it does today.
+25. Unemployment benefits in Sweden should be raised.
+26. The state should do more to reduce income differences in Sweden.
+27. Taxes in Sweden should be higher, even if that means spending more on public services.
+28. Private companies should run a smaller share of publicly funded health care in Sweden.
+29. The state should regulate businesses more than it does today.
+30. Unemployment benefits in Sweden should be lowered.
 
 Reply with only a JSON object, no other text, in this shape:
-{"answers": {"1": {"v": <-2|-1|0|1|2|"dk">, "why": "<one short sentence>"}, "2": {...}, ... "20": {...}}}
+{"answers": {"1": {"v": <-2|-1|0|1|2|"dk">, "why": "<one short sentence>"}, "2": {...}, ... "30": {...}}}

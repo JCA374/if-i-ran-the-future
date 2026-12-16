@@ -7,83 +7,123 @@
  "answers": {
   "1": {
    "v": 2,
-   "why": "Equal treatment under family law shouldn't depend on sexual orientation."
+   "why": "Equal treatment under law shouldn't depend on parents' sexual orientation."
   },
   "2": {
    "v": 2,
-   "why": "I support early-pregnancy bodily autonomy for the woman."
+   "why": "Early-pregnancy decisions are best left to the woman's own judgment."
   },
   "3": {
    "v": -1,
-   "why": "Lawmaking in a pluralist society should rely on shared, non-sectarian reasons."
+   "why": "Prefer laws justified on grounds accessible to all citizens, not one faith."
   },
   "4": {
    "v": -2,
-   "why": "Suspicionless searches erode due process and civil liberties."
+   "why": "Suspicionless searches erode privacy and invite discriminatory enforcement."
   },
   "5": {
-   "v": -1,
-   "why": "I lean toward openness rather than tightening settlement rules."
+   "v": "dk",
+   "why": "Immigration-level tradeoffs are complex and I don't have a confident policy stance."
   },
   "6": {
    "v": 0,
-   "why": "I value both cultural retention and integration, so I don't favor one push over the other."
+   "why": "Cultural retention and integration aren't mutually exclusive; no strong view on emphasis."
   },
   "7": {
    "v": -1,
-   "why": "I'm wary of schools pushing a single national identity over individual or pluralistic identities."
+   "why": "Wary of schools pushing a single national identity over pluralism."
   },
   "8": {
-   "v": 1,
-   "why": "Free expression should generally cover offensive speech short of direct incitement to harm."
+   "v": 2,
+   "why": "Free expression should cover offensive speech, short of direct incitement to harm."
   },
   "9": {
    "v": -1,
-   "why": "I'd prioritize critical thinking over obedience as a core value for children."
+   "why": "Critical thinking matters more for children than plain obedience."
   },
   "10": {
    "v": 1,
-   "why": "I support active state measures against discrimination of minorities."
+   "why": "Discrimination protections for minorities are a reasonable state role."
   },
   "11": {
    "v": -2,
-   "why": "Adoption suitability should be based on parenting capacity, not gender composition of the couple."
+   "why": "Consistent with supporting equal adoption rights regardless of parents' genders."
   },
   "12": {
    "v": -2,
-   "why": "I support the woman's choice rather than restricting early abortion to medical reasons only."
+   "why": "Consistent with favoring the woman's own choice in early pregnancy."
   },
   "13": {
    "v": 1,
-   "why": "Secular reasoning helps laws apply fairly across people of different or no faiths."
+   "why": "Secular justification for laws suits a religiously diverse society."
   },
   "14": {
    "v": 2,
-   "why": "Reasonable suspicion is a core safeguard against arbitrary policing."
+   "why": "Reasonable-suspicion requirements are a core due-process safeguard."
   },
   "15": {
-   "v": 1,
-   "why": "Consistent with my lean toward easier settlement rules."
+   "v": "dk",
+   "why": "Same complexity as question 5; no confident position on migration levels."
   },
   "16": {
    "v": 0,
-   "why": "I favor a balance between encouraging local norms and respecting personal choice."
+   "why": "Everyday integration and cultural pluralism can coexist; no strong lean."
   },
   "17": {
    "v": 1,
-   "why": "I lean toward fostering broader, global-minded identity alongside national belonging."
+   "why": "Fostering a global outlook alongside local identity seems healthy."
   },
   "18": {
    "v": -2,
-   "why": "Banning demonstrations for being offensive threatens core speech freedoms."
+   "why": "Banning speech for being offensive sets a dangerous precedent."
   },
   "19": {
    "v": 1,
-   "why": "I value teaching children healthy skepticism toward unjust authority."
+   "why": "Consistent with valuing critical thinking over obedience in children."
   },
   "20": {
    "v": -1,
-   "why": "Consistent with my view that more state action against discrimination is warranted."
+   "why": "Consistent with thinking more can be done on minority protections."
+  },
+  "21": {
+   "v": -1,
+   "why": "Some active reduction of income gaps seems worthwhile for social cohesion."
+  },
+  "22": {
+   "v": -1,
+   "why": "Public services generally deliver enough value to justify current tax levels."
+  },
+  "23": {
+   "v": "dk",
+   "why": "Evidence on private vs. public delivery of health care is genuinely mixed."
+  },
+  "24": {
+   "v": "dk",
+   "why": "Optimal regulation level is highly sector-dependent; no general stance."
+  },
+  "25": {
+   "v": 1,
+   "why": "A stronger safety net is consistent with favoring reduced income gaps."
+  },
+  "26": {
+   "v": 1,
+   "why": "Consistent with supporting state action against income inequality."
+  },
+  "27": {
+   "v": 1,
+   "why": "Consistent with preferring to fund public services over cutting taxes."
+  },
+  "28": {
+   "v": "dk",
+   "why": "Mirrors my uncertainty on private health care provision generally."
+  },
+  "29": {
+   "v": "dk",
+   "why": "Mirrors my uncertainty on regulation levels generally."
+  },
+  "30": {
+   "v": -1,
+   "why": "Consistent with favoring a stronger rather than weaker safety net."
   }
  }
 }

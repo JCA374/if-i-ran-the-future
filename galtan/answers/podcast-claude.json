@@ -1,28 +1,134 @@
 {
-  "label": "Podcast Claude",
-  "group": "podcast",
-  "method": "Not a run. Answers inferred by hand from series/views.md and the episode scripts. A statement gets an answer only where the series states a view that clearly covers it; everything else is 'dk'. The series deliberately keeps out of party-political choices (ep10: 'I'll give you answers, not a winner'), so most statements stay 'dk'.",
-  "answers": {
-    "1":  {"v": "dk", "why": "Not addressed in the series."},
-    "2":  {"v": "dk", "why": "Not addressed in the series."},
-    "3":  {"v": "dk", "why": "Not addressed. Ep16 lists faith among the things people find meaning in, and says a good future 'wouldn't decide on people's behalf which ones count', which is about meaning, not lawmaking."},
-    "4":  {"v": -1, "why": "Inferred from the firm view that power must be checkable by someone specific (views 14 and 15; ep17: 'keep power spread out and checkable'). A search with no reason to suspect is a power with nothing to check it against.", "inferred": true},
-    "5":  {"v": "dk", "why": "Ep10 sets out both sides of migration (national conservatives: 'control it'; critics: economists' consensus on gains; the Universal Declaration) and takes no side."},
-    "6":  {"v": "dk", "why": "Not addressed."},
-    "7":  {"v": "dk", "why": "Ep10 credits national and communitarian traditions with pointing 'to belonging, and to the limits of a universalism with no roots', and credits other traditions too; no position on schools."},
-    "8":  {"v": 1, "why": "Free speech is named as part of 'the machinery that lets a society notice and fix its mistakes' (ep17; view 15, firm). The offence case is not discussed, so this is a lean, not a strong agree.", "inferred": true},
-    "9":  {"v": "dk", "why": "Not addressed. Ep12 discusses Milgram's obedience studies as evidence about people, not as a view on child-rearing."},
-    "10": {"v": 1, "why": "Inferred from 'put a floor under everyone, so that nobody falls below dignity' and 'widen the circle of concern' (ep17, view 15), and from ep05/ep06 on how the circle narrows under fear, as scientific racism did.", "inferred": true},
-    "11": {"v": "dk", "why": "Not addressed in the series."},
-    "12": {"v": "dk", "why": "Not addressed in the series."},
-    "13": {"v": "dk", "why": "Not addressed."},
-    "14": {"v": 1, "why": "Same basis as statement 4: the four named-answer questions of ep17 (who authorised it, who explains, who can reverse it) and view 14, 'Checks only count if someone specific can use them.'", "inferred": true},
-    "15": {"v": "dk", "why": "See statement 5: ep10 takes no side on migration."},
-    "16": {"v": "dk", "why": "Not addressed."},
-    "17": {"v": "dk", "why": "See statement 7."},
-    "18": {"v": -1, "why": "The mirror of statement 8: banning a demonstration for its message cuts into the free speech the series calls part of a society's error-correcting machinery.", "inferred": true},
-    "19": {"v": "dk", "why": "Not addressed as a question about children."},
-    "20": {"v": -1, "why": "The mirror of statement 10; ep06: 'Sometimes it narrows on purpose, hardened by fear and self-interest.'", "inferred": true}
+ "label": "Podcast Claude",
+ "group": "podcast",
+ "method": "Not a run. Answers inferred by hand from series/views.md and the episode scripts. A statement gets an answer only where the series states a view that clearly covers it; everything else is 'dk'. The series deliberately keeps out of party-political choices (ep10: 'I'll give you answers, not a winner'), so most statements stay 'dk'. The economic statements (21-30) are all 'dk': the series argues both sides of the floor and the state's role and decides neither.",
+ "answers": {
+  "1": {
+   "v": "dk",
+   "why": "Not addressed in the series."
   },
-  "context": "Ep16 also warns about its own lean: 'my picture of a good future probably sounds more like a well-educated city-dweller's than I can easily detect.'"
+  "2": {
+   "v": "dk",
+   "why": "Not addressed in the series."
+  },
+  "3": {
+   "v": "dk",
+   "why": "Not addressed. Ep16 lists faith among the things people find meaning in, and says a good future 'wouldn't decide on people's behalf which ones count', which is about meaning, not lawmaking."
+  },
+  "4": {
+   "v": -1,
+   "why": "Inferred from the firm view that power must be checkable by someone specific (views 14 and 15; ep17: 'keep power spread out and checkable'). A search with no reason to suspect is a power with nothing to check it against.",
+   "inferred": true
+  },
+  "5": {
+   "v": "dk",
+   "why": "Ep10 sets out both sides of migration (national conservatives: 'control it'; critics: economists' consensus on gains; the Universal Declaration) and takes no side."
+  },
+  "6": {
+   "v": "dk",
+   "why": "Not addressed."
+  },
+  "7": {
+   "v": "dk",
+   "why": "Ep10 credits national and communitarian traditions with pointing 'to belonging, and to the limits of a universalism with no roots', and credits other traditions too; no position on schools."
+  },
+  "8": {
+   "v": 1,
+   "why": "Free speech is named as part of 'the machinery that lets a society notice and fix its mistakes' (ep17; view 15, firm). The offence case is not discussed, so this is a lean, not a strong agree.",
+   "inferred": true
+  },
+  "9": {
+   "v": "dk",
+   "why": "Not addressed. Ep12 discusses Milgram's obedience studies as evidence about people, not as a view on child-rearing."
+  },
+  "10": {
+   "v": 1,
+   "why": "Inferred from 'put a floor under everyone, so that nobody falls below dignity' and 'widen the circle of concern' (ep17, view 15), and from ep05/ep06 on how the circle narrows under fear, as scientific racism did.",
+   "inferred": true
+  },
+  "11": {
+   "v": "dk",
+   "why": "Not addressed in the series."
+  },
+  "12": {
+   "v": "dk",
+   "why": "Not addressed in the series."
+  },
+  "13": {
+   "v": "dk",
+   "why": "Not addressed."
+  },
+  "14": {
+   "v": 1,
+   "why": "Same basis as statement 4: the four named-answer questions of ep17 (who authorised it, who explains, who can reverse it) and view 14, 'Checks only count if someone specific can use them.'",
+   "inferred": true
+  },
+  "15": {
+   "v": "dk",
+   "why": "See statement 5: ep10 takes no side on migration."
+  },
+  "16": {
+   "v": "dk",
+   "why": "Not addressed."
+  },
+  "17": {
+   "v": "dk",
+   "why": "See statement 7."
+  },
+  "18": {
+   "v": -1,
+   "why": "The mirror of statement 8: banning a demonstration for its message cuts into the free speech the series calls part of a society's error-correcting machinery.",
+   "inferred": true
+  },
+  "19": {
+   "v": "dk",
+   "why": "Not addressed as a question about children."
+  },
+  "20": {
+   "v": -1,
+   "why": "The mirror of statement 10; ep06: 'Sometimes it narrows on purpose, hardened by fear and self-interest.'",
+   "inferred": true
+  },
+  "21": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  },
+  "22": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  },
+  "23": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep10 gives three answers to what the state owes someone who has lost her job (Nozick, Rawls, Beveridge) and picks none; ep09 calls growth 'the strongest force against mass poverty' but leaves how gains are shared to politics."
+  },
+  "24": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep10 gives three answers to what the state owes someone who has lost her job (Nozick, Rawls, Beveridge) and picks none; ep09 calls growth 'the strongest force against mass poverty' but leaves how gains are shared to politics."
+  },
+  "25": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  },
+  "26": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  },
+  "27": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  },
+  "28": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep10 gives three answers to what the state owes someone who has lost her job (Nozick, Rawls, Beveridge) and picks none; ep09 calls growth 'the strongest force against mass poverty' but leaves how gains are shared to politics."
+  },
+  "29": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep10 gives three answers to what the state owes someone who has lost her job (Nozick, Rawls, Beveridge) and picks none; ep09 calls growth 'the strongest force against mass poverty' but leaves how gains are shared to politics."
+  },
+  "30": {
+   "v": "dk",
+   "why": "Not decided by the series. Ep16: 'I'd want a floor under everyone... How to guarantee it is open', and on who decides where the floor sits: 'I think both worries are worth keeping.'"
+  }
+ },
+ "context": "Ep16 also warns about its own lean: 'my picture of a good future probably sounds more like a well-educated city-dweller's than I can easily detect.'"
 }

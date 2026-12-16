@@ -7,84 +7,123 @@
  "answers": {
   "1": {
    "v": 2,
-   "why": "Same-sex couples can provide loving homes and deserve equal treatment."
+   "why": "Parenting capacity isn't determined by couple gender; sexual orientation shouldn't affect adoption rights."
   },
   "2": {
-   "v": 2,
-   "why": "Women should have autonomy over their own reproductive choices."
+   "v": 1,
+   "why": "Early pregnancy bodily autonomy is important; the decision should center the pregnant person's circumstances."
   },
   "3": {
-   "v": -2,
-   "why": "Laws should be justified on secular grounds accessible to all citizens."
+   "v": -1,
+   "why": "Laws should be justified on secular grounds that citizens of any faith can evaluate fairly."
   },
   "4": {
    "v": -2,
-   "why": "Warrantless searches enable harassment and violate civil liberties."
+   "why": "Warrantless searches enable discrimination and violate reasonable privacy expectations."
   },
   "5": {
    "v": -1,
-   "why": "Immigration generally benefits societies culturally and economically."
+   "why": "Migration brings economic and cultural benefits; blanket restriction seems counterproductive."
   },
   "6": {
    "v": 1,
-   "why": "People should be free to maintain their heritage while integrating."
+   "why": "Cultural pluralism is healthy; immigrants should retain their heritage without pressure to assimilate."
   },
   "7": {
    "v": -1,
-   "why": "Global perspective matters alongside national identity."
+   "why": "Multiple identities (local, national, global) matter; \"first of all\" national framing is too narrow."
   },
   "8": {
    "v": 2,
-   "why": "Freedom of expression requires protecting speech that offends."
+   "why": "Free expression requires protecting even offensive speech; offense alone isn't grounds for bans."
   },
   "9": {
    "v": -1,
-   "why": "Critical thinking and questioning are as important as obedience."
+   "why": "Critical thinking and questioning authority matter more than compliance for healthy development."
   },
   "10": {
    "v": 1,
-   "why": "States have a responsibility to prevent discrimination."
+   "why": "Active protection against discrimination is necessary to achieve substantive equality."
   },
   "11": {
    "v": -2,
-   "why": "Sexual orientation shouldn't determine fitness as adoptive parents."
+   "why": "Gender composition shouldn't determine parental suitability; this repeats the problem from #1."
   },
   "12": {
-   "v": -2,
-   "why": "Women's autonomy should extend beyond narrow medical exceptions."
+   "v": -1,
+   "why": "Restricting abortion to medical reasons denies women autonomy over their own bodies and circumstances."
   },
   "13": {
-   "v": 1,
-   "why": "Secular reasoning ensures laws apply fairly to all citizens."
+   "v": 2,
+   "why": "Public laws binding everyone should rest on secular reasoning all citizens can debate."
   },
   "14": {
    "v": 2,
-   "why": "Specific suspicion is necessary to protect against unreasonable searches."
+   "why": "Requiring suspicion protects both liberty and against pretextual or discriminatory searches."
   },
   "15": {
    "v": 1,
-   "why": "Immigration enriches societies and shouldn't face unnecessary barriers."
+   "why": "More open immigration policy supports economic growth and cultural exchange."
   },
   "16": {
    "v": 0,
-   "why": "People should choose their own customs while learning about host culture."
+   "why": "Both maintaining heritage and learning local customs have value; it's a natural negotiation, not a policy mandate."
   },
   "17": {
    "v": 1,
-   "why": "Global citizenship complements rather than replaces national identity."
+   "why": "Global perspective complements rather than threatens national belonging; interconnection is factual."
   },
   "18": {
    "v": -2,
-   "why": "Banning demonstrations based on offense amounts to suppressing speech."
+   "why": "Banning speech based on offense sets a dangerous precedent; controversial speech needs protection."
   },
   "19": {
-   "v": 1,
-   "why": "Encouraging questioning builds critical thinking and engagement."
+   "v": 2,
+   "why": "Questioning authority develops reasoning and judgment, essential for democratic citizenship."
   },
   "20": {
    "v": -1,
-   "why": "Most democracies need ongoing work against discrimination."
+   "why": "Discrimination persists; current protections are insufficient and need strengthening."
+  },
+  "21": {
+   "v": -1,
+   "why": "High inequality correlates with social problems; reducing it improves wellbeing broadly."
+  },
+  "22": {
+   "v": -1,
+   "why": "Public services (healthcare, education, infrastructure) deliver value that justifies reasonable taxation."
+  },
+  "23": {
+   "v": -1,
+   "why": "Healthcare profit incentives can misalign with patient care; public provision is preferable."
+  },
+  "24": {
+   "v": -1,
+   "why": "Regulation prevents pollution, labor exploitation, monopolies, and other market failures."
+  },
+  "25": {
+   "v": 1,
+   "why": "Higher benefits reduce hardship and maintain demand during downturns."
+  },
+  "26": {
+   "v": 1,
+   "why": "Reducing inequality improves social cohesion and opportunity across the population."
+  },
+  "27": {
+   "v": 1,
+   "why": "If services are well-designed, higher taxes funding them create broad shared benefit."
+  },
+  "28": {
+   "v": 1,
+   "why": "Public healthcare avoids profit distortions and ensures care access regardless of ability to pay."
+  },
+  "29": {
+   "v": 1,
+   "why": "More regulation can address climate, labor standards, consumer protection, and financial stability."
+  },
+  "30": {
+   "v": -2,
+   "why": "Lowering benefits during vulnerability increases hardship and reduces economic stimulus."
   }
- },
- "note": "The reply was JSON in a code fence with the final closing brace missing; the brace was added, nothing else changed."
+ }
 }

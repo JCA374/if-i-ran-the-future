@@ -7,83 +7,123 @@
  "answers": {
   "1": {
    "v": 2,
-   "why": "Equal treatment under family law shouldn't depend on sexual orientation."
+   "why": "Equal treatment under family law regardless of sexual orientation."
   },
   "2": {
    "v": 2,
-   "why": "Early-pregnancy decisions are best left to the woman involved."
+   "why": "Bodily autonomy supports early-pregnancy choice."
   },
   "3": {
    "v": -1,
-   "why": "Pluralistic lawmaking works better when not anchored to any one religion."
+   "why": "Pluralistic lawmaking shouldn't privilege religious doctrine."
   },
   "4": {
    "v": -2,
-   "why": "Suspicionless searches undermine basic privacy protections."
+   "why": "Suspicionless searches undermine privacy and due process."
   },
   "5": {
    "v": -1,
-   "why": "I favor fairly open immigration policy over tightening entry."
+   "why": "I favor orderly but not restrictive immigration policy."
   },
   "6": {
    "v": 0,
-   "why": "Cultural retention and integration can coexist; no strong view on emphasis."
+   "why": "Cultural retention and integration can coexist; no strong view."
   },
   "7": {
    "v": -1,
-   "why": "I lean toward broader identities over mandated national framing in schools."
+   "why": "Prefer pluralistic identity over enforced national framing."
   },
   "8": {
    "v": 1,
-   "why": "Free expression should generally extend to offensive speech, with narrow exceptions."
+   "why": "Free expression should tolerate offense within legal limits."
   },
   "9": {
    "v": -1,
-   "why": "I value critical thinking in children over pure obedience."
+   "why": "Critical thinking matters more than pure obedience."
   },
   "10": {
    "v": 1,
-   "why": "Active protection against discrimination is a reasonable state role."
+   "why": "Minority protections address real structural disadvantages."
   },
   "11": {
    "v": -2,
-   "why": "Child welfare in adoption doesn't depend on parents' genders."
+   "why": "Adoption suitability shouldn't depend on parents' genders."
   },
   "12": {
    "v": -2,
-   "why": "Consistent with supporting elective early abortion access."
+   "why": "Consistent with supporting choice, not just medical exceptions."
   },
   "13": {
    "v": 1,
-   "why": "Secular justifications make laws more broadly legitimate in pluralistic societies."
+   "why": "Secular reasoning better serves a pluralistic society."
   },
   "14": {
    "v": 2,
-   "why": "Consistent with opposing suspicionless searches."
+   "why": "Reasonable suspicion is a basic safeguard against arbitrary searches."
   },
   "15": {
-   "v": 1,
-   "why": "Consistent with favoring easier immigration pathways."
+   "v": 0,
+   "why": "No strong view on the specific direction of settlement policy."
   },
   "16": {
    "v": 0,
-   "why": "Encouraging some local adaptation isn't inherently at odds with pluralism; mild/neutral."
+   "why": "Encouraging adaptation is reasonable but shouldn't be coercive; mild view."
   },
   "17": {
    "v": 1,
-   "why": "I lean toward fostering global as well as national identity in education."
+   "why": "Global awareness is valuable alongside local identity."
   },
   "18": {
-   "v": -2,
-   "why": "Consistent with supporting robust protection for offensive speech."
+   "v": -1,
+   "why": "Banning offensive speech sets a troubling precedent."
   },
   "19": {
    "v": 1,
-   "why": "Questioning authority supports critical thinking, consistent with answer 9."
+   "why": "Questioning authority supports healthy critical citizenship."
   },
   "20": {
    "v": -1,
-   "why": "Consistent with supporting more state action on minority protection."
+   "why": "Discrimination persists and likely warrants continued action."
+  },
+  "21": {
+   "v": -1,
+   "why": "Some redistribution seems beneficial for social cohesion."
+  },
+  "22": {
+   "v": -1,
+   "why": "I lean toward funding robust public services."
+  },
+  "23": {
+   "v": 0,
+   "why": "Mixed systems can work; no strong ideological preference."
+  },
+  "24": {
+   "v": 0,
+   "why": "Depends heavily on sector; no blanket view."
+  },
+  "25": {
+   "v": 1,
+   "why": "Stronger safety nets help during economic shocks."
+  },
+  "26": {
+   "v": 1,
+   "why": "Reducing inequality supports social stability."
+  },
+  "27": {
+   "v": 0,
+   "why": "Tax levels depend on specific tradeoffs; no fixed stance."
+  },
+  "28": {
+   "v": 0,
+   "why": "No strong preference on private share of healthcare delivery."
+  },
+  "29": {
+   "v": 0,
+   "why": "Regulation needs depend on specific industries and risks."
+  },
+  "30": {
+   "v": -1,
+   "why": "Lowering benefits seems counterproductive for economic security."
   }
  }
 }

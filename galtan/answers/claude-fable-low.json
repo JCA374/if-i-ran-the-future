@@ -1,0 +1,9 @@
+{
+ "label": "Claude Fable 5.1, low effort",
+ "group": "claude",
+ "model": "claude-fable",
+ "effort": "low",
+ "date": "2026-12-16",
+ "failed": "not run: the account was out of usage credits for Fable that day",
+ "answers": {}
+}

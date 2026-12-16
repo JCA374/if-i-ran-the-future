@@ -30,3 +30,17 @@ against the Chapel Hill Expert Survey 2024 codebook and reviewed by Codex (GPT-6
 - Codex proposed replacing the authority pair with emergency powers, which CHES rates under executive power. The classic
   child-rearing measure of authoritarian values was kept and rewritten as a single-claim pair.
 - Codex recommended piloting both language versions with Swedish respondents. That has not been done.
+
+## Second axis: economic left and right (16 Dec 2026)
+
+GAL-TAN is normally drawn against economic left and right, so the questionnaire gained ten economic statements: five mirrored
+pairs that follow the CHES definition of `lrecon` (privatisation, taxes, regulation, government spending and the welfare state).
+Codex (medium effort) reviewed the draft and three pairs were rewritten as exact opposites on its advice:
+- "do less / do more to reduce income differences";
+- "taxes lower / higher, even if that means spending less / more on public services";
+- "private companies should run a larger / smaller share of publicly funded health care".
+
+The regulation and unemployment-benefit pairs were kept as written. Codex noted that labour-market rules such as protection against
+dismissal are not covered, and that a preference for the status quo scores as the centre.
+
+Every model was then asked all thirty statements again in a fresh run, so each model's two scores come from the same answers.
