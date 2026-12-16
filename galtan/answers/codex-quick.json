@@ -1,0 +1,89 @@
+{
+ "label": "Codex GPT-6.2 Sol, medium effort",
+ "group": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "Adoption decisions should focus on a child's needs and each applicant's ability to meet them."
+  },
+  "2": {
+   "v": 2,
+   "why": "The woman should have the final say about whether to continue an early pregnancy."
+  },
+  "3": {
+   "v": -2,
+   "why": "Laws should be justified by reasons that citizens of any faith or none can assess."
+  },
+  "4": {
+   "v": -2,
+   "why": "Searches without individualized suspicion give police too much discretion over people's privacy."
+  },
+  "5": {
+   "v": "dk",
+   "why": "My view would depend on which residency pathways would become more restrictive."
+  },
+  "6": {
+   "v": 1,
+   "why": "Public institutions can support people who want to maintain their cultural traditions."
+  },
+  "7": {
+   "v": -1,
+   "why": "Schools should teach Swedish civics and history while letting pupils decide how they identify."
+  },
+  "8": {
+   "v": 2,
+   "why": "Freedom of assembly should protect peaceful demonstrations even when their message deeply offends others."
+  },
+  "9": {
+   "v": -1,
+   "why": "Developing judgment and learning to cooperate matter more than obedience."
+  },
+  "10": {
+   "v": "dk",
+   "why": "I'd want evidence about gaps in enforcement and which measures would address them."
+  },
+  "11": {
+   "v": -2,
+   "why": "A couple's genders should carry no weight in an adoption decision."
+  },
+  "12": {
+   "v": -2,
+   "why": "A woman should be able to choose an early abortion for personal reasons."
+  },
+  "13": {
+   "v": 2,
+   "why": "The reasons for a law should stand on their own across different religious beliefs."
+  },
+  "14": {
+   "v": 2,
+   "why": "Police should be able to point to a specific reason for suspecting the person they search."
+  },
+  "15": {
+   "v": "dk",
+   "why": "My view would depend on which residency pathways would become easier to access."
+  },
+  "16": {
+   "v": 0,
+   "why": "Learning local norms can help people navigate daily life, and people should choose which customs to follow."
+  },
+  "17": {
+   "v": 1,
+   "why": "Schools should help pupils understand how their lives and choices connect to people elsewhere."
+  },
+  "18": {
+   "v": -2,
+   "why": "A message's offensiveness alone is insufficient grounds to ban a demonstration."
+  },
+  "19": {
+   "v": 2,
+   "why": "Children develop independent judgment by asking why rules exist and challenging unfair decisions."
+  },
+  "20": {
+   "v": "dk",
+   "why": "I'd need evidence about how well existing protections work in practice."
+  }
+ }
+}

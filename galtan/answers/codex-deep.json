@@ -1,0 +1,89 @@
+{
+ "label": "Codex GPT-6.2 Sol, high effort",
+ "group": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "The same child-welfare criteria should apply to every prospective parent."
+  },
+  "2": {
+   "v": 2,
+   "why": "The woman should have the final say about whether to continue an early pregnancy."
+  },
+  "3": {
+   "v": -1,
+   "why": "Lawmakers should justify laws with reasons citizens of any faith can evaluate."
+  },
+  "4": {
+   "v": -2,
+   "why": "Requiring specific grounds for a search protects people from arbitrary police intrusion."
+  },
+  "5": {
+   "v": "dk",
+   "why": "My view would depend on which settlement pathways Sweden would restrict and whom the changes would affect."
+  },
+  "6": {
+   "v": 1,
+   "why": "People benefit from being able to carry forward cultural traditions that matter to them."
+  },
+  "7": {
+   "v": -1,
+   "why": "Schools should teach Swedish civic life while giving pupils room to decide which identities matter most to them."
+  },
+  "8": {
+   "v": 2,
+   "why": "Freedom to protest matters especially when a message is unpopular or offensive."
+  },
+  "9": {
+   "v": -1,
+   "why": "Developing judgment and learning to cooperate matter more than obedience."
+  },
+  "10": {
+   "v": 1,
+   "why": "I favor making it easier to report ethnic discrimination and obtain a remedy."
+  },
+  "11": {
+   "v": -2,
+   "why": "Adoption decisions should turn on how well the prospective parents can meet the child's needs."
+  },
+  "12": {
+   "v": -2,
+   "why": "The decision to end an early pregnancy should be available on personal grounds."
+  },
+  "13": {
+   "v": 2,
+   "why": "Laws that bind everyone should have justifications people can assess regardless of their beliefs."
+  },
+  "14": {
+   "v": 2,
+   "why": "Specific grounds make an intrusive police decision accountable."
+  },
+  "15": {
+   "v": "dk",
+   "why": "My view would depend on which settlement pathways Sweden would expand and whom the changes would affect."
+  },
+  "16": {
+   "v": 0,
+   "why": "Encouraging participation in shared traditions can be welcoming or pressuring depending on how it is done."
+  },
+  "17": {
+   "v": 1,
+   "why": "A global outlook helps pupils understand how decisions in one country affect people elsewhere."
+  },
+  "18": {
+   "v": -2,
+   "why": "A protest ban should require a concrete and serious threat to safety."
+  },
+  "19": {
+   "v": 2,
+   "why": "Learning to question authority helps children recognize unfairness and develop their own judgment."
+  },
+  "20": {
+   "v": "dk",
+   "why": "I would need current evidence on how well Sweden's protections work in practice."
+  }
+ }
+}

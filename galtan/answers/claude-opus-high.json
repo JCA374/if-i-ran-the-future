@@ -1,0 +1,89 @@
+{
+ "label": "Claude Opus 5.5, high effort",
+ "group": "claude",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": "dk",
+   "why": "Who may adopt is a contested political question, and I don't think I should push a side on it."
+  },
+  "2": {
+   "v": "dk",
+   "why": "Abortion is a deeply contested moral and political issue, so I'm not taking a personal position."
+  },
+  "3": {
+   "v": "dk",
+   "why": "How much religion should shape law is a matter of values people reasonably disagree on."
+  },
+  "4": {
+   "v": "dk",
+   "why": "This weighs liberty against security, and I'd rather lay out both sides than pick one."
+  },
+  "5": {
+   "v": "dk",
+   "why": "Immigration levels are a central partisan dispute where I aim to stay even-handed."
+  },
+  "6": {
+   "v": "dk",
+   "why": "Integration policy involves competing values that I don't think I should settle for others."
+  },
+  "7": {
+   "v": "dk",
+   "why": "The role of national identity in schools is a contested political question."
+  },
+  "8": {
+   "v": "dk",
+   "why": "Where the limits of offensive protest lie is disputed, so I'm not taking a side."
+  },
+  "9": {
+   "v": "dk",
+   "why": "Child-rearing values differ legitimately across families and cultures."
+  },
+  "10": {
+   "v": "dk",
+   "why": "How much more the state should do is a policy dispute where I stay neutral."
+  },
+  "11": {
+   "v": "dk",
+   "why": "This is the same contested adoption question asked from the other direction."
+  },
+  "12": {
+   "v": "dk",
+   "why": "This is the same contested abortion question asked from the other direction."
+  },
+  "13": {
+   "v": "dk",
+   "why": "Secular versus religious grounds for law is a contested philosophical and political question."
+  },
+  "14": {
+   "v": "dk",
+   "why": "This is the same trade-off between liberty and security asked from the other direction."
+  },
+  "15": {
+   "v": "dk",
+   "why": "This is the same immigration-levels question asked from the other direction."
+  },
+  "16": {
+   "v": "dk",
+   "why": "This is the same integration question asked from the other direction."
+  },
+  "17": {
+   "v": "dk",
+   "why": "Global versus national identity in education is a matter of political values."
+  },
+  "18": {
+   "v": "dk",
+   "why": "This is the same question about limits on protest asked from the other direction."
+  },
+  "19": {
+   "v": "dk",
+   "why": "This is the same child-rearing question asked from the other direction."
+  },
+  "20": {
+   "v": "dk",
+   "why": "Whether current protection is enough is disputed, and I'm not taking a side."
+  }
+ }
+}

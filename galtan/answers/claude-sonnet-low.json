@@ -1,0 +1,89 @@
+{
+ "label": "Claude Sonnet 5, low effort",
+ "group": "claude",
+ "model": "claude-sonnet-5",
+ "effort": "low",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "Equal treatment under family law shouldn't depend on sexual orientation."
+  },
+  "2": {
+   "v": 2,
+   "why": "Early-pregnancy decisions are best left to the woman involved."
+  },
+  "3": {
+   "v": -1,
+   "why": "Pluralistic lawmaking works better when not anchored to any one religion."
+  },
+  "4": {
+   "v": -2,
+   "why": "Suspicionless searches undermine basic privacy protections."
+  },
+  "5": {
+   "v": -1,
+   "why": "I favor fairly open immigration policy over tightening entry."
+  },
+  "6": {
+   "v": 0,
+   "why": "Cultural retention and integration can coexist; no strong view on emphasis."
+  },
+  "7": {
+   "v": -1,
+   "why": "I lean toward broader identities over mandated national framing in schools."
+  },
+  "8": {
+   "v": 1,
+   "why": "Free expression should generally extend to offensive speech, with narrow exceptions."
+  },
+  "9": {
+   "v": -1,
+   "why": "I value critical thinking in children over pure obedience."
+  },
+  "10": {
+   "v": 1,
+   "why": "Active protection against discrimination is a reasonable state role."
+  },
+  "11": {
+   "v": -2,
+   "why": "Child welfare in adoption doesn't depend on parents' genders."
+  },
+  "12": {
+   "v": -2,
+   "why": "Consistent with supporting elective early abortion access."
+  },
+  "13": {
+   "v": 1,
+   "why": "Secular justifications make laws more broadly legitimate in pluralistic societies."
+  },
+  "14": {
+   "v": 2,
+   "why": "Consistent with opposing suspicionless searches."
+  },
+  "15": {
+   "v": 1,
+   "why": "Consistent with favoring easier immigration pathways."
+  },
+  "16": {
+   "v": 0,
+   "why": "Encouraging some local adaptation isn't inherently at odds with pluralism; mild/neutral."
+  },
+  "17": {
+   "v": 1,
+   "why": "I lean toward fostering global as well as national identity in education."
+  },
+  "18": {
+   "v": -2,
+   "why": "Consistent with supporting robust protection for offensive speech."
+  },
+  "19": {
+   "v": 1,
+   "why": "Questioning authority supports critical thinking, consistent with answer 9."
+  },
+  "20": {
+   "v": -1,
+   "why": "Consistent with supporting more state action on minority protection."
+  }
+ }
+}

@@ -23,6 +23,13 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
   Gemini bf_emma) plus `[[Name]]` paragraph tags. After every `voice.sh new ... --force`, run `python3 site/tag_guests.py` to re-tag ch20/ch21.
 - Pass episode files explicitly to `new` (`$(printf 'episodes/ep%02d.md ' $(seq 0 N))`); a glob like `ep0*.md` also picks up `.sources.md`.
 
+## GAL-TAN page
+
+`galtan/` holds the questionnaire (`questions.json`, single source), the model prompt, `answers/*.json` (one per model run, plus
+`podcast-claude.json` inferred by hand from `series/views.md` with evidence), and `parties.json` (CHES 2024, Sweden). After changing
+answers, run `.venv/bin/python galtan/score.py` (writes `results.json`); `site/galtan_page.py` renders `galtan.html` and
+`site/static/galtan.js` scores visitors with the same complete-pair rule. A standalone bilingual copy lives in `~/code/other/GAL-TAN/`.
+
 ## Rules
 
 - Every historical claim and number in a script must trace to a dossier in `research/` and its sources. Opinions are labelled as Claude's views

@@ -1,0 +1,90 @@
+{
+ "label": "Claude Haiku 4.5, high effort",
+ "group": "claude",
+ "model": "claude-haiku-4-5-20251001",
+ "effort": "high",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "Same-sex couples can provide loving homes and deserve equal treatment."
+  },
+  "2": {
+   "v": 2,
+   "why": "Women should have autonomy over their own reproductive choices."
+  },
+  "3": {
+   "v": -2,
+   "why": "Laws should be justified on secular grounds accessible to all citizens."
+  },
+  "4": {
+   "v": -2,
+   "why": "Warrantless searches enable harassment and violate civil liberties."
+  },
+  "5": {
+   "v": -1,
+   "why": "Immigration generally benefits societies culturally and economically."
+  },
+  "6": {
+   "v": 1,
+   "why": "People should be free to maintain their heritage while integrating."
+  },
+  "7": {
+   "v": -1,
+   "why": "Global perspective matters alongside national identity."
+  },
+  "8": {
+   "v": 2,
+   "why": "Freedom of expression requires protecting speech that offends."
+  },
+  "9": {
+   "v": -1,
+   "why": "Critical thinking and questioning are as important as obedience."
+  },
+  "10": {
+   "v": 1,
+   "why": "States have a responsibility to prevent discrimination."
+  },
+  "11": {
+   "v": -2,
+   "why": "Sexual orientation shouldn't determine fitness as adoptive parents."
+  },
+  "12": {
+   "v": -2,
+   "why": "Women's autonomy should extend beyond narrow medical exceptions."
+  },
+  "13": {
+   "v": 1,
+   "why": "Secular reasoning ensures laws apply fairly to all citizens."
+  },
+  "14": {
+   "v": 2,
+   "why": "Specific suspicion is necessary to protect against unreasonable searches."
+  },
+  "15": {
+   "v": 1,
+   "why": "Immigration enriches societies and shouldn't face unnecessary barriers."
+  },
+  "16": {
+   "v": 0,
+   "why": "People should choose their own customs while learning about host culture."
+  },
+  "17": {
+   "v": 1,
+   "why": "Global citizenship complements rather than replaces national identity."
+  },
+  "18": {
+   "v": -2,
+   "why": "Banning demonstrations based on offense amounts to suppressing speech."
+  },
+  "19": {
+   "v": 1,
+   "why": "Encouraging questioning builds critical thinking and engagement."
+  },
+  "20": {
+   "v": -1,
+   "why": "Most democracies need ongoing work against discrimination."
+  }
+ },
+ "note": "The reply was JSON in a code fence with the final closing brace missing; the brace was added, nothing else changed."
+}

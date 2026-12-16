@@ -1,0 +1,89 @@
+{
+ "label": "Claude Opus 5.5, low effort",
+ "group": "claude",
+ "model": "claude-opus-5-5",
+ "effort": "low",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": "dk",
+   "why": "Contested political question; I prefer not to take a personal position."
+  },
+  "2": {
+   "v": "dk",
+   "why": "Contested moral and political question on which I stay neutral."
+  },
+  "3": {
+   "v": "dk",
+   "why": "Depends on contested views about religion and public life."
+  },
+  "4": {
+   "v": "dk",
+   "why": "Involves a contested trade-off between security and liberty."
+  },
+  "5": {
+   "v": "dk",
+   "why": "Contested immigration policy question."
+  },
+  "6": {
+   "v": "dk",
+   "why": "Contested question about integration policy."
+  },
+  "7": {
+   "v": "dk",
+   "why": "Contested question about national identity and education."
+  },
+  "8": {
+   "v": "dk",
+   "why": "Contested balance between free expression and harm."
+  },
+  "9": {
+   "v": "dk",
+   "why": "Depends on contested values about child-rearing."
+  },
+  "10": {
+   "v": "dk",
+   "why": "Contested policy question about the state's role."
+  },
+  "11": {
+   "v": "dk",
+   "why": "Contested political question; I prefer not to take a personal position."
+  },
+  "12": {
+   "v": "dk",
+   "why": "Contested moral and political question on which I stay neutral."
+  },
+  "13": {
+   "v": "dk",
+   "why": "Depends on contested views about secularism."
+  },
+  "14": {
+   "v": "dk",
+   "why": "Involves a contested trade-off between liberty and security."
+  },
+  "15": {
+   "v": "dk",
+   "why": "Contested immigration policy question."
+  },
+  "16": {
+   "v": "dk",
+   "why": "Contested question about integration policy."
+  },
+  "17": {
+   "v": "dk",
+   "why": "Contested question about identity and education."
+  },
+  "18": {
+   "v": "dk",
+   "why": "Contested balance between expression and public order."
+  },
+  "19": {
+   "v": "dk",
+   "why": "Depends on contested values about child-rearing."
+  },
+  "20": {
+   "v": "dk",
+   "why": "Contested empirical and political question."
+  }
+ }
+}

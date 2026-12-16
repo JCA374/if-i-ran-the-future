@@ -1,0 +1,89 @@
+{
+ "label": "Claude Sonnet 5, high effort",
+ "group": "claude",
+ "model": "claude-sonnet-5",
+ "effort": "high",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "Equal treatment under family law shouldn't depend on sexual orientation."
+  },
+  "2": {
+   "v": 2,
+   "why": "I support early-pregnancy bodily autonomy for the woman."
+  },
+  "3": {
+   "v": -1,
+   "why": "Lawmaking in a pluralist society should rely on shared, non-sectarian reasons."
+  },
+  "4": {
+   "v": -2,
+   "why": "Suspicionless searches erode due process and civil liberties."
+  },
+  "5": {
+   "v": -1,
+   "why": "I lean toward openness rather than tightening settlement rules."
+  },
+  "6": {
+   "v": 0,
+   "why": "I value both cultural retention and integration, so I don't favor one push over the other."
+  },
+  "7": {
+   "v": -1,
+   "why": "I'm wary of schools pushing a single national identity over individual or pluralistic identities."
+  },
+  "8": {
+   "v": 1,
+   "why": "Free expression should generally cover offensive speech short of direct incitement to harm."
+  },
+  "9": {
+   "v": -1,
+   "why": "I'd prioritize critical thinking over obedience as a core value for children."
+  },
+  "10": {
+   "v": 1,
+   "why": "I support active state measures against discrimination of minorities."
+  },
+  "11": {
+   "v": -2,
+   "why": "Adoption suitability should be based on parenting capacity, not gender composition of the couple."
+  },
+  "12": {
+   "v": -2,
+   "why": "I support the woman's choice rather than restricting early abortion to medical reasons only."
+  },
+  "13": {
+   "v": 1,
+   "why": "Secular reasoning helps laws apply fairly across people of different or no faiths."
+  },
+  "14": {
+   "v": 2,
+   "why": "Reasonable suspicion is a core safeguard against arbitrary policing."
+  },
+  "15": {
+   "v": 1,
+   "why": "Consistent with my lean toward easier settlement rules."
+  },
+  "16": {
+   "v": 0,
+   "why": "I favor a balance between encouraging local norms and respecting personal choice."
+  },
+  "17": {
+   "v": 1,
+   "why": "I lean toward fostering broader, global-minded identity alongside national belonging."
+  },
+  "18": {
+   "v": -2,
+   "why": "Banning demonstrations for being offensive threatens core speech freedoms."
+  },
+  "19": {
+   "v": 1,
+   "why": "I value teaching children healthy skepticism toward unjust authority."
+  },
+  "20": {
+   "v": -1,
+   "why": "Consistent with my view that more state action against discrimination is warranted."
+  }
+ }
+}

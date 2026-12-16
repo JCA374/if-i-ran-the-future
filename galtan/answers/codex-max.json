@@ -1,0 +1,89 @@
+{
+ "label": "Codex GPT-6.2 Sol, xhigh effort",
+ "group": "codex",
+ "model": "gpt-6.2-sol",
+ "effort": "xhigh",
+ "date": "2026-12-16",
+ "answers": {
+  "1": {
+   "v": 2,
+   "why": "Adoption decisions should focus on the child’s needs and each couple’s ability to meet them."
+  },
+  "2": {
+   "v": 2,
+   "why": "During the first twelve weeks, the decision should belong to the pregnant woman."
+  },
+  "3": {
+   "v": -1,
+   "why": "Lawmakers should justify laws with reasons that people across different faiths can assess."
+  },
+  "4": {
+   "v": -2,
+   "why": "Searches without individualized suspicion give police too much discretion over people’s privacy."
+  },
+  "5": {
+   "v": -1,
+   "why": "I oppose broadly raising barriers for people seeking to settle in Sweden."
+  },
+  "6": {
+   "v": 1,
+   "why": "Sweden should support immigrants who want to maintain and share customs they value."
+  },
+  "7": {
+   "v": -1,
+   "why": "Pupils should decide for themselves how central Swedish national identity is to them."
+  },
+  "8": {
+   "v": 2,
+   "why": "Freedom of assembly should protect peaceful demonstrations even when their message causes deep offense."
+  },
+  "9": {
+   "v": -1,
+   "why": "I place more value on teaching children to understand rules and exercise their own judgment."
+  },
+  "10": {
+   "v": 1,
+   "why": "I favor stronger enforcement and more accessible remedies for ethnic discrimination."
+  },
+  "11": {
+   "v": -2,
+   "why": "Authorities should assess prospective parents on their ability to care for the child regardless of the couple’s genders."
+  },
+  "12": {
+   "v": -2,
+   "why": "A woman should be able to choose an abortion during the first twelve weeks for reasons she considers sufficient."
+  },
+  "13": {
+   "v": 2,
+   "why": "Everyone should be able to evaluate the reasons for a law regardless of their religious beliefs."
+  },
+  "14": {
+   "v": 2,
+   "why": "A specific basis for suspicion helps protect privacy and makes police searches easier to hold to account."
+  },
+  "15": {
+   "v": 1,
+   "why": "I favor clearer and more accessible routes for people who want to settle in Sweden."
+  },
+  "16": {
+   "v": 0,
+   "why": "Familiarity with local customs can help people participate, and following those customs should be a personal choice."
+  },
+  "17": {
+   "v": 1,
+   "why": "A global perspective helps pupils understand shared problems and responsibilities across borders."
+  },
+  "18": {
+   "v": -2,
+   "why": "Deep offense alone is insufficient grounds for the state to ban a demonstration."
+  },
+  "19": {
+   "v": 2,
+   "why": "Learning to question authority helps children recognize mistakes and unfair treatment."
+  },
+  "20": {
+   "v": "dk",
+   "why": "I’d need current evidence on how effectively Sweden’s protections work for the people who rely on them."
+  }
+ }
+}

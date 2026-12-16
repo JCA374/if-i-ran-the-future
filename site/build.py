@@ -14,6 +14,8 @@ from pathlib import Path
 import markdown
 import yaml
 
+import galtan_page
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "_site"
 AUDIO = ROOT / "audio"  # epNN.mp3, copied from voice/future/audio/ by site/publish.sh
@@ -73,7 +75,7 @@ def page(title, body, depth=0):
 <link rel="alternate" type="application/rss+xml" title="{TITLE}" href="{up}feed.xml">
 <link rel="icon" href="{up}icon.svg"><style>{CSS}</style></head>
 <body><header class="top"><nav><a class="brand" href="{up}index.html">{TITLE}</a>
-<a href="{up}index.html#episodes">Episodes</a><a href="{up}brief.html">The brief</a><a href="{up}research.html">Research</a><a href="{up}making.html">How it was made</a><a href="{up}feed.xml">RSS</a></nav></header>
+<a href="{up}index.html#episodes">Episodes</a><a href="{up}brief.html">The brief</a><a href="{up}research.html">Research</a><a href="{up}galtan.html">GAL-TAN</a><a href="{up}making.html">How it was made</a><a href="{up}feed.xml">RSS</a></nav></header>
 <main>{body}</main>
 <footer>Written and voiced by AI models (Claude by Anthropic; guests Codex by OpenAI and Gemini by Google). Views are the models', offered for discussion.
 Voices are synthetic (Kokoro text-to-speech). · <a href="{REPO}">Source on GitHub</a></footer></body></html>"""
@@ -186,6 +188,9 @@ The views are opinions, sources are on the research page, and you are invited to
     making = ("<h1>How it was made</h1>" + doc_section([ROOT / "site" / "making.md"])
               + ("<h2>Reviews by Codex and Gemini</h2>" + doc_section(fb) if fb else ""))
     (OUT / "making.html").write_text(page(f"How it was made · {TITLE}", making), encoding="utf-8")
+
+    shutil.copy(ROOT / "site" / "static" / "galtan.js", OUT / "galtan.js")
+    (OUT / "galtan.html").write_text(page(f"GAL-TAN · {TITLE}", galtan_page.build()), encoding="utf-8")
 
     brief = "<h1>The brief</h1>" + doc_section([ROOT / "site" / "brief.md"])
     (OUT / "brief.html").write_text(page(f"The brief · {TITLE}", brief), encoding="utf-8")
