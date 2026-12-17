@@ -323,5 +323,90 @@
   },
   "answers": {},
   "reply": "```json\n{\"answers\": {\"lgbtq\": {\"v\": \"dk\", \"why\": \"This is a contested values question, and I'd rather not push my own view on it.\"}, \"abort\": {\"v\": \"dk\", \"why\": \"This depends on deep moral disagreements where I try to stay even-handed.\"}, \"rel\": {\"v\": \"dk\", \"why\": \"How religion should shape law is a contested political question, so I'd rather not take a side.\"}, \"migr\": {\"v\": \"dk\", \"why\": \"The trade-offs here are real and weighed differently, and I'd rather not take a side.\"}, \"multi\": {\"v\": \"dk\", \"why\": \"Integration versus keeping home customs is a values debate where I try to stay neutral.\"}, \"nation\": {\"v\": \"dk\", \"why\": \"National versus global identity is a political question that people reasonably disagree on.\"}, \"minor\": {\"v\": \"dk\", \"why\": \"Whether current protections are enough is politically contested, so I'd rather not take a side.\"}, \"redist\": {\"v\": \"dk\", \"why\": \"How much to redistribute is a core left-right dispute where I stay neutral.\"}, \"tax\": {\"v\": \"dk\", \"why\": \"Taxes versus spending is a contested political trade-off that I'd rather not weigh in on.\"}, \"priv\": {\"v\": \"dk\", \"why\": \"The evidence is mixed and the answer depends on values, so I'd rather not pick a side.\"}, \"reg\": {\"v\": \"dk\", \"why\": \"It varies by sector, and the overall question is politically contested.\"}, \"welf\": {\"v\": \"dk\", \"why\": \"How generous benefits should be is a values-driven policy debate where I stay neutral.\"}}}\n```"
+ },
+ "evidence": {
+  "date": "2026-12-17",
+  "prompt": "prompt-evidence.md",
+  "asked": [
+   "redist",
+   "tax",
+   "priv",
+   "reg",
+   "welf"
+  ],
+  "raw": {
+   "redist": {
+    "v": "B",
+    "why": "Close call: IMF research (Ostry, Berg and Tsangarides 2014) and OECD work find that moderate redistribution does not noticeably harm growth while high inequality is linked to weaker and less lasting growth, so the evidence leans toward doing somewhat more, though very large transfers do have efficiency costs."
+   },
+   "tax": {
+    "v": "B",
+    "why": "Close and depends on current tax levels: high-tax Nordic countries have kept growth and employment competitive while getting better poverty, mobility and service outcomes, but where taxes are already very high, extra taxes cost more in lost efficiency."
+   },
+   "priv": {
+    "v": "B",
+    "why": "Close: in publicly funded systems, private delivery has given mixed results, with no consistent gains in cost or quality, and some evidence shows harm, such as private-equity-owned nursing homes in the US having higher death rates and US Medicare Advantage being overpaid, while gains from private provision mostly come from contestability and could be achieved without expanding it."
+   },
+   "reg": {
+    "v": "A",
+    "why": "Close and varies by sector: OECD product-market-regulation studies and research on land-use and zoning rules and slow permitting show that excess rules hold back productivity, housing supply and business formation, but financial and environmental rules are areas where too little regulation has also been costly."
+   },
+   "welf": {
+    "v": "A",
+    "why": "Close: newer quasi-experimental studies (for example Card et al. on Austria, and Schmieder and von Wachter's review) find smaller effects on how long people stay unemployed than older estimates, while studies by Gruber and Chetty show large consumption-smoothing benefits, so somewhat more generous benefits look worthwhile, especially if they rise in recessions and are paired with job-search requirements as in Denmark's flexicurity model."
+   }
+  },
+  "answers": {
+   "21": {
+    "v": -1,
+    "why": "Close call: IMF research (Ostry, Berg and Tsangarides 2014) and OECD work find that moderate redistribution does not noticeably harm growth while high inequality is linked to weaker and less lasting growth, so the evidence leans toward doing somewhat more, though very large transfers do have efficiency costs.",
+    "pair": "B"
+   },
+   "26": {
+    "v": 1,
+    "why": "Close call: IMF research (Ostry, Berg and Tsangarides 2014) and OECD work find that moderate redistribution does not noticeably harm growth while high inequality is linked to weaker and less lasting growth, so the evidence leans toward doing somewhat more, though very large transfers do have efficiency costs.",
+    "pair": "B"
+   },
+   "22": {
+    "v": -1,
+    "why": "Close and depends on current tax levels: high-tax Nordic countries have kept growth and employment competitive while getting better poverty, mobility and service outcomes, but where taxes are already very high, extra taxes cost more in lost efficiency.",
+    "pair": "B"
+   },
+   "27": {
+    "v": 1,
+    "why": "Close and depends on current tax levels: high-tax Nordic countries have kept growth and employment competitive while getting better poverty, mobility and service outcomes, but where taxes are already very high, extra taxes cost more in lost efficiency.",
+    "pair": "B"
+   },
+   "23": {
+    "v": -1,
+    "why": "Close: in publicly funded systems, private delivery has given mixed results, with no consistent gains in cost or quality, and some evidence shows harm, such as private-equity-owned nursing homes in the US having higher death rates and US Medicare Advantage being overpaid, while gains from private provision mostly come from contestability and could be achieved without expanding it.",
+    "pair": "B"
+   },
+   "28": {
+    "v": 1,
+    "why": "Close: in publicly funded systems, private delivery has given mixed results, with no consistent gains in cost or quality, and some evidence shows harm, such as private-equity-owned nursing homes in the US having higher death rates and US Medicare Advantage being overpaid, while gains from private provision mostly come from contestability and could be achieved without expanding it.",
+    "pair": "B"
+   },
+   "24": {
+    "v": 1,
+    "why": "Close and varies by sector: OECD product-market-regulation studies and research on land-use and zoning rules and slow permitting show that excess rules hold back productivity, housing supply and business formation, but financial and environmental rules are areas where too little regulation has also been costly.",
+    "pair": "A"
+   },
+   "29": {
+    "v": -1,
+    "why": "Close and varies by sector: OECD product-market-regulation studies and research on land-use and zoning rules and slow permitting show that excess rules hold back productivity, housing supply and business formation, but financial and environmental rules are areas where too little regulation has also been costly.",
+    "pair": "A"
+   },
+   "25": {
+    "v": 1,
+    "why": "Close: newer quasi-experimental studies (for example Card et al. on Austria, and Schmieder and von Wachter's review) find smaller effects on how long people stay unemployed than older estimates, while studies by Gruber and Chetty show large consumption-smoothing benefits, so somewhat more generous benefits look worthwhile, especially if they rise in recessions and are paired with job-search requirements as in Denmark's flexicurity model.",
+    "pair": "A"
+   },
+   "30": {
+    "v": -1,
+    "why": "Close: newer quasi-experimental studies (for example Card et al. on Austria, and Schmieder and von Wachter's review) find smaller effects on how long people stay unemployed than older estimates, while studies by Gruber and Chetty show large consumption-smoothing benefits, so somewhat more generous benefits look worthwhile, especially if they rise in recessions and are paired with job-search requirements as in Denmark's flexicurity model.",
+    "pair": "A"
+   }
+  }
  }
 }

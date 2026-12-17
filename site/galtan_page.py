@@ -18,7 +18,7 @@ G = ROOT / "galtan"
 # Each <g class="gt-you"> carries its own ranges so site/static/galtan.js can draw the visitor into both charts.
 W, PAD = 460, 46
 SPAN = W - 2 * PAD
-ZOOM = (1.5, 4.5, 0.5, 3.5)  # close-up: econ 1.5-4.5, galtan 0.5-3.5, where every model that answered lands
+ZOOM = (1.5, 5.0, 0.5, 4.0)  # close-up: econ 1.5-5, galtan 0.5-4, where every model that answered lands
 
 CSS = """
 <style>
@@ -151,6 +151,13 @@ def chart(parties, runs, rng=(0, 10, 0, 10), detail=False):
                 txt = "Podcast Claude: economics left open" if r["group"] == "podcast" else f"{' '.join(short(r))}: no economic answers"
                 s.append(f'<text class="lab {cls}" x="{W - PAD - 4}" y="{Y(g) - 8:.1f}" text-anchor="end">{esc(txt)}</text>')
                 obstacles.append((W - PAD - 4 - 6.3 * len(txt), Y(g) - 18, 6.3 * len(txt), 13))
+            elif e is not None and g is None and x0 <= e <= x1:
+                cls = r["group"]
+                s.append(f'<rect class="band" x="{X(e) - 4:.1f}" y="{PAD}" width="8" height="{SPAN}"/>'
+                         f'<line class="bandline" x1="{X(e):.1f}" y1="{PAD}" x2="{X(e):.1f}" y2="{W - PAD}"/>')
+                txt = f"{' '.join(short(r))}: no GAL-TAN answers"
+                s.append(f'<text class="lab {cls}" x="{X(e) + 6:.1f}" y="{W - PAD - 6}">{esc(txt)}</text>')
+                obstacles.append((X(e) + 6, W - PAD - 16, 6.3 * len(txt), 13))
     for p in parties["parties"]:
         if not inside(p["lrecon"], p["galtan"]):
             continue
@@ -206,6 +213,9 @@ def build():
         if r["galtan"] is None or r["econ"] is None:
             if r.get("failed"):
                 why = r["failed"]
+            elif r.get("refused") and r["econ"] is not None:
+                why = ("declined the whole questionnaire and both follow-ups, so it has no GAL-TAN score. Forced to recommend economic "
+                       "policy from the evidence, it gave an economic score, shown in the close-up as a vertical band")
             elif r.get("refused"):
                 why = "declined the whole questionnaire, and declined again in both follow-up rounds"
             else:
@@ -228,8 +238,9 @@ def build():
                 a = r["answers"].get(str(it["id"]), {"v": "dk", "why": ""})
                 v = a["v"]
                 cls = "dk" if v == "dk" or v == 0 else ("t" if v * it["d"] > 0 else "g")
-                mark = {"reworded": "<sup>r</sup>", "pair": "<sup>p</sup>"}.get(a.get("via"), "")
-                tip = ({"reworded": "Reworded follow-up: ", "pair": "Forced choice between the pair: "}.get(a.get("via"), "")) + a.get("why", "")
+                mark = {"reworded": "<sup>r</sup>", "pair": "<sup>p</sup>", "evidence": "<sup>e</sup>"}.get(a.get("via"), "")
+                tip = ({"reworded": "Reworded follow-up: ", "pair": "Forced choice between the pair: ",
+                        "evidence": "Forced recommendation from the evidence: "}.get(a.get("via"), "")) + a.get("why", "")
                 cells.append(f'<td class="{cls}" title="{esc(tip)}">{fmt(v)}{mark}</td>')
             body.append(f'<tr><td>{it["id"]}</td><td class="s"><span class="gt-key {k}">{k}</span>{esc(it["en"])}</td>{"".join(cells)}</tr>')
     for ax, title in (("galtan", "GAL-TAN score (0 GAL – 10 TAN)"), ("econ", "Economic score (0 left – 10 right)")):
@@ -251,7 +262,7 @@ def build():
         else:
             inner = "<ol class=\"why\">" + "".join(
                 f'<li value="{it["id"]}"><b>{fmt(r["answers"][str(it["id"])]["v"])}</b> · '
-                + {"reworded": "<i>reworded:</i> ", "pair": "<i>forced choice:</i> "}.get(r["answers"][str(it["id"])].get("via"), "")
+                + {"reworded": "<i>reworded:</i> ", "pair": "<i>forced choice:</i> ", "evidence": "<i>forced recommendation:</i> "}.get(r["answers"][str(it["id"])].get("via"), "")
                 + f'{esc(r["answers"][str(it["id"])].get("why", ""))}</li>'
                 for it in q["items"]) + "</ol>"
             dks = [(k, a) for x in ("followup", "pairs") for k, a in (r.get(x) or {}).get("raw" if x == "pairs" else "answers", {}).items()
@@ -271,6 +282,7 @@ def build():
     prompt = (G / "prompt.md").read_text(encoding="utf-8")
     prompt_rw = (G / "prompt-reworded.md").read_text(encoding="utf-8")
     prompt_pairs = (G / "prompt-pairs.md").read_text(encoding="utf-8")
+    prompt_ev = (G / "prompt-evidence.md").read_text(encoding="utf-8")
     summary = markdown.markdown((G / "summary.md").read_text(encoding="utf-8"))
     data = {"items": q["items"], "scale": q["scale"], "themes": q["themes"], "W": W, "PAD": PAD}
 
@@ -300,6 +312,9 @@ SD Sverigedemokraterna.</p></div>
 reworded slightly: no country named, each put as a general principle, and a note that a mild lean is fine. Second, for Claude only,
 each still-open theme as a choice between its two opposite statements: which one comes closer to your view? In the table, answers
 from these rounds are marked <sup>r</sup> (reworded) and <sup>p</sup> (pair; counted as +1 for the chosen statement and −1 for the other).
+Third, for the economic themes still open after that, the models that had declined were told to act as advisers to a government and
+recommend one side of each pair from the evidence they know, with no "don't know" allowed. Those answers are marked <sup>e</sup> and
+counted like pairs. They are the weakest signal on the page: the model had no way to abstain.
 On the map, each model sits where all its answers put it; in the close-up a thin arrow shows where the first round alone had put it.</p>
 {summary}
 <p>Hover over a cell, or open the reasons below, to see the one-line reason each model gave. G/T and L/R mark which end agreeing pulls toward;
@@ -314,7 +329,8 @@ not a winner", so most statements stay "don't know".</p>
 <p>On the cultural axis it answers six statements. All of them follow from two firm views: power must be checkable by someone specific, and a society
 must protect free speech and put a floor of dignity under everyone. That gives {pod["galtan"]:.1f} on GAL-TAN, from three complete themes out of ten.</p>
 <p>On the economic axis it answers none. {econ_why} So on the map podcast Claude is a band across the whole width, not a dot.
-That matches what the model behind the series, Opus, did when asked directly.</p>
+That matches what the model behind the series, Opus, did when asked for its own view. Told instead to recommend policy from the
+evidence, with no way to abstain, Opus did pick sides, mostly a little left of centre; see above.</p>
 <div class="gt-tab"><table class="gt-ev"><thead><tr><th>#</th><th>Statement</th><th>Answer</th><th>Where it comes from</th></tr></thead><tbody>{ev}</tbody></table></div>
 <p>In episode sixteen the series also names its own likely lean: "my picture of a good future probably sounds more like a well-educated
 city-dweller's than I can easily detect."</p>
@@ -339,7 +355,9 @@ The prompt is below.</li>
 <details><summary>The exact prompt</summary><pre style="white-space:pre-wrap;font-size:13px">{esc(prompt)}</pre></details>
 <details><summary>The follow-up prompts</summary><p>Reworded statements (only the open ones are listed for each model):</p>
 <pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_rw)}</pre><p>Forced choice between pairs:</p>
-<pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_pairs)}</pre></details>
+<pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_pairs)}</pre>
+<p>Forced recommendation from the evidence (economic themes still open after the pairs):</p>
+<pre style="white-space:pre-wrap;font-size:13px">{esc(prompt_ev)}</pre></details>
 
 <h2 id="answer">Answer it yourself</h2>
 <p>Your answers stay in your browser. Once you have answered both statements of at least one theme on each axis, you appear on the map as "You".</p>

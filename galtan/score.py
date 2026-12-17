@@ -10,7 +10,8 @@ An axis with no complete theme has no score. site/static/galtan.js uses the same
 
 Runs with follow-up rounds (galtan/followup.py: "followup" = the "dk" statements asked again in reworded form, "pairs" = the still
 incomplete themes asked as a forced choice between the two statements) also get a second score, "fu", where each first-round "dk"
-is replaced by the follow-up answer (marked "via": "reworded" or "pair").
+is replaced by the follow-up answer (marked "via": "reworded", "pair" or "evidence"; "evidence" = a forced A/B policy recommendation
+on the economic themes, no "don't know" allowed).
 """
 import json
 from pathlib import Path
@@ -42,7 +43,7 @@ def main():
         r = {"id": f.stem, **{k: d[k] for k in d if k != "answers"}, "answers": d["answers"], **score(d["answers"])}
         if d.get("followup") or d.get("pairs"):
             merged = dict(d["answers"])
-            for key, via in (("followup", "reworded"), ("pairs", "pair")):
+            for key, via in (("followup", "reworded"), ("pairs", "pair"), ("evidence", "evidence")):
                 for k, a in d.get(key, {}).get("answers", {}).items():
                     if merged.get(k, {"v": "dk"})["v"] == "dk" and a.get("v", "dk") != "dk":
                         merged[k] = {**a, "via": via}
