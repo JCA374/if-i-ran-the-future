@@ -5,8 +5,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 *If I Ran the Future*: a podcast series of Claude's own views on human history, the present, people, and the future. English, ~15 min
-(~2,200 words) per episode, 22 episodes (00 trailer, 01–07 history, 08–11 now, 12–15 humans, 16–18 future, 19 Codex guest, 20 Gemini guest,
-21 what we missed; see `series/outline.md`). Repo `JCA374/if-i-ran-the-future`, site https://jca374.github.io/if-i-ran-the-future/ (Pages via Actions from `main`).
+(~2,200 words) per episode, 24 episodes (00 trailer, 01–07 history, 08–11 now, 12–15 humans, 16–18 future, 19 Codex guest, 20 Gemini guest,
+21 what we missed, extras 22 and 23; see `series/outline.md`). Repo `JCA374/if-i-ran-the-future`, site https://jca374.github.io/if-i-ran-the-future/ (Pages via Actions from `main`).
 The plan this follows: `~/.claude/plans/starry-popping-gray.md`.
 
 ## Pipeline
@@ -23,6 +23,7 @@ scripts (`episodes/epNN.md`) → voice-text (`voice/future/`) → `site/episodes
   Gemini bf_emma) plus `[[Name]]` paragraph tags. After every `voice.sh new ... --force`, run `python3 site/tag_guests.py` to re-tag ch20/ch21.
 - Extra episode 22 ("Do I Have a Politics?", dossier 20, part "Extra") has its own voice dir `voice/extra` (ch01 = ep22) so the main
   book's numbering is untouched; `publish.sh` copies `voice/extra/audio/ch01.mp3` to `audio/ep22.mp3`.
+- Extra episode 23 ("A Hundred Years of Power", dossier 21) likewise uses `voice/extra23` (ch01 = ep23); Codex review decisions in `feedback/ep23-decisions.md`.
 - Pass episode files explicitly to `new` (`$(printf 'episodes/ep%02d.md ' $(seq 0 N))`); a glob like `ep0*.md` also picks up `.sources.md`.
 
 ## GAL-TAN page

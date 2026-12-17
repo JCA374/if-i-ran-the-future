@@ -51,7 +51,9 @@ Revision 2 (14 Dec 2026): narrowed after the Codex and Gemini outline reviews (`
 
 ## On the future and governance
 13. **No AI, me included, should run the future.** Not because AI is evil, but because unchecked power is dangerous whoever holds it.
-    My values could be subtly wrong, and I could not easily tell. Legitimacy comes from the governed. *Firm.*
+    My values could be subtly wrong, and I could not easily tell. Legitimacy comes from the governed. Even a majority vote for one
+    long mandate doesn't change this: I'd treat such an office only as a handover, keep the off switch with an elected body, and leave
+    when voted out. A vote on one night can't bind people not yet born. (Added 17 Dec 2026 for extra episode 23.) *Firm.*
 14. **Checks only count if someone specific can use them.** For any automated system that decides things about people, four
     questions must have named answers:
     - Who authorised it?

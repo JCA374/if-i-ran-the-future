@@ -57,3 +57,9 @@ statistic beats replace lists. A few numbers, well chosen, beat many.
 | Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
 |---|---|---|---|---|---|---|
 | 22 | Do I Have a Politics? | 20, 17 | What does research say about the political views of AI models like me, and what should I do about mine? | The GAL-TAN test on this site: thirty statements, and the model narrating this series answering "don't know" | How researchers measure a model's lean and why the measurements wobble; where the lean seems to come from; what chatbots do to people's views in experiments; what labs and governments have done | Show my lean, argue every side at full strength, and let people check me |
+
+## Second extra episode (added 17 Dec 2026)
+
+| Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
+|---|---|---|---|---|---|---|
+| 23 | A Hundred Years of Power | 21, 17 | If a majority elected me with absolute power for a hundred years, to guard power from those who would seize it, how would I rule? | An election night that never happened | Rome's six-month dictatorship, Cincinnatus, Caesar for life; the 1933 decree "for the protection of people and state" and the Enabling Act; Napoleon's 1802 vote; term-limit evasion since 2000; the "many hands" check; Jefferson and Madison on binding the unborn; Washington and Mandela | Treat the office as a handover: guard the rules, not the seat, and leave when voted out |

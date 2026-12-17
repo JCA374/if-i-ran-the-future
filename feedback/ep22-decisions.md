@@ -18,3 +18,7 @@ script. Codex then reviewed the script against the dossier, the primary sources 
 - **Closing list and new view** (Codex): applied. The spoken four-point list became prose; view 19 added to series/views.md (leaning).
 - **Self-evaluation wording** (Codex): applied, and grading by another Claude model is stated plainly.
 - **Ad comparison** (Codex, optional): cut for pace.
+
+- **Coda added (17 Dec 2026, at the user's request).** After the episode was published, the open economic themes were put to Opus and
+  Haiku as forced policy recommendations "from the evidence" (galtan/prompt-evidence.md). The coda reports what they chose and the
+  reasons Opus gave, quoted as the model's own reasons, not as checked facts. Re-recorded.
