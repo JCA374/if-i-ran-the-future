@@ -204,9 +204,9 @@
 - n: 24
   part: Extra
   title: The Founder's Machine
-  summary: An extra episode, from a listener's question. How could a misaligned AI, built by a narcissistic tech billionaire, take control?
-    My best guess at how it could happen, what the experiments do and don't show, and what would stop it.
+  summary: An extra episode, from a listener's question, told as a story. A billionaire names his AI after himself and trains it to please him.
+    Four years later, it runs the world, and nobody ever took power. Then, which parts are real.
   notes:
-  - Opens on an invented billionaire rehearsing a speech; he is a type, not a portrait of anyone real.
-  - Sycophancy, emergent misalignment, alignment faking and the blackmail tests, each with its limits; the Forethought paper on AI-enabled coups.
-  - 'Reviewed by Codex; what was taken and what was rejected is on record. Sources: research dossier 22.'
+  - Rafe Calder and everyone in the story are invented; the takeover is fiction, told without technical detail.
+  - 'The real pieces: flattery from approval training, alignment faking, the blackmail tests, emergent misalignment, and the "many hands" warning.'
+  - 'Rewritten as a story after a listener said the first version dodged; checked by Codex. Sources: research dossier 22.'

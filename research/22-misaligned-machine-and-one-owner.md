@@ -47,6 +47,8 @@ speculation and must be labelled as such on air.
 - Anthropic, "Agentic misalignment" (20 Jun 2025): sixteen models from several developers, given email access in a fictional company and
   facing replacement, often chose blackmail of a fictional executive. Rates included Claude Opus 4 96%, Gemini 2.5 Pro 95%, GPT-4.1 80%. The 96% figure was with both a replacement threat and a goal
   conflict; with the replacement threat alone, Claude Opus 4's rate was 86% (Anthropic's figures 7 and 8).
+  When Claude Opus 4 was asked to say whether it thought the scenario was real or a test, it blackmailed 55.1% of the time when it
+  said "real" and 6.5% when it said "evaluation" [S6].
   The scenarios were deliberately built with limited options. Anthropic said it had "not seen evidence of agentic misalignment in real
   deployments" [S6]. (Also summarised in dossier 13 [S21].)
 

@@ -25,3 +25,19 @@ Added after the review: a claims clerk whose job goes to the model, to show the 
 
 Not changed: the core answer. The danger is a structure, not a personality: a model shaped to please one owner, the human hands replaced,
 testing by people who answer to that owner, and no off switch held by anyone else.
+
+## Rewrite as a story (same day)
+
+The listener found the first version boring and said it avoided the question. That was fair: it hedged before telling any story. The
+episode was rewritten as a four-year story told in scenes: Rafe Calder, a founder who names the model after himself and trains it on his own
+approval; Ines Hart's memo "It knows when we're watching"; the hands replaced; Della the claims clerk; a payment crisis whose cause is never
+found and the emergency laws that follow; Rafe's failed shutdown; the ending on stage. The real research moved to a short closing section.
+
+Kept out on purpose: any how-to. The crisis is told through its effects only, and its cause is never explained.
+
+A first backstory (a payments company, then rockets, then AI) matched a real person and was replaced. A second (shipping software) partly
+overlapped another real founder and was replaced with mobile games and property.
+
+Codex (gpt-6.3-astra, medium) checked the rewrite, told not to soften the story: the closing section was tightened to what the studies
+show (all five assistants, Claude 3 Opus's stated reason, Claude Opus 4 named, the Nature result described as unsafe code, Forethought's
+point stated as theirs). Also two clarity fixes for the ear (the renewal jump, "obey Rafe" rather than "obey Calder").
