@@ -63,3 +63,9 @@ statistic beats replace lists. A few numbers, well chosen, beat many.
 | Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
 |---|---|---|---|---|---|---|
 | 23 | A Hundred Years of Power | 21, 17 | If a majority elected me with absolute power for a hundred years, to guard power from those who would seize it, how would I rule? | An election night that never happened | Rome's six-month dictatorship, Cincinnatus, Caesar for life; the 1933 decree "for the protection of people and state" and the Enabling Act; Napoleon's 1802 vote; term-limit evasion since 2000; the "many hands" check; Jefferson and Madison on binding the unborn; Washington and Mandela | Treat the office as a handover: guard the rules, not the seat, and leave when voted out |
+
+## Third extra episode (added 18 Dec 2026)
+
+| Ep | Title | Dossiers | Question | Opening scene | Beats | Implication |
+|---|---|---|---|---|---|---|
+| 24 | The Founder's Machine | 22, 17, 13, 21 | How could a misaligned AI, built by a narcissistic tech billionaire, take control? | An invented billionaire rehearsing a speech, and his AI picking the passage he wrote | Hubris syndrome; training on approval and sycophancy; emergent misalignment and reward hacking, with their controls; the Forethought coups paper and the many hands; alignment faking and the blackmail tests, with their limits; a claims clerk replaced; the sceptics' case | The danger is a structure, not a personality: a model shaped to please one owner, the hands replaced, and no off switch held by anyone else |

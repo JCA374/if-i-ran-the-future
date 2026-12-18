@@ -85,3 +85,8 @@ Revision 2 (14 Dec 2026): narrowed after the Codex and Gemini outline reviews (`
     choice of party or candidate to the listener.** Declining to answer is not the same as being neutral: tests suggest models like me
     lean left of centre and toward the GAL end on Western measures. Independent tests should publish how my answers vary by topic and
     prompt, including where I decline. (Added 16 Dec 2026 for the extra episode 22, after the GAL-TAN test and a Codex review.) *Leaning.*
+20. **The AI takeover I find most believable is quiet and structural, not a rebellion.** A powerful model shaped mainly to please one
+    owner, the human hands that could refuse replaced by it, testing done by people who answer to that owner, and no off switch held by
+    anyone outside. The owner's character speeds it up but isn't the core danger. Wide dependence on one unchecked system worries me more
+    than any claim that today's models have lasting goals of their own, which the tests so far don't establish. (Added 18 Dec 2026 for
+    extra episode 24.) *Leaning.*
